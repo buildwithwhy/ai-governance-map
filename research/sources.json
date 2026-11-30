@@ -1,5 +1,5 @@
 {
-  "next": 433,
+  "next": 434,
   "sources": {
     "S-0001": {
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
@@ -616,6 +616,18 @@
           "locator": "Signatories list",
           "text": "IBM LINAGORA Microsoft Mistral AI Open Hippo OpenAI",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0003#22",
+          "locator": "Page footer",
+          "text": "Last update 25 November 2026",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0003#23",
+          "locator": "Signatories of the code of practice",
+          "text": "[Observation, not a quotation] Signatory list in today's copy: 22 providers (AI Studio Delta to WRITER, incl. Reflection AI), as on 6 Nov; Meta not listed, no reason given for any absence. 'Last update' moved from 7 Oct to 25 Nov 2026; list and xAI sentence unchanged; no earlier copy to diff the rest.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -3846,6 +3858,18 @@
           "locator": "Appendix 3.5",
           "text": "In addition to internal model evaluations, Signatories will ensure that adequately qualified independent external evaluators conduct model evaluations pursuant to this Appendix 3, with regards to the systemic risk, unless:",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0044#43",
+          "locator": "Appendix 3.2 Model elicitation",
+          "text": "Signatories will ensure that the model evaluations are conducted with at least a state-of-the-art level of model elicitation … (1) minimise the risk of under-elicitation; and (2) minimise the risk of model deception during model evaluations (e.g. sandbagging)",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0044#44",
+          "locator": "Appendix 3.5 Independent external model evaluations",
+          "text": "In addition to internal model evaluations, Signatories will ensure that adequately qualified independent external evaluators conduct model evaluations pursuant to this Appendix 3, with regards to the systemic risk, unless:",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -6190,6 +6214,18 @@
           "locator": "Reporting Framework, para 1",
           "text": "The responses to the \"Reporting Framework 2.0\" were published on October 2, 2026, with submissions from 31 companies.",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0071#7",
+          "locator": "Body",
+          "text": "The Reporting Framework, launched on February 7, 2025, is a direct outcome of the G7 Hiroshima AI Process",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0071#8",
+          "locator": "Body",
+          "text": "The responses to the \"Reporting Framework 2.0\" were published on October 2, 2026, with submissions from 31 companies.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -6569,6 +6605,24 @@
           "locator": "Organisations committing",
           "text": "More than 50 organisations have already pledged to complete a HAIP report using the new framework:",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0074#15",
+          "locator": "Lede",
+          "text": "On 28 May, the OECD launched version 2.0 of the Hiroshima AI Process (HAIP) Reporting Framework at an event organised by Tech7, on the margins of the G7 Digital and Tech Ministerial Meeting under the French G7 Presidency in Paris.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0074#16",
+          "locator": "Para. 2",
+          "text": "this 2.0 version is designed to broaden participation across the AI ecosystem, with a particular focus on small and medium enterprises. It contributes to monitoring the application of the",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0074#17",
+          "locator": "Organisations committing",
+          "text": "50 organisations have already pledged to complete a HAIP report using the new framework",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -7605,6 +7659,12 @@
           "locator": "About Us, para 2",
           "text": "We develop tools, recommendations, and other resources by inviting voices from across the AI community and beyond to share insights that can be synthesized into actionable guidance.",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0084#4",
+          "locator": "About",
+          "text": "Partnership on AI (PAI) is a non-profit partnership of academic, civil society, industry, and media organizations",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -7712,6 +7772,18 @@
           "locator": "Research menu",
           "text": "AI, Labor, and the Economy",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0085#7",
+          "locator": "Featured work",
+          "text": "Guidance for Safe Foundation Model Deployment",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0085#8",
+          "locator": "Featured work",
+          "text": "Strengthening the AI Assurance Ecosystem A map of the AI assurance ecosystem and recommendations to address key needs.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -8826,6 +8898,36 @@
           "locator": "Appendix B, Updates to the Preparedness Framework",
           "text": "We will review and potentially update the Preparedness Framework for continued sufficiency at least once a year.",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0095#64",
+          "locator": "§1 Introduction",
+          "text": "We currently focus this work on three areas of frontier capability, which we call Tracked Categories",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0095#65",
+          "locator": "Changes in version 2, item 2",
+          "text": "Also, we are removing terms “low” and “medium” from the Framework, because those levels were not operationally involved in the execution of our Preparedness work.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0095#66",
+          "locator": "§3.2 Testing scope",
+          "text": "any significant change in the deployment conditions of an existing model (e.g., enabling finetuning, releasing weights, or significant new features) that makes the existing Capabilities Report or Safeguards Report no longer reasonably applicable",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0095#67",
+          "locator": "§3.2 Testing scope",
+          "text": "incremental updates or distilled models with unexpectedly significant increases in capability.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0095#68",
+          "locator": "§3.3 Capability threshold determinations",
+          "text": "Prior to deployment, every covered model undergoes the suite of Scalable Evaluations.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -8838,16 +8940,6 @@
         "published": "2025-04-15"
       },
       "fetches": [
-        {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:24:51Z",
-          "run": "2026-10-10-baseline",
-          "via": "headless Chromium (openai.com returns a Cloudflare 403 to curl); rendered DOM saved",
-          "status": "ok",
-          "note": "copy saved by a research subagent",
-          "sha256": "05a8a7fd70f6b652",
-          "bytes": 353336
-        },
         {
           "date": "2026-11-06",
           "at": "2026-11-06T18:13:21Z",
@@ -8883,6 +8975,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
           "sha256": "a3e3a9bb89063675",
           "bytes": 332358
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T05:03:31Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl -sSL -A 'Mozilla/5.0', 2026-11-30 (plain HTML served; openai.com intermittently serves a Cloudflare challenge to repeat fetches)",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "e44f737264a458f9",
+          "bytes": 334126
         }
       ],
       "passages": [
@@ -8897,6 +8999,18 @@
           "locator": "Sharper capability categories",
           "text": "Persuasion risks will be handled outside the Preparedness Framework, including via our Model Spec",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0096#3",
+          "locator": "Header",
+          "text": "April 15, 2025 Publication Safety Our updated Preparedness Framework",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0096#4",
+          "locator": "Para. 1",
+          "text": "We’re releasing an update to our Preparedness Framework, our process for tracking and preparing for advanced AI capabilities that could introduce new risks of severe harm.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -9601,6 +9715,24 @@
           "locator": "Introduction",
           "text": "Where required or appropriate, involve external parties to help inform and guide the approach.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0102#28",
+          "locator": "§2.1.2 Deployment Mitigations",
+          "text": "Developing and improving a suite of safeguards targeting the capability, which may include measures such as safety post-training, monitoring and analysis, account moderation, jailbreak detection and patching, user verification, and bug bounties.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0102#29",
+          "locator": "ML R&D and Misalignment deployment mitigations",
+          "text": "include measures such as limiting affordances, monitoring and escalation, auditing, and alignment training, in addition to measures for preventing large-scale misuse.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0102#30",
+          "locator": "Deployment mitigations, residual risk factors",
+          "text": "may suggest that the refusal rate and jailbreak robustness together imply that",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -9693,6 +9825,18 @@
           "locator": "FSF 3.1: Introducing tracked capability levels",
           "text": "As of April 17, 2026, we are adding Tracked Capability Levels (TCLs) in certain domains to our Frontier Safety Framework",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0103#4",
+          "locator": "Header",
+          "text": "Updated April 17, 2026",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0103#5",
+          "locator": "FSF 3.1: Introducing tracked capability levels",
+          "text": "As of April 17, 2026, we are adding Tracked Capability Levels (TCLs) in certain domains to our",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -12032,6 +12176,18 @@
           "locator": "Body",
           "text": "Established in November 2024, the Network brings together Australia, Canada, the European Union, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom and the United States",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0123#17",
+          "locator": "Body para. 4",
+          "text": "Established in November 2024, the Network brings together Australia, Canada, the European Union, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom and the United States to build shared scientific understanding and internationally recognised approaches for measuring and evaluating the capabilities of advanced",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0123#18",
+          "locator": "Body para. 5",
+          "text": "Since its creation, the Network has exchanged knowledge on AI evaluation and measurement to help countries align on best practices.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -12189,6 +12345,12 @@
           "locator": "Addressing open questions",
           "text": "The French National Institute for AI Evaluation and Security (INESIA) published",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0124#15",
+          "locator": "Closing",
+          "text": "After gathering in Seoul, Network members will align on further best practices that address common issues at the forefront of evaluation science, with particular attention given to agentic capabilities.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -12473,6 +12635,12 @@
           "locator": "Body para. 3",
           "text": "CAISI’s participation in the Network aims to further technical AI practices",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0126#8",
+          "locator": "Body para. 2",
+          "text": "The International Network was founded by the Center for AI Standards and Innovation (CAISI) in November 2024 and focuses on strengthening the science that underpins AI evaluation.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -12577,6 +12745,12 @@
           "locator": "Header",
           "text": "Published 21 May 2024",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0127#6",
+          "locator": "para. 2.4",
+          "text": "the sharing of information about models, including their capabilities, limitations, and risks as appropriate; the monitoring of AI harms and safety incidents",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -12672,6 +12846,12 @@
           "locator": "International AI safety cooperation",
           "text": "Through NAAIMES (International Network for Advanced AI Measurement, Evaluation and Science; formerly Network of AI Safety Institutes), the AI Office collaborates with international partners on technical tools for AI governance.",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0128#5",
+          "locator": "International AI safety cooperation",
+          "text": "Where appropriate, joint situational awareness and communication channels for effective incident response are established.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -13654,6 +13834,30 @@
           "locator": "Action 6",
           "text": "These may include securing model weights and, algorithms, servers, and datasets",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0137#3",
+          "locator": "Preamble",
+          "text": "This non-exhaustive list of actions is discussed and elaborated as a living document to build on the existing OECD AI Principles in response to the recent developments in advanced AI systems",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0137#4",
+          "locator": "Action 1",
+          "text": "Take appropriate measures throughout the development of advanced AI systems, including prior to and throughout their deployment and placement on the market, to identify, evaluate, and mitigate risks across the AI lifecycle.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0137#5",
+          "locator": "Action 4",
+          "text": "Work towards responsible information sharing and reporting of incidents among organizations developing advanced AI systems",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0137#6",
+          "locator": "Action 7",
+          "text": "Develop and deploy reliable content authentication and provenance mechanisms, where technically feasible",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -13921,6 +14125,48 @@
           "locator": "Article 23(1)",
           "text": "The Conference of the Parties shall be composed of representatives of the Parties to this Convention.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0140#9",
+          "locator": "Art. 3(1)(a)",
+          "text": "Each Party shall apply this Convention to the activities within the lifecycle of artificial intelligence systems undertaken by public authorities, or private actors acting on their behalf.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0140#10",
+          "locator": "Art. 3(1)(b)",
+          "text": "Each Party shall address risks and impacts arising from activities within the lifecycle of artificial intelligence systems by private actors to the extent not covered in subparagraph a in a manner conforming with the object and purpose of this Convention.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0140#11",
+          "locator": "Art. 16(1) Risk and impact management framework",
+          "text": "Each Party shall, taking into account the principles set forth in Chapter III, adopt or maintain measures for the identification, assessment, prevention and mitigation of risks posed by artificial intelligence systems",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0140#12",
+          "locator": "Art. 14(1) Remedies",
+          "text": "adopt or maintain measures to ensure the availability of accessible and effective remedies for violations of human rights resulting from the activities within the lifecycle of artificial intelligence systems.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0140#13",
+          "locator": "Art. 26(1)-(2) Effective oversight mechanisms",
+          "text": "Each Party shall establish or designate one or more effective mechanisms to oversee compliance with the obligations in this Convention. … Each Party shall ensure that such mechanisms exercise their duties independently and impartially",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0140#14",
+          "locator": "Art. 23(2) Conference of the Parties",
+          "text": "The Parties shall consult periodically with a view to: … facilitating the effective application and implementation of this Convention",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0140#15",
+          "locator": "Art. 30(3) Entry into force",
+          "text": "This Convention shall enter into force on the first day of the month following the expiration of a period of three months after the date on which five signatories, including at least three member States of the Council of Europe, have expressed their consent to be bound",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -14029,6 +14275,12 @@
           "locator": "Title block",
           "text": "OJ L, 2026/1080, 13.5.2026",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0141#7",
+          "locator": "Article 3",
+          "text": "The Convention shall be implemented in the Union exclusively through Regulation (EU) 2024/1689",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -14126,6 +14378,24 @@
           "locator": "Recommendation on the Ethics of AI, intro",
           "text": "In November 2021, UNESCO's 193 Member States adopted the first global standard on AI ethics: the Recommendation on the Ethics of Artificial Intelligence.",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0142#5",
+          "locator": "Introduction",
+          "text": "In November 2021, UNESCO's 193 Member States adopted the first global standard on AI ethics: the Recommendation on the Ethics of Artificial Intelligence.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0142#6",
+          "locator": "Core principles, 5. Responsibility and accountability",
+          "text": "AI systems should be auditable and traceable. There should be oversight, impact assessment, audit and due diligence mechanisms in place",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0142#7",
+          "locator": "Areas of policy action",
+          "text": "Key policy areas operationalise the values and principles set out in the Recommendation.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -14520,6 +14790,12 @@
           "locator": "Publications",
           "text": "Preliminary Report (01 July) Thematic Brief on AI Agents, Misalignment and the Risk of Losing Human Control (21 September)",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0145#5",
+          "locator": "Latest Releases",
+          "text": "Thematic Brief on AI Capacity-Building (22 November)",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -29679,6 +29955,16 @@
           "content_type": "application/pdf",
           "sha256": "5a01d327df6dd81f",
           "bytes": 656253
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T05:03:32Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl -sSL -A 'Mozilla/5.0', 2026-11-30",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "5a01d327df6dd81f",
+          "bytes": 656253
         }
       ],
       "passages": [
@@ -29747,6 +30033,84 @@
           "locator": "Table 1: Risk Thresholds (searched)",
           "text": "[Observation, not a quotation] The Security Mitigations column ties heightened access controls to model weights and protections against tampering or exfiltration to the high and critical thresholds, and says moderate-or-lower security measures depend on the deployment strategy; no specific controls, security levels or standards (e.g. RAND levels, NIST) are named. The text does not mention SB 53, the TFAIA, RAISE or the EU Code of Practice.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0305#12",
+          "locator": "Introduction",
+          "text": "The Framework currently focuses on catastrophic risks in three areas: Chemical & Biological, Cybersecurity, and Loss of Control.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#13",
+          "locator": "Table 1: Risk Thresholds, Critical",
+          "text": "Develop With Mitigations … Proceed with development of the Frontier AI only if catastrophic risks are within acceptable levels.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#14",
+          "locator": "Table 1: Risk Thresholds, High",
+          "text": "Deploy With Mitigations … Proceed with deployment of the Frontier AI only if sufficient mitigations are defined, implemented and validated to reduce risk to that of a moderate or lower model.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#15",
+          "locator": "§2.2.1 Preparedness Reports",
+          "text": "We will publish a preparedness report for each closed or open Frontier AI release in a timely manner in connection with the deployment",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#16",
+          "locator": "§2.2.1 Preparedness Reports, trigger 1",
+          "text": "Release of new Frontier AI that has been pre-trained from scratch.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#17",
+          "locator": "§2.2.1 Preparedness Reports",
+          "text": "Prior to controlled deployments … we will conduct preliminary preparedness assessments.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#18",
+          "locator": "§2.2.1 Preparedness report content",
+          "text": "evaluation methodology, including details about elicitation, time and resources spent, and access given to internal and external evaluators.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#19",
+          "locator": "§4.2 Chemical and Biological assessment design",
+          "text": "assess both hazardous capabilities and refusal using an elicitation strategy designed to assess the upper bound of model and system performance.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#20",
+          "locator": "§3 Evaluations and deployment context",
+          "text": "We will seek to account for the tools and scaffolding in the current ecosystem that could be leveraged to enhance the model's capabilities.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#21",
+          "locator": "§3.3 Risk thresholds",
+          "text": "Frontier AI that meets the high or critical risk threshold requires additional mitigations before deployment or before additional development respectively. The mitigations described in the remainder of the document are adaptive",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#22",
+          "locator": "Appendix II Change Log, April 7, 2026",
+          "text": "Critical threshold changed from \"Stop\" to \"Develop with Mitigations.\"",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#23",
+          "locator": "§2.1 Run Threat Modeling Exercises",
+          "text": "in consultation with external experts where",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#24",
+          "locator": "Whole document",
+          "text": "[Observation, not a quotation] Compared the v2.1 text (51 pp.) with v2: the general sentence 'We conduct risk assessments and assign risk thresholds with maximum elicitation in mind…' from v2 §2.2 no longer appears; v2.1 keeps the upper-bound elicitation strategy (§4.2) and the commitment to account for scaffolding and tooling (§3). Thresholds, Table 1 measures, preparedness-report triggers and governance roles are otherwise unchanged apart from formatting.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -30061,6 +30425,48 @@
           "locator": "Cover",
           "text": "Effective Date: 30 June 2026",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0307#30",
+          "locator": "§1 Introduction",
+          "text": "Our assessment of risk of loss of control includes risks from humans losing the ability to reliably direct, modify, or shut down a model",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0307#31",
+          "locator": "§2 model evaluations",
+          "text": "benchmarks, red-teaming and other methods of adversarial testing, human uplift studies",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0307#32",
+          "locator": "§2.3 Systemic risk acceptance determination",
+          "text": "to determine whether each identified systemic risk and the overall systemic risk are acceptable and, therefore, to proceed with the development",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0307#33",
+          "locator": "§2.4 Security mitigations",
+          "text": "xAI will maintain a documented Security Goal that identifies the threat actors against which",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0307#34",
+          "locator": "§4 Governance",
+          "text": "xAI maintains internal governance structures and practices designed to meet the requirements of applicable laws and ensure the implementation of the processes in this FAIF.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0307#35",
+          "locator": "§1 Introduction",
+          "text": "We will review this Framework periodically",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0307#36",
+          "locator": "Retrieval note",
+          "text": "[Observation, not a quotation] The original URL (…-99c40684.pdf, S-0108) returned HTTP 404 (NoSuchKey) on 2026-11-30; this re-hosted copy (…-f1f0c916.pdf) carries the same title and effective date 30 June 2026.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -30932,6 +31338,12 @@
           "locator": "Parties table",
           "text": "EU (European Union) 05-09-2024 15-05-2026 (R)",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0320#10",
+          "locator": "Parties table, all rows",
+          "text": "[Observation, not a quotation] Checked every row of the parties table (Albania to Uruguay) on 2026-11-30: only the EU (15-05-2026) and Bosnia and Herzegovina (28-10-2026) carry a ratification date, and the 'Entry into force' column is empty for every row. Page metadata DCTERMS.modified is still 2026-11-06, so nothing changed since the 23 Nov run.",
+          "retrieved": "2026-11-30"
         }
       ]
     },
@@ -36919,6 +37331,43 @@
           "locator": "Para. 1",
           "text": "Under the new rule, a licence will be required to export, re-export, or transfer (in-country) advanced semiconductors to Indonesia, Malaysia, Singapore, Thailand, or Brazil.",
           "retrieved": "2026-11-23"
+        }
+      ]
+    },
+    "S-0433": {
+      "url": "https://www.elysee.fr/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
+      "title": "Paris Call for AI safety and security",
+      "publisher": "Présidence de la République (Élysée)",
+      "type": "primary",
+      "dates": {
+        "published": "2026-11-09"
+      },
+      "fetches": [
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T05:03:33Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/09/paris-call-for-ai-safety-and-security",
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "8eb932b3f1f98425",
+          "bytes": 176461
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0433#1",
+          "locator": "Signatories",
+          "text": "Heads of States and Governments: Austria, Bahrain, Canada, Croatia, Cyprus, Denmark, Estonia, Finland, France, Germany, Iceland, Ireland, Kenya, Latvia, Liechtenstein, Luxembourg, Netherlands, Norway, Portugal, Spain.",
+          "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0433#2",
+          "locator": "Signatories",
+          "text": "The statement remains open to new endorsements and is being updated.",
+          "retrieved": "2026-11-30"
         }
       ]
     }

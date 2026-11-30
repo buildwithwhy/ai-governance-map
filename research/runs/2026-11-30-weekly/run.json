@@ -8,6 +8,121 @@
     "entries": [],
     "note": null
   },
-  "discovery": [],
+  "discovery": [
+    {
+      "area": "B3 multilateral bodies and processes; B3 industry bodies; B4 labs (discovery since 2026-11-23)",
+      "summary": "No new qualifying mechanism found. Primary pages checked: CoE treaty database (no change since 6 Nov), GDM Frontier Safety page (v3.1 newest), OpenAI Preparedness page (v2 newest), Meta v2.1 (no board committee yet announced as established), xAI 30 Jun 2026 edition (old URL 404, re-hosted copy), EU GPAI Code page (last update 25 Nov 2026; signatories unchanged), Élysée Paris Call (Iceland now among governments; civil-society list longer; still open), UN Scientific Panel (22 Nov capacity-building brief), AISI blog (research posts only), International AI Safety Report site (no new key update), OECD HAIP reports page (Q4 2026 submissions continue).",
+      "queries": [
+        "International Network for Advanced AI Measurement Evaluation and Science November 2026",
+        "OpenAI Preparedness Framework version 3 November 2026",
+        "Google DeepMind Frontier Safety Framework update November 2026",
+        "Meta board AI committee established superintelligence scaling framework November 2026",
+        "Council of Europe Framework Convention artificial intelligence ratification November 2026",
+        "OECD AI new recommendation or Hiroshima reporting framework November 2026",
+        "Frontier Model Forum announcement November 2026",
+        "International AI Safety Report key update November 2026",
+        "UN Independent International Scientific Panel on AI first report 2026 Global Dialogue AI Governance",
+        "World AI Cooperation Organization agreement ratification entry into force",
+        "xAI SpaceX frontier AI framework update 2026"
+      ],
+      "limits": "coe.int (Cloudflare block), x.ai (403 to curl) and frontiermodelforum.org/news (404) not read; UNESCO served a bot challenge after the run's own fetch; WAICO status taken only from search leads (P-0208 pending); headless browsing was not used.",
+      "candidates": [
+        {
+          "name": "Paris Declaration on AI Safety and Security: new endorsements (Iceland; longer civil-society list)",
+          "result": "update to existing entry",
+          "reason": "Pending P-0196 already raises the entry and gives no counts; the Élysée list now adds Iceland among governments and remains open. No new proposal.",
+          "proposal": "P-0196",
+          "sources": [
+            "S-0433"
+          ]
+        },
+        {
+          "name": "EU GPAI Code page update (25 Nov 2026)",
+          "result": "screened out",
+          "reason": "Signatory list and xAI sentence unchanged; no new signatory or chapter.",
+          "sources": [
+            "S-0003"
+          ]
+        },
+        {
+          "name": "GDM Frontier Safety Framework new version",
+          "result": "screened out",
+          "reason": "Frontier Safety page lists v3.1 (17 Apr 2026) as newest.",
+          "sources": [
+            "S-0302"
+          ]
+        },
+        {
+          "name": "OpenAI Preparedness Framework v3",
+          "result": "screened out",
+          "reason": "No new version found; announcement page still v2. Nov 2026 governance changes covered by P-0203/P-0204.",
+          "sources": [
+            "S-0096"
+          ]
+        },
+        {
+          "name": "Meta board AI committee",
+          "result": "screened out",
+          "reason": "Only the Oct 2026 commitment (in P-0149); v2.1 preface says the work is underway; nothing shows it established.",
+          "sources": [
+            "S-0305"
+          ]
+        },
+        {
+          "name": "xAI framework URL change",
+          "result": "screened out",
+          "reason": "Same 30 Jun 2026 edition re-hosted; the map links x.ai/safety, not the PDF. No new edition found.",
+          "sources": [
+            "S-0307"
+          ]
+        },
+        {
+          "name": "CoE AI Convention new ratifications",
+          "result": "screened out",
+          "reason": "Treaty database unchanged since 6 Nov (EU and Bosnia and Herzegovina; covered by P-0161).",
+          "sources": [
+            "S-0320"
+          ]
+        },
+        {
+          "name": "UN Scientific Panel thematic brief on AI capacity-building (22 Nov 2026)",
+          "result": "screened out",
+          "reason": "A research output of an existing entry; not a new mechanism.",
+          "sources": [
+            "S-0145"
+          ]
+        },
+        {
+          "name": "NAAIMES new guidance or convening",
+          "result": "screened out",
+          "reason": "No new Network publication since the Jul 2026 guidance; recent AISI blog posts are institute research.",
+          "sources": [
+            "S-0124"
+          ]
+        },
+        {
+          "name": "PAI assurance-ecosystem map and agent failure-detection framework",
+          "result": "screened out",
+          "reason": "Research and recommendations, not cross-firm commitments.",
+          "sources": [
+            "S-0085"
+          ]
+        },
+        {
+          "name": "World AI Cooperation Organization",
+          "result": "lead — source inaccessible",
+          "reason": "Search leads show no entry into force; already raised as P-0208 (recommend wait). Treaty status not re-read from an official source this run.",
+          "proposal": "P-0208",
+          "sources": []
+        },
+        {
+          "name": "International AI Safety Report new key update",
+          "result": "screened out",
+          "reason": "Report site shows the Feb 2026 report as latest.",
+          "sources": []
+        }
+      ]
+    }
+  ],
   "usage": null
 }
