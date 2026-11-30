@@ -677,18 +677,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:25:19Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.anthropic.com/responsible-scaling-policy",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "2fce0fcd715d43e0",
-          "bytes": 181873
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:00:41Z",
           "run": "2026-11-06-weekly",
@@ -735,6 +723,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "21e4256d17443f9b",
           "bytes": 204260
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:10Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.anthropic.com/responsible-scaling-policy",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "74e4c421eaaff7ef",
+          "bytes": 204118
         }
       ],
       "passages": [
@@ -907,18 +907,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:25:18Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www-cdn.anthropic.com/files/4zrzovbb/website/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
-          "content_type": "application/pdf",
-          "sha256": "6247b9e4001fd342",
-          "bytes": 304755
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:00:41Z",
           "run": "2026-11-06-weekly",
@@ -958,6 +946,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:09Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://assets.claude.com/0bacdc8440ea96e62a8766d99ebe1d4eea6d5f3a.pdf",
+          "content_type": "application/pdf",
+          "sha256": "6247b9e4001fd342",
+          "bytes": 304755
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:10Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -1227,18 +1227,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T16:29:14Z",
-          "run": "2026-10-10-trial1b",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www-cdn.anthropic.com/e670587677525f28df69b59e5fb4c22cc5461a17.pdf",
-          "content_type": "application/pdf",
-          "sha256": "a71bfa08a7fa4b75",
-          "bytes": 473604
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:00:42Z",
           "run": "2026-11-06-weekly",
@@ -1278,6 +1266,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:12Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://assets.claude.com/e670587677525f28df69b59e5fb4c22cc5461a17.pdf",
+          "content_type": "application/pdf",
+          "sha256": "a71bfa08a7fa4b75",
+          "bytes": 473604
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:12Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -1882,18 +1882,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:28:32Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.anthropic.com/news/compliance-framework-SB53",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "c597ebef2d2bfb9f",
-          "bytes": 117439
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:00:43Z",
           "run": "2026-11-06-weekly",
@@ -1940,6 +1928,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "a0d757614c6adae8",
           "bytes": 145580
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:12Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.anthropic.com/news/compliance-framework-SB53",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "c7d6963323a02d0a",
+          "bytes": 145713
         }
       ],
       "passages": [
@@ -1979,18 +1979,6 @@
         "adopted": "2025-12-19"
       },
       "fetches": [
-        {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:28:19Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06953&term=2025&Summary=Y&Actions=Y&Text=Y",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "2e8a6cf3aff05811",
-          "bytes": 36108
-        },
         {
           "date": "2026-11-06",
           "at": "2026-11-06T18:00:43Z",
@@ -2038,6 +2026,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "f468d0729e6872d7",
           "bytes": 36097
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:20Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S06953&term=2025&Summary=Y&Actions=Y&Text=Y",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "3cf3a8bc38d5fd8b",
+          "bytes": 36099
         }
       ],
       "passages": [
@@ -2452,18 +2452,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:17:19Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "3cac93ff98e6f616",
-          "bytes": 81551
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:00:45Z",
           "run": "2026-11-06-weekly",
@@ -2509,6 +2497,18 @@
           "final_url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
           "content_type": "text/html; charset=utf-8",
           "sha256": "a12f2bc705226bc1",
+          "bytes": 81551
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:11Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.gov.uk/government/publications/frontier-ai-safety-commitments-ai-seoul-summit-2024/frontier-ai-safety-commitments-ai-seoul-summit-2024",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "a2f8ec001549e02d",
           "bytes": 81551
         }
       ],
@@ -4378,18 +4378,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T16:49:15Z",
-          "run": "2026-10-10-trial1b",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.gov.cn/gongbao/2025/issue_12066/202505/content_7025478.html",
-          "content_type": "text/html",
-          "sha256": "8fd903c6a2eea148",
-          "bytes": 53974
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:02Z",
           "run": "2026-11-06-weekly",
@@ -4432,6 +4420,18 @@
           "via": "curl",
           "status": "error",
           "error": "curl: (35) Recv failure: Connection reset by peer"
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:06Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.gov.cn/gongbao/2025/issue_12066/202505/content_7025478.html",
+          "content_type": "text/html",
+          "sha256": "8fd903c6a2eea148",
+          "bytes": 53974
         }
       ],
       "passages": [
@@ -4533,18 +4533,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T16:49:35Z",
-          "run": "2026-10-10-trial1b",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202510/t20251028_449048.html",
-          "content_type": "text/html",
-          "sha256": "4ceadbbc782b676d",
-          "bytes": 18335
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:03Z",
           "run": "2026-11-06-weekly",
@@ -4584,6 +4572,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:07Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202510/t20251028_449048.html",
+          "content_type": "text/html",
+          "sha256": "4ceadbbc782b676d",
+          "bytes": 18335
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:07Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -4727,18 +4727,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T16:50:56Z",
-          "run": "2026-10-10-trial1b",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "http://www.npc.gov.cn/c2/c30834/202601/W020260105533918736222.pdf",
-          "content_type": "application/pdf",
-          "sha256": "35d226b3a46fd515",
-          "bytes": 413856
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:04Z",
           "run": "2026-11-06-weekly",
@@ -4778,6 +4766,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:56Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "http://www.npc.gov.cn/c2/c30834/202601/W020260105533918736222.pdf",
+          "content_type": "application/pdf",
+          "sha256": "35d226b3a46fd515",
+          "bytes": 413856
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:51:59Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -5085,18 +5085,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:17:20Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.gov.uk/government/news/historic-first-as-companies-spanning-north-america-asia-europe-and-middle-east-agree-safety-commitments-on-development-of-ai",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "f2b5ed65f65ca8f4",
-          "bytes": 123307
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:14Z",
           "run": "2026-11-06-weekly",
@@ -5142,6 +5130,18 @@
           "final_url": "https://www.gov.uk/government/news/historic-first-as-companies-spanning-north-america-asia-europe-and-middle-east-agree-safety-commitments-on-development-of-ai",
           "content_type": "text/html; charset=utf-8",
           "sha256": "1bd62fab7cf65226",
+          "bytes": 123323
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:11Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.gov.uk/government/news/historic-first-as-companies-spanning-north-america-asia-europe-and-middle-east-agree-safety-commitments-on-development-of-ai",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "696cb2f217e43ecf",
           "bytes": 123323
         }
       ],
@@ -8386,18 +8386,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:24:48Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
-          "content_type": "application/pdf",
-          "sha256": "fae6e4cc6f7212a0",
-          "bytes": 170399
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:39Z",
           "run": "2026-11-06-weekly",
@@ -8437,6 +8425,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:17Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://cdn.openai.com/pdf/18a02b5d-6b67-4cec-ab64-68cdfbddebcd/preparedness-framework-v2.pdf",
+          "content_type": "application/pdf",
+          "sha256": "fae6e4cc6f7212a0",
+          "bytes": 170399
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:17Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -9377,18 +9377,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:24:57Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
-          "content_type": "application/pdf",
-          "sha256": "ad10d2d240e0d557",
-          "bytes": 447155
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:43Z",
           "run": "2026-11-06-weekly",
@@ -9428,6 +9416,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:17Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://storage.googleapis.com/deepmind-media/DeepMind.com/Blog/strengthening-our-frontier-safety-framework/frontier-safety-framework_3-1.pdf",
+          "content_type": "application/pdf",
+          "sha256": "ad10d2d240e0d557",
+          "bytes": 447155
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:17Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -10003,14 +10003,6 @@
       "fetches": [
         {
           "date": "2026-11-06",
-          "at": "2026-11-06T18:13:21Z",
-          "run": "2026-11-06-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "HTTP 400 to headless Chromium request, 2026-11-06"
-        },
-        {
-          "date": "2026-11-06",
           "at": "2026-11-06T18:26:23Z",
           "run": "2026-11-06-weekly",
           "via": "curl",
@@ -10049,6 +10041,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:17Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://ai.meta.com/static-resource/Meta_Advanced-AI-Scaling-Framework-v2/",
+          "content_type": "application/pdf",
+          "sha256": "d87aa9bf00456ec7",
+          "bytes": 668289
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:17Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -10406,18 +10410,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:25:07Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://data.x.ai/2025-12-31-xai-frontier-artificial-intelligence-framework.pdf",
-          "content_type": "application/pdf",
-          "sha256": "aa01669c19fca50c",
-          "bytes": 251686
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:46Z",
           "run": "2026-11-06-weekly",
@@ -10457,6 +10449,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:18Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://data.x.ai/2025-12-31-xai-frontier-artificial-intelligence-framework.pdf",
+          "content_type": "application/pdf",
+          "sha256": "aa01669c19fca50c",
+          "bytes": 251686
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:18Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -10600,18 +10604,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:25:08Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.justice.gov/opa/pr/justice-department-intervenes-xai-lawsuit-challenging-colorados-algorithmic-discrimination",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "890416a5e8c1b8e9",
-          "bytes": 91152
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:46Z",
           "run": "2026-11-06-weekly",
@@ -10658,6 +10650,18 @@
           "content_type": "text/html; charset=UTF-8",
           "sha256": "aff97997d2eaf03a",
           "bytes": 92005
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:15Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.justice.gov/opa/pr/justice-department-intervenes-xai-lawsuit-challenging-colorados-algorithmic-discrimination",
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "e00210baa4fa4d71",
+          "bytes": 91999
         }
       ],
       "passages": [
@@ -10763,18 +10767,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:25:08Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www-cdn.anthropic.com/fc1b44717c85dc068bc6ba5024219938094694bd/Claude%20Opus%205.5%20System%20Card.pdf",
-          "content_type": "application/pdf",
-          "sha256": "7311c9c6bbb16d01",
-          "bytes": 17795106
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:49Z",
           "run": "2026-11-06-weekly",
@@ -10814,6 +10806,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:12Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://assets.claude.com/fc1b44717c85dc068bc6ba5024219938094694bd.pdf",
+          "content_type": "application/pdf",
+          "sha256": "7311c9c6bbb16d01",
+          "bytes": 17795106
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:13Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -10878,18 +10882,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:25:12Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www-cdn.anthropic.com/ceaf5c7ff2783855203fde8208ec311252dced5b/Claude%20Opus%205%20System%20Card.pdf",
-          "content_type": "application/pdf",
-          "sha256": "0950dae1ba6b341e",
-          "bytes": 16281258
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:01:50Z",
           "run": "2026-11-06-weekly",
@@ -10929,6 +10921,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:14Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://assets.claude.com/ceaf5c7ff2783855203fde8208ec311252dced5b.pdf",
+          "content_type": "application/pdf",
+          "sha256": "0950dae1ba6b341e",
+          "bytes": 16281258
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:14Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -15455,18 +15459,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:28:20Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "0f70c65349e951e2",
-          "bytes": 60271
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:02:16Z",
           "run": "2026-11-06-weekly",
@@ -15512,6 +15504,18 @@
           "final_url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
           "content_type": "text/html; charset=UTF-8",
           "sha256": "b6e5e7e4484f75c0",
+          "bytes": 60292
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:20Z",
+          "run": "2026-11-30-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.governor.ny.gov/news/ai-safety-governor-hochul-announces-next-steps-regulate-major-ai-developers-and-protect-new",
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "84934ef1645ac384",
           "bytes": 60292
         }
       ],
@@ -15678,18 +15682,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:28:21Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
-          "content_type": "application/pdf",
-          "sha256": "cba54050dcbe4b4d",
-          "bytes": 142316
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:02:17Z",
           "run": "2026-11-06-weekly",
@@ -15729,6 +15721,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:53:09Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+          "content_type": "application/pdf",
+          "sha256": "cba54050dcbe4b4d",
+          "bytes": 142316
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:19Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -23273,18 +23277,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:33:17Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-23092.pdf",
-          "content_type": "application/pdf",
-          "sha256": "5a557f9a153f1f40",
-          "bytes": 204973
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:02:46Z",
           "run": "2026-11-06-weekly",
@@ -23324,6 +23316,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:15Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.govinfo.gov/content/pkg/FR-2025-12-16/pdf/2025-23092.pdf",
+          "content_type": "application/pdf",
+          "sha256": "5a557f9a153f1f40",
+          "bytes": 204973
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:16Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -26551,18 +26555,6 @@
       },
       "fetches": [
         {
-          "date": "2026-10-10",
-          "at": "2026-10-10T18:34:30Z",
-          "run": "2026-10-10-baseline",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.justice.gov/ag/media/1422986/dl",
-          "content_type": "application/pdf",
-          "sha256": "efb3455943cb6c4e",
-          "bytes": 104807
-        },
-        {
           "date": "2026-11-06",
           "at": "2026-11-06T18:03:08Z",
           "run": "2026-11-06-weekly",
@@ -26602,6 +26594,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:16Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.justice.gov/ag/media/1422986/dl",
+          "content_type": "application/pdf",
+          "sha256": "efb3455943cb6c4e",
+          "bytes": 104807
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:16Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -29836,6 +29840,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T04:52:18Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf",
+          "content_type": "application/pdf",
+          "sha256": "4be128b1d79757b0",
+          "bytes": 204493
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:18Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -36022,6 +36038,18 @@
           "date": "2026-11-23",
           "at": "2026-11-23T05:07:15Z",
           "run": "2026-11-23-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "http://www.npc.gov.cn/c2/c30834/202611/t20261119_458889.html",
+          "content_type": "text/html",
+          "sha256": "6c4cb8df8afc73d6",
+          "bytes": 17700
+        },
+        {
+          "date": "2026-11-30",
+          "at": "2026-11-30T04:52:08Z",
+          "run": "2026-11-30-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
