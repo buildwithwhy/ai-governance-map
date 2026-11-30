@@ -1,5 +1,5 @@
 {
-  "next": 209,
+  "next": 210,
   "proposals": [
     {
       "id": "P-0001",
@@ -16514,9 +16514,13 @@
       "decision_log": [],
       "applied": null,
       "research": {
-        "status": "verified",
-        "missing": [],
-        "updated": "2026-11-06"
+        "status": "needs-research",
+        "missing": [
+          "FSI's team page on 2026-11-30 again lists Jeremy Pelter (Executive Vice President) and Aaron B. Frank (SVP and Director of Research) (S-0226#8, #9), contradicting this proposal's removal of them from the fsi context",
+          "re-check whether the 'independent evaluation' wording change (cov:eval) still holds on today's ai-labs and national-security pages"
+        ],
+        "updated": "2026-11-30",
+        "note": "2026-11-30 weekly run: evidence weakened; held for revision rather than put to the maintainer."
       }
     },
     {
@@ -23323,6 +23327,124 @@
         "status": "verified",
         "missing": [],
         "updated": "2026-11-23"
+      }
+    },
+    {
+      "id": "P-0209",
+      "fingerprint": "4f53cda18c2b",
+      "targets": [],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-11-30T05:08:01Z",
+          "run": "2026-11-30-weekly",
+          "author": "claude",
+          "title": "Korea AI Basic Act · Evaluation: the Act's safety duties name safety, trustworthiness and explanation, not fairness",
+          "kind": "flag",
+          "changes": [],
+          "why": "Readers are told the Korean statute requires fairness evaluations; the binding duties the note describes do not mention fairness, so the note attributes to the Act a requirement it does not contain.",
+          "rationale": "Art. 32(1) requires lifecycle risk identification, assessment and mitigation for high-compute AI (klri-act a32) with results submitted to MSIT (a32b); Art. 34(1) requires measures 'to ensure the safety and trustworthiness of high-impact AI', starting with risk management measures (a34) and including explanation of outputs, criteria and training data (a34k). Neither article nor the Decree's implementing Arts. 24 and 27 uses 공정/fairness (klri-act nofair; klri-decree a27, nofair); fairness appears only among basic-plan topics (klri-act plan). Option a states what the Act requires; recommended. Option b keeps 'fairness', defensible only if a forthcoming MSIT notice under Art. 34(2) adds it.",
+          "evidence": [
+            {
+              "source": "S-0426",
+              "passage": "S-0426#10",
+              "stance": "supports",
+              "supports": "Art. 32 lifecycle risk assessment"
+            },
+            {
+              "source": "S-0426",
+              "passage": "S-0426#12",
+              "stance": "supports",
+              "supports": "Art. 34 measures aim at safety and trustworthiness"
+            },
+            {
+              "source": "S-0426",
+              "passage": "S-0426#13",
+              "stance": "supports",
+              "supports": "explanation measures"
+            },
+            {
+              "source": "S-0426",
+              "passage": "S-0426#16",
+              "stance": "supports",
+              "supports": "no fairness in Arts. 32/34"
+            },
+            {
+              "source": "S-0426",
+              "passage": "S-0426#15",
+              "stance": "supports",
+              "supports": "fairness only as basic-plan topic"
+            },
+            {
+              "source": "S-0427",
+              "passage": "S-0427#5",
+              "stance": "supports",
+              "supports": "Decree implements Art. 34 risk management measures"
+            },
+            {
+              "source": "S-0427",
+              "passage": "S-0427#6",
+              "stance": "supports",
+              "supports": "no fairness in Decree duties"
+            }
+          ],
+          "uncertainty": "MSIT's public notice setting the specific Art. 34 measures (Art. 34(2)) was not retrieved (law.go.kr refuses automated clients) and could mention fairness or bias. The KLRI English text is an unofficial translation; the Korean text was checked too.",
+          "confidence": "medium",
+          "question": "The evaluation note says Korea's provider-led evaluations cover 'safety, fairness, and transparency'. Arts. 32 and 34 of the Act and the Enforcement Decree frame the duties as safety and trustworthiness, with explanation measures for high-impact AI; fairness is named only as a basic-plan topic. Reword, or keep?",
+          "knock_on_notes": {
+            "entry:kr-ai:context": "checked, still accurate (no mention of fairness)"
+          },
+          "unverified_carryover": [
+            "Less prescriptive than the EU AI Act on methodology."
+          ],
+          "conflict_resolution": null,
+          "options": [
+            {
+              "key": "a",
+              "label": "Reword to safety, trustworthiness and explanation",
+              "changes": [
+                {
+                  "op": "set_cov",
+                  "entity": "kr-ai",
+                  "cat": "eval",
+                  "from": "Risk management plans are required for high-impact and high-performance AI — provider-led evaluations covering safety, fairness, and transparency. Less prescriptive than the EU AI Act on methodology.",
+                  "to": "Risk management plans are required for high-impact and high-performance AI — provider-led evaluations covering safety and trustworthiness, with explanation of high-impact AI outputs. Less prescriptive than the EU AI Act on methodology."
+                }
+              ]
+            },
+            {
+              "key": "b",
+              "label": "Keep as is",
+              "changes": []
+            }
+          ],
+          "recommended": "a",
+          "knock_on": [
+            "entry:aisi-net:desc",
+            "entry:other-aisis:desc",
+            "gap:eval",
+            "gap:timing",
+            "faq:which-ai-laws-are-binding-with-penalties",
+            "faq:what-is-the-difference-between-layer-2-and-layer",
+            "text:footer-sources"
+          ],
+          "hash": "bddecdf3120c"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "updated": "2026-11-30"
       }
     }
   ]

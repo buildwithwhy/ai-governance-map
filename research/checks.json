@@ -230,17 +230,15 @@
     },
     "entry:eu-aia:cov:timing": {
       "last_attempt": {
-        "run": "2026-11-16-weekly",
-        "date": "2026-11-16",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
-          "S-0002",
-          "S-0041",
-          "S-0043"
+          "S-0434"
         ],
         "proposals": [],
-        "note": "Factual core verified: post-market monitoring is a high-risk provider duty (Art 72(1)); the AI Office supervises GPAI models under Art 88(1); conformity/registration duties are pre-market (Art 49(1)); high-risk Chapter III sections now apply from 2 Dec 2027 / 2 Aug 2028 (Omnibus). The closing claim 'The first regulation to formally split the lifecycle this way' is comparative.",
+        "note": "Factual core re-checked in the OJ text: post-market monitoring is a high-risk provider duty (Art 72(1)); exclusive Commission/AI Office supervision of GPAI (Art 88(1)); pre-market registration (Art 49(1)). 'The first regulation to formally split the lifecycle this way' is comparative.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "99e7c3721f44"
       },
@@ -298,16 +296,15 @@
     },
     "entry:eu-aia:cov:mit": {
       "last_attempt": {
-        "run": "2026-11-16-weekly",
-        "date": "2026-11-16",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
-          "S-0002",
-          "S-0041"
+          "S-0434"
         ],
         "proposals": [],
-        "note": "Factual core verified: prohibited practices (Art 5(1)); FRIA (Art 27(1)) and registration (Art 49(1)) for high-risk; GPAI copyright policy (Art 53(1)(c)); Art 50(2) machine-readable marking (Omnibus gives pre-Aug-2026 systems until 2 Dec 2026); systemic-risk mitigations (Art 55). 'The most comprehensive deployment-mitigation regime in any binding instrument' is comparative.",
+        "note": "Factual core re-checked: prohibited practices (Art 5(1)); FRIA (Art 27(1)); registration (Art 49(1)); copyright policy (Art 53(1)(c)); machine-readable marking (Art 50(2)); systemic-risk duties (Art 55). Application dates as amended by the Omnibus not re-checked here. 'The most comprehensive deployment-mitigation regime in any binding instrument' is comparative.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "ac8028526a61"
       },
@@ -2354,17 +2351,16 @@
     },
     "edge:fsi|us-frontier-access-eo": {
       "last_attempt": {
-        "run": "2026-11-09-weekly",
-        "date": "2026-11-09",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
           "S-0038",
-          "S-0222",
-          "S-0223"
+          "S-0222"
         ],
         "proposals": [],
-        "note": "EO 14409 §3(b) sets up a voluntary framework for developers to engage the government and provide access to covered frontier models (eo14409 p1); FSI describes its role as translating lab findings for government (fsi-home p1; fsi-labs p1). Neither source links the two; 'bears on' is an analytic connection.",
+        "note": "EO 14409 §3(b) directs design of a voluntary framework with AI developers; FSI describes translation between labs and government. Neither links the two; 'bears on' is analytic.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "8e39ed4885a0"
       },
@@ -2784,38 +2780,28 @@
     },
     "edge:eu-aio|eu-genai-code": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0045",
-          "S-0046",
-          "S-0058",
-          "S-0059",
-          "S-0060",
-          "S-0041"
+          "S-0045"
         ],
         "proposals": [],
-        "note": "New entry P-0020, written from these sources today and applied; text matches them.",
+        "note": "Commission page: the code was drawn up by independent experts in a multi-stakeholder process facilitated by the AI Office.",
         "missing": null,
         "hash": "010edbd5f003"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0045",
-          "S-0046",
-          "S-0058",
-          "S-0059",
-          "S-0060",
-          "S-0041"
+          "S-0045"
         ],
         "proposals": [],
-        "note": "New entry P-0020, written from these sources today and applied; text matches them.",
+        "note": "Commission page: the code was drawn up by independent experts in a multi-stakeholder process facilitated by the AI Office.",
         "missing": null,
         "hash": "010edbd5f003"
       }
@@ -5888,56 +5874,56 @@
     },
     "edge:metr|rsp": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0112"
         ],
         "proposals": [],
-        "note": "Opus 5.5 system card (Sep 2026): pre-deployment capability testing with METR (AI R&D automation).",
+        "note": "Opus 5.5 system card (22 Sep 2026) §2.3.6: pre-deployment capability testing with METR on AI R&D automation.",
         "missing": null,
         "hash": "1ecdc328c50f"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0112"
         ],
         "proposals": [],
-        "note": "Opus 5.5 system card (Sep 2026): pre-deployment capability testing with METR (AI R&D automation).",
+        "note": "Opus 5.5 system card (22 Sep 2026) §2.3.6: pre-deployment capability testing with METR on AI R&D automation.",
         "missing": null,
         "hash": "1ecdc328c50f"
       }
     },
     "edge:uk-aisi|rsp": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0113"
         ],
         "proposals": [],
-        "note": "Opus 5 system card (Jul 2026): UK AISI given an earlier/pre-release snapshot for cyber and misalignment testing.",
+        "note": "Opus 5 system card §3.3.6 and §6.4.8: UK AISI given an earlier/pre-release snapshot for cyber and misalignment testing.",
         "missing": null,
         "hash": "5de8d07556b8"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0113"
         ],
         "proposals": [],
-        "note": "Opus 5 system card (Jul 2026): UK AISI given an earlier/pre-release snapshot for cyber and misalignment testing.",
+        "note": "Opus 5 system card §3.3.6 and §6.4.8: UK AISI given an earlier/pre-release snapshot for cyber and misalignment testing.",
         "missing": null,
         "hash": "5de8d07556b8"
       }
@@ -7708,15 +7694,15 @@
     },
     "entry:ca-sb53:cov:thresh": {
       "last_attempt": {
-        "run": "2026-11-16-weekly",
-        "date": "2026-11-16",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
           "S-0150"
         ],
         "proposals": [],
-        "note": "Two tiers verified (§22757.11(i)–(j); transparency report and incident duties on 'frontier developers', framework and civil penalty on 'large frontier developers'). The list of developers the law 'anchors against' (Anthropic, OpenAI, Google, Microsoft, Meta, xAI) is not in the statute.",
+        "note": "Two tiers re-verified in the chaptered text (§22757.11(i)–(j); transparency report §22757.12(c) and incident reporting §22757.13(c) on frontier developers). The statute names no developers.",
         "missing": "An official list or filings showing which developers meet both thresholds (Cal OES or AG publish none); Anthropic's own SB 53 framework confirms only Anthropic.",
         "hash": "ec2f4b19f72b"
       },
@@ -8958,96 +8944,102 @@
     },
     "entry:uk-aisi": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0193",
           "S-0195",
-          "S-0196"
+          "S-0196",
+          "S-0194"
         ],
         "proposals": [],
-        "note": "Link works; AISI is a research organisation within DSIT (pow 2 advisory consistent; King's Speech 2026 adds no statutory powers). Renamed 14 Feb 2025 (aisi-rename p1–p2); 'more than 30 frontier systems' (aisi-trends p2).",
+        "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
         "missing": null,
         "hash": "60e9c68357e5"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0193",
           "S-0195",
-          "S-0196"
+          "S-0196",
+          "S-0194"
         ],
         "proposals": [],
-        "note": "Link works; AISI is a research organisation within DSIT (pow 2 advisory consistent; King's Speech 2026 adds no statutory powers). Renamed 14 Feb 2025 (aisi-rename p1–p2); 'more than 30 frontier systems' (aisi-trends p2).",
+        "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
         "missing": null,
         "hash": "60e9c68357e5"
       }
     },
     "entry:uk-aisi:desc": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0193",
           "S-0195",
-          "S-0196"
+          "S-0196",
+          "S-0194"
         ],
         "proposals": [],
-        "note": "Link works; AISI is a research organisation within DSIT (pow 2 advisory consistent; King's Speech 2026 adds no statutory powers). Renamed 14 Feb 2025 (aisi-rename p1–p2); 'more than 30 frontier systems' (aisi-trends p2).",
+        "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
         "missing": null,
         "hash": "5e4ca85e44f8"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0193",
           "S-0195",
-          "S-0196"
+          "S-0196",
+          "S-0194"
         ],
         "proposals": [],
-        "note": "Link works; AISI is a research organisation within DSIT (pow 2 advisory consistent; King's Speech 2026 adds no statutory powers). Renamed 14 Feb 2025 (aisi-rename p1–p2); 'more than 30 frontier systems' (aisi-trends p2).",
+        "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
         "missing": null,
         "hash": "5e4ca85e44f8"
       }
     },
     "entry:uk-aisi:cov": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0193",
           "S-0195",
-          "S-0196"
+          "S-0196",
+          "S-0194"
         ],
         "proposals": [],
-        "note": "Link works; AISI is a research organisation within DSIT (pow 2 advisory consistent; King's Speech 2026 adds no statutory powers). Renamed 14 Feb 2025 (aisi-rename p1–p2); 'more than 30 frontier systems' (aisi-trends p2).",
+        "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
         "missing": null,
         "hash": "3631c26630b2"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0193",
           "S-0195",
-          "S-0196"
+          "S-0196",
+          "S-0194"
         ],
         "proposals": [],
-        "note": "Link works; AISI is a research organisation within DSIT (pow 2 advisory consistent; King's Speech 2026 adds no statutory powers). Renamed 14 Feb 2025 (aisi-rename p1–p2); 'more than 30 frontier systems' (aisi-trends p2).",
+        "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
         "missing": null,
         "hash": "3631c26630b2"
       }
@@ -9352,56 +9344,60 @@
     },
     "entry:other-aisis": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0123"
         ],
         "proposals": [],
-        "note": "Link resolves to the Dec 2025 GOV.UK release on the Network; jur mu matches the multi-country content (P-0011); pow 2 advisory and active consistent.",
+        "note": "Link live: the GOV.UK Network release lists Australia, Canada, EU, France, Japan, Kenya, Korea, Singapore, UK and US; jur mu fits the multi-country entry; pow 2 and active consistent.",
         "missing": null,
         "hash": "d2f4709cb60c"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0123"
         ],
         "proposals": [],
-        "note": "Link resolves to the Dec 2025 GOV.UK release on the Network; jur mu matches the multi-country content (P-0011); pow 2 advisory and active consistent.",
+        "note": "Link live: the GOV.UK Network release lists Australia, Canada, EU, France, Japan, Kenya, Korea, Singapore, UK and US; jur mu fits the multi-country entry; pow 2 and active consistent.",
         "missing": null,
         "hash": "d2f4709cb60c"
       }
     },
     "entry:other-aisis:cov": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
-        "outcome": "no_change",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
+        "outcome": "changed",
         "scope": "external",
         "sources": [
           "S-0123"
         ],
-        "proposals": [],
-        "note": "Link resolves to the Dec 2025 GOV.UK release on the Network; jur mu matches the multi-country content (P-0011); pow 2 advisory and active consistent.",
+        "proposals": [
+          "P-0173"
+        ],
+        "note": "The 'timing' assignment rests on pre-deployment arrangements no inspected source documents; pending P-0173 raises removing the timing note, which would change this coverage set. elicit and eval not contradicted.",
         "missing": null,
         "hash": "3631c26630b2"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
-        "outcome": "no_change",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
+        "outcome": "changed",
         "scope": "external",
         "sources": [
           "S-0123"
         ],
-        "proposals": [],
-        "note": "Link resolves to the Dec 2025 GOV.UK release on the Network; jur mu matches the multi-country content (P-0011); pow 2 advisory and active consistent.",
+        "proposals": [
+          "P-0173"
+        ],
+        "note": "The 'timing' assignment rests on pre-deployment arrangements no inspected source documents; pending P-0173 raises removing the timing note, which would change this coverage set. elicit and eval not contradicted.",
         "missing": null,
         "hash": "3631c26630b2"
       }
@@ -10159,102 +10155,96 @@
     },
     "entry:averi": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0210",
-          "S-0213",
           "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "501(c)(3) (averi-home p1); launched 15 Jan 2026 with flagship report (averi-updates p1); Brundage executive director, formerly led OpenAI policy research (averi-team p1–p2); auditing-capacity focus (averi-flagship p3).",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "0d60b8384fb3"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0210",
-          "S-0213",
           "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "501(c)(3) (averi-home p1); launched 15 Jan 2026 with flagship report (averi-updates p1); Brundage executive director, formerly led OpenAI policy research (averi-team p1–p2); auditing-capacity focus (averi-flagship p3).",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "0d60b8384fb3"
       }
     },
     "entry:averi:desc": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0210",
-          "S-0213",
           "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "501(c)(3) (averi-home p1); launched 15 Jan 2026 with flagship report (averi-updates p1); Brundage executive director, formerly led OpenAI policy research (averi-team p1–p2); auditing-capacity focus (averi-flagship p3).",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "98d4bbcbd51e"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0210",
-          "S-0213",
           "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "501(c)(3) (averi-home p1); launched 15 Jan 2026 with flagship report (averi-updates p1); Brundage executive director, formerly led OpenAI policy research (averi-team p1–p2); auditing-capacity focus (averi-flagship p3).",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "98d4bbcbd51e"
       }
     },
     "entry:averi:cov": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0210",
-          "S-0213",
           "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "501(c)(3) (averi-home p1); launched 15 Jan 2026 with flagship report (averi-updates p1); Brundage executive director, formerly led OpenAI policy research (averi-team p1–p2); auditing-capacity focus (averi-flagship p3).",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "cd02e5419308"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0210",
-          "S-0213",
           "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "501(c)(3) (averi-home p1); launched 15 Jan 2026 with flagship report (averi-updates p1); Brundage executive director, formerly led OpenAI policy research (averi-team p1–p2); auditing-capacity focus (averi-flagship p3).",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "cd02e5419308"
       }
@@ -10337,56 +10327,64 @@
     },
     "edge:averi|metr": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0210",
+          "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "METR and Apollo Research staff co-authored AVERI's launch report (averi-flagship p2), consistent with 'builds on'.",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "edbee1b15bb3"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0210",
+          "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "METR and Apollo Research staff co-authored AVERI's launch report (averi-flagship p2), consistent with 'builds on'.",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "edbee1b15bb3"
       }
     },
     "edge:averi|apollo": {
       "last_attempt": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0210",
+          "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "METR and Apollo Research staff co-authored AVERI's launch report (averi-flagship p2), consistent with 'builds on'.",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "f1b4f03e21bb"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0210",
+          "S-0214",
           "S-0212"
         ],
         "proposals": [],
-        "note": "METR and Apollo Research staff co-authored AVERI's launch report (averi-flagship p2), consistent with 'builds on'.",
+        "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
         "missing": null,
         "hash": "f1b4f03e21bb"
       }
@@ -10659,8 +10657,8 @@
     },
     "edge:cais|fsi": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
@@ -10669,7 +10667,7 @@
           "S-0226"
         ],
         "proposals": [],
-        "note": "Confirmed: launched 2 Jun 2026 as a Washington, DC-based organisation by CAIS, translating between frontier AI and the National Security Enterprise (caisfsi). Not confirmed now: the CAIS affiliation. FSI's redesigned site calls it 'an independent, nonpartisan think tank', no longer says 'at the Center for AI Safety', never mentions CAIS, and shows its own board (Harris as chair). CAIS's announcement (unchanged) still says 'Frontier Security Institute at CAIS'.",
+        "note": "Confirmed: CAIS established FSI on 2 Jun 2026 as a Washington, DC-based translation layer to the National Security Enterprise. Still not confirmed: the current CAIS affiliation. FSI's site calls itself 'an independent, nonpartisan think tank' and never mentions CAIS. Also noted 30 Nov: the team page again lists Jeremy Pelter (Executive Vice President) and Aaron B. Frank (SVP and Director of Research), which bears on pending P-0154's premise that they were dropped (titles differ from the map's 'COO' and 'research director').",
         "missing": "A current statement from CAIS or FSI (or a corporate/IRS filing) on whether FSI remains a CAIS affiliate or has been spun out.",
         "hash": "86a04259e223"
       },
@@ -10738,8 +10736,8 @@
     },
     "entry:fsi:desc": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
@@ -10748,7 +10746,7 @@
           "S-0226"
         ],
         "proposals": [],
-        "note": "Confirmed: launched 2 Jun 2026 as a Washington, DC-based organisation by CAIS, translating between frontier AI and the National Security Enterprise (caisfsi). Not confirmed now: the CAIS affiliation. FSI's redesigned site calls it 'an independent, nonpartisan think tank', no longer says 'at the Center for AI Safety', never mentions CAIS, and shows its own board (Harris as chair). CAIS's announcement (unchanged) still says 'Frontier Security Institute at CAIS'.",
+        "note": "Confirmed: CAIS established FSI on 2 Jun 2026 as a Washington, DC-based translation layer to the National Security Enterprise. Still not confirmed: the current CAIS affiliation. FSI's site calls itself 'an independent, nonpartisan think tank' and never mentions CAIS. Also noted 30 Nov: the team page again lists Jeremy Pelter (Executive Vice President) and Aaron B. Frank (SVP and Director of Research), which bears on pending P-0154's premise that they were dropped (titles differ from the map's 'COO' and 'research director').",
         "missing": "A current statement from CAIS or FSI (or a corporate/IRS filing) on whether FSI remains a CAIS affiliate or has been spun out.",
         "hash": "09f31026ad9c"
       },
@@ -11042,38 +11040,34 @@
     },
     "entry:uk-ofcom:cov:mit": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
-        "outcome": "inaccessible",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
+        "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0435",
           "S-0243",
-          "S-0244",
-          "S-0414"
+          "S-0244"
         ],
         "proposals": [],
-        "note": "Verified: codes recommend (not mandate) CSAM hash matching and swift takedown; following them counts as compliance (EM para 6.2); NCII hash-matching measure added 2026; no AI-specific measure in the illegal-content codes. Not verified: the age-assurance measures of the children's codes.",
-        "missing": "Ofcom Protection of Children Codes text (ofcom.org.uk refuses automated clients) to confirm the age-assurance clause",
+        "note": "Now verified from the GOV.UK official-documents copy of the Protection of Children Code (u2u) as laid before Parliament: age-assurance measures (PCU B1, highly effective age assurance) and following the codes counts as compliance (para 1.5). Illegal-content codes recommend swift takedown (ICU C2.2) and CSAM hash matching (ICU C9), with no AI-specific measure; NCII hash-matching measure (EM para 4.4). Whether later amendments changed PCU B1 was not checked.",
+        "missing": null,
         "hash": "be5ad8cefb92"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
-        "outcome": "changed",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
+        "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0241",
+          "S-0435",
           "S-0243",
-          "S-0244",
-          "S-0245",
-          "S-0246"
+          "S-0244"
         ],
-        "proposals": [
-          "P-0078"
-        ],
-        "note": "Duties are not limited to Category 1; codes have no AI-specific provisions; new s.216A power.",
+        "proposals": [],
+        "note": "Now verified from the GOV.UK official-documents copy of the Protection of Children Code (u2u) as laid before Parliament: age-assurance measures (PCU B1, highly effective age assurance) and following the codes counts as compliance (para 1.5). Illegal-content codes recommend swift takedown (ICU C2.2) and CSAM hash matching (ICU C9), with no AI-specific measure; NCII hash-matching measure (EM para 4.4). Whether later amendments changed PCU B1 was not checked.",
         "missing": null,
-        "hash": "460c3f964a43"
+        "hash": "be5ad8cefb92"
       }
     },
     "entry:uk-ofcom:cov": {
@@ -11154,16 +11148,15 @@
     },
     "entry:uk-ico": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "inaccessible",
         "scope": "external",
         "sources": [
-          "S-0250",
-          "S-0252"
+          "S-0250"
         ],
         "proposals": [],
-        "note": "pow 4 supported by DPA 2018 s.157 fines; name and status consistent with the Information Commission taking over functions. The link (ico.org.uk) could not be fetched: the request was refused in this environment.",
+        "note": "pow 4 supported by DPA 2018 s.157 fines. ico.org.uk refuses automated clients; the UK Government Web Archive copy was also refused (HTTP 405), so the link was not re-fetched.",
         "missing": "A successful fetch of https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/ to confirm the link is live and on topic",
         "hash": "0627001c794f"
       },
@@ -11365,15 +11358,15 @@
     },
     "entry:uk-ico:cov:eval": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "inaccessible",
         "scope": "external",
         "sources": [
           "S-0416"
         ],
         "proposals": [],
-        "note": "DPIA duty for high-risk processing using new technologies confirmed (UK GDPR Art 35(1)). The AI Auditing Framework clause depends on ico.org.uk, which could not be fetched.",
+        "note": "DPIA duty for high-risk processing using new technologies confirmed (UK GDPR Art 35(1)). The AI Auditing Framework clause depends on ico.org.uk.",
         "missing": "ICO Guidance on AI and data protection / AI auditing framework pages on ico.org.uk",
         "hash": "3c7f4f52b029"
       },
@@ -11480,17 +11473,19 @@
     },
     "entry:us-ftc:cov:mit": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "inaccessible",
         "scope": "external",
         "sources": [
           "S-0238",
-          "S-0239"
+          "S-0239",
+          "S-0436",
+          "S-0437"
         ],
         "proposals": [],
-        "note": "Verified: Rytr order set aside 22 Dec 2025; EO 14365 s.7 on preemption of state laws mandating deceptive AI outputs; the proposed statement says such state laws are impliedly preempted; AI deception cases including facial-recognition claims (IntelliVision). Not verified: Operation AI Comply (Sept 2024, five cases) and the Rite Aid five-year facial-recognition ban, which the inspected sources do not mention.",
-        "missing": "FTC press releases or orders for Operation AI Comply (Sept 2024) and Rite Aid (ftc.gov refuses automated clients)",
+        "note": "Verified: Rytr order set aside; EO 14365 s.7; implied preemption in the proposed statement; DoNotPay (Sept 2024) and Rytr (Oct 2024) AI-claims cases; Rite Aid banned from using AI facial recognition (FTC press release of 19 Dec 2023, cited in the Federal Register). Not verified: the 'Operation AI Comply' name and its five cases, and the five-year length of the Rite Aid ban; the map's '(2024)' for Rite Aid may refer to the order's entry, while the announcement was Dec 2023.",
+        "missing": "FTC press releases or the Rite Aid stipulated order (ftc.gov refuses automated clients) for Operation AI Comply (Sept 2024, five cases) and the five-year Rite Aid ban and its date",
         "hash": "a0bedb421f5f"
       },
       "last_success": {
@@ -11509,17 +11504,19 @@
     },
     "entry:us-ftc:context": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "inaccessible",
         "scope": "external",
         "sources": [
           "S-0238",
-          "S-0239"
+          "S-0239",
+          "S-0436",
+          "S-0437"
         ],
         "proposals": [],
-        "note": "Verified: Rytr order set aside 22 Dec 2025; EO 14365 s.7 on preemption of state laws mandating deceptive AI outputs; the proposed statement says such state laws are impliedly preempted; AI deception cases including facial-recognition claims (IntelliVision). Not verified: Operation AI Comply (Sept 2024, five cases) and the Rite Aid five-year facial-recognition ban, which the inspected sources do not mention.",
-        "missing": "FTC press releases or orders for Operation AI Comply (Sept 2024) and Rite Aid (ftc.gov refuses automated clients)",
+        "note": "Verified: Rytr order set aside; EO 14365 s.7; implied preemption in the proposed statement; DoNotPay (Sept 2024) and Rytr (Oct 2024) AI-claims cases; Rite Aid banned from using AI facial recognition (FTC press release of 19 Dec 2023, cited in the Federal Register). Not verified: the 'Operation AI Comply' name and its five cases, and the five-year length of the Rite Aid ban; the map's '(2024)' for Rite Aid may refer to the order's entry, while the announcement was Dec 2023.",
+        "missing": "FTC press releases or the Rite Aid stipulated order (ftc.gov refuses automated clients) for Operation AI Comply (Sept 2024, five cases) and the five-year Rite Aid ban and its date",
         "hash": "90de9186581a"
       },
       "last_success": {
@@ -11635,16 +11632,15 @@
     },
     "entry:au-esafety:context": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
-          "S-0254",
-          "S-0255"
+          "S-0254"
         ],
         "proposals": [],
-        "note": "Facts confirmed in Compilation No. 4 (current): 30,000 penalty units for breaching an industry standard (s 146) or a direction to comply with a code (s 143); 500 for removal-notice breaches (s 80); DIS standard mandates safeguards for generative AI. \"Business-disruption orders\" is a loose label for blocking, link-deletion and app-removal notices. The \"leading non-EU model\" and Five Eyes/Asia-Pacific influence sentence cannot be checked.",
+        "note": "Facts re-checked in Compilation No. 4: 30,000 penalty units for breaching an industry standard (s 146) or a direction to comply with a code (s 143); 500 for removal-notice breaches (s 80). 'Leading non-EU model' and Five Eyes/Asia-Pacific influence cannot be checked.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "a5adafeac6d4"
       },
@@ -12118,16 +12114,14 @@
     },
     "entry:imda:context": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "inaccessible",
         "scope": "external",
-        "sources": [
-          "S-0260"
-        ],
+        "sources": [],
         "proposals": [],
-        "note": "IMDA facts (Model Framework 2019, GenAI framework, AI Verify, Foundation) confirmed. The MAS clauses (Veritas 2019-2023; Guidelines on AI Risk Management issued Oct 2026, effective Oct 2027) could not be re-checked: mas.gov.sg returned a maintenance page. \"Adopted by major labs\", \"regional template\" and ASEAN claims are analytic.",
-        "missing": "MAS media release on the Guidelines on AI Risk Management and the Veritas page (mas.gov.sg unavailable on 23 Nov 2026)",
+        "note": "Not re-attempted: mas.gov.sg refuses automated clients and no other official copy of the MAS Guidelines on AI Risk Management or the Veritas page was found. IMDA facts were confirmed on 23 Nov.",
+        "missing": "MAS media release on the Guidelines on AI Risk Management and the Veritas page (mas.gov.sg refuses automated clients)",
         "hash": "67406ae3719e"
       },
       "last_success": {
@@ -12150,16 +12144,14 @@
     },
     "entry:imda:cov:acct": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "inaccessible",
         "scope": "external",
-        "sources": [
-          "S-0260"
-        ],
+        "sources": [],
         "proposals": [],
-        "note": "IMDA facts (Model Framework 2019, GenAI framework, AI Verify, Foundation) confirmed. The MAS clauses (Veritas 2019-2023; Guidelines on AI Risk Management issued Oct 2026, effective Oct 2027) could not be re-checked: mas.gov.sg returned a maintenance page. \"Adopted by major labs\", \"regional template\" and ASEAN claims are analytic.",
-        "missing": "MAS media release on the Guidelines on AI Risk Management and the Veritas page (mas.gov.sg unavailable on 23 Nov 2026)",
+        "note": "Not re-attempted: mas.gov.sg refuses automated clients and no other official copy of the MAS Guidelines on AI Risk Management or the Veritas page was found. IMDA facts were confirmed on 23 Nov.",
+        "missing": "MAS media release on the Guidelines on AI Risk Management and the Veritas page (mas.gov.sg refuses automated clients)",
         "hash": "223b99426f93"
       },
       "last_success": {
@@ -12227,15 +12219,13 @@
     },
     "entry:jp-sectors": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "inaccessible",
         "scope": "external",
-        "sources": [
-          "S-0418"
-        ],
+        "sources": [],
         "proposals": [],
-        "note": "name, layer, jur, pow 2 and status consistent with the MIC copy of Guidelines v1.2 (soft law). The METI link returned HTTP 403 to automated clients.",
+        "note": "Not re-attempted: meti.go.jp refuses automated clients; the link can only be confirmed on the METI site.",
         "missing": "A successful fetch of https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/20260331_report.html (meti.go.jp refuses automated clients)",
         "hash": "defd57422696"
       },
@@ -12723,16 +12713,15 @@
     },
     "entry:nist-rmf:desc": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
-          "S-0182",
-          "S-0421"
+          "S-0182"
         ],
         "proposals": [],
-        "note": "Facts confirmed: RMF 2023, GenAI Profile 2024, revision under the AI Action Plan, Critical Infrastructure Profile concept note 7 Apr 2026, project ongoing (no draft yet). \"De facto global reference\" cannot be checked.",
+        "note": "Facts re-confirmed: RMF released 26 Jan 2023, GenAI Profile 26 Jul 2024, revision under the AI Action Plan, Critical Infrastructure concept note 7 Apr 2026. 'De facto global reference' cannot be checked.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "32abcbeaa68f"
       },
@@ -13963,17 +13952,15 @@
     },
     "entry:cn-genai:context": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
-          "S-0290",
-          "S-0422",
-          "S-0423"
+          "S-0290"
         ],
         "proposals": [],
-        "note": "Factual core verified: Art. 17 assessment and filing limited to services with public-opinion or mobilisation capacity; Art. 7 lawful training data; Arts. 4 and 14 content moderation; Art. 20 blocking of non-compliant offshore services; active enforcement including take-downs and an order to go offline (CAC Jul 2026 campaign; Sep 2026 cases). The closing judgement that enforcement 'operates as much through industrial policy as through fines' is analytic; the cases seen use warnings, correction and take-down orders rather than fines, which is consistent but does not test the comparison.",
+        "note": "Measures re-checked: Art. 17 assessment and algorithm filing limited to services with public-opinion or mobilisation capacity; Art. 7 lawful data; Art. 20 measures against non-compliant offshore services. Enforcement cases not re-fetched (verified 23 Nov). The closing judgement on industrial policy versus fines is analytic.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "a390342495cb"
       },
@@ -14391,8 +14378,8 @@
     },
     "entry:kr-ai:context": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
@@ -14400,7 +14387,7 @@
           "S-0427"
         ],
         "proposals": [],
-        "note": "Factual core verified: tiered duties for high-impact AI (Art. 34) and high-compute AI (Art. 32; Decree Art. 24: ≥10^26 FLOPs plus state-of-the-art and broad-serious-risk criteria, all required), risk management measures (Art. 34(1)1), results submitted to MSIT (Art. 32(2)), generative-AI labelling (Art. 31(2)), state AI Safety Research Institute (Art. 12), fine cap KRW 30M (Art. 43). 'Penalty caps are deliberately low … mirroring Japan's approach and contrasting with the EU's prescriptive route' is a comparative judgement.",
+        "note": "Factual core re-checked: Art. 32 high-compute duties (Decree Art. 24: all criteria required), Art. 34 risk management measures, results to MSIT (Art. 32(2)), fine cap KRW 30M (Art. 43). 'Deliberately low … mirroring Japan … contrasting with the EU' is comparative.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "e46b2ed960c7"
       },
@@ -14489,28 +14476,34 @@
     },
     "entry:kr-ai:cov:eval": {
       "last_attempt": {
-        "run": "2026-11-23-weekly",
-        "date": "2026-11-23",
-        "outcome": "unresolved",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
+        "outcome": "changed",
         "scope": "external",
         "sources": [
-          "S-0426"
+          "S-0426",
+          "S-0427"
         ],
-        "proposals": [],
-        "note": "Risk management measures for high-impact AI (Art. 34(1)1) and lifecycle risk identification, assessment and mitigation for high-compute AI (Art. 32(1)1) support 'provider-led evaluations'. Art. 34 measures aim at safety and trustworthiness and include explanation (transparency); neither Art. 32 nor Art. 34 mentions fairness. Strictly, Art. 32 requires a risk management system (위험관리체계), not a 'plan'. 'Less prescriptive than the EU AI Act on methodology' is comparative.",
-        "missing": "comparative/analytic claim; not verifiable from sources. Also: a source for 'fairness' as an evaluation dimension (the MSIT notice under Art. 34(2), not retrieved) or a decision to drop the word.",
+        "proposals": [
+          "P-0209"
+        ],
+        "note": "Arts. 32 and 34 and the Decree name safety, trustworthiness and explanation; 'fairness' is not an evaluation dimension in them. Raised as a question; the closing comparison with the EU stays unverified carryover.",
+        "missing": null,
         "hash": "4ed113b4c0e4"
       },
       "last_success": {
-        "run": "2026-10-10-baseline",
-        "date": "2026-10-10",
-        "outcome": "no_change",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
+        "outcome": "changed",
         "scope": "external",
         "sources": [
-          "S-0293"
+          "S-0426",
+          "S-0427"
         ],
-        "proposals": [],
-        "note": "eval: risk management plan for high-impact AI (Art. 34(1)1) and lifecycle risk identification, assessment and mitigation for high-compute systems (Art. 32(1)). timing: lifecycle-wide duties with results submitted to MSIT (Art. 32(2)); the submission details are set by MSIT notice (Art. 32(3)) rather than decree, a minor nuance. mit: prior notice and labelling of generative AI outputs (Art. 31). 'Less prescriptive/burdensome than the EU' remarks are analytic.",
+        "proposals": [
+          "P-0209"
+        ],
+        "note": "Arts. 32 and 34 and the Decree name safety, trustworthiness and explanation; 'fairness' is not an evaluation dimension in them. Raised as a question; the closing comparison with the EU stays unverified carryover.",
         "missing": null,
         "hash": "4ed113b4c0e4"
       }
@@ -14925,16 +14918,16 @@
     },
     "gap:elicit": {
       "last_attempt": {
-        "run": "2026-11-16-weekly",
-        "date": "2026-11-16",
+        "run": "2026-11-30-weekly",
+        "date": "2026-11-30",
         "outcome": "unresolved",
         "scope": "external",
         "sources": [
-          "S-0002",
+          "S-0434",
           "S-0044"
         ],
         "proposals": [],
-        "note": "Checked: the AI Act addresses elicitation only through adversarial-testing language (Art 55(1)(a)); the non-binding GPAI Code explicitly requires state-of-the-art elicitation (Appendix 3.2). The claims about where elicitation work happens (UK AISI, METR, Apollo, labs) belong to other groups' entries, and 'If those organisations stopped, no binding regulation would compensate' is analytic.",
+        "note": "Checked: the AI Act reaches elicitation only via adversarial-testing language (Art 55(1)(a)); the non-binding GPAI Code requires at least state-of-the-art elicitation (Appendix 3.2). 'If those organisations stopped, no binding regulation would compensate' is analytic.",
         "missing": "comparative/analytic claim; not verifiable from sources",
         "hash": "590f5e9ae810"
       },

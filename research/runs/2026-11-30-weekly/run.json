@@ -122,6 +122,122 @@
           "sources": []
         }
       ]
+    },
+    {
+      "area": "B1 national: Australia",
+      "summary": "Checked for a bill or exposure draft for the 'Australian AI Standards' legislation announced 10 Nov 2026. The PM's release says further details will come 'in due course'; no bill or exposure draft found. aph.gov.au bills list returned HTTP 403.",
+      "queries": [
+        "Australian AI Standards bill exposure draft November 2026",
+        "pm.gov.au release 10 Nov 2026",
+        "aph.gov.au Bills before Parliament (403)"
+      ],
+      "limits": "APH and ParlInfo not accessible; consultation pages of DISR not searched individually.",
+      "candidates": [
+        {
+          "name": "Australian AI Standards legislation (frontier AI safety protections, new regulator)",
+          "result": "screened out",
+          "reason": "Announcement of intent only; no bill, exposure draft or consultation text yet (RUBRIC §1). Recheck next run.",
+          "sources": [
+            "S-0430"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B1 national: US federal, EU, UK, China, Korea, Japan, Singapore",
+      "summary": "FR API since 23 Nov: no new presidential AI document, FTC AI action or NIST rule; ITA notice on the American SI Exports Program (On-Demand Consortia) under EO 14320. Searches for new EU AI Office guidance, UK AI measures, CAC rules, MSIT notices, J-AISI and IMDA announcements found nothing new since 23 Nov that could be opened as a primary source.",
+      "queries": [
+        "FR API publication_date>=2026-11-23 term=\"artificial intelligence\"",
+        "FR API publication_date>=2026-11-23 term=\"super intelligence\"",
+        "FR API publication_date>=2026-11-23 type=PRESDOCU",
+        "EU AI Office guidelines general-purpose AI November 2026",
+        "China Cyberspace Administration artificial intelligence rules November 2026",
+        "Korea MSIT AI Basic Act notice high-impact AI November 2026",
+        "Japan AI Safety Institute OR Singapore IMDA AI announcement late November 2026",
+        "AI Security Institute announcement November 2026"
+      ],
+      "limits": "Search snippets only for non-US jurisdictions; cac.gov.cn, msit.go.kr and EC newsroom not crawled; mofa.go.jp refused (403).",
+      "candidates": [
+        {
+          "name": "American SI Exports Program: On-Demand Consortia (ITA, 27 Nov 2026)",
+          "result": "screened out",
+          "reason": "Export-promotion programme under EO 14320; does not govern development, evaluation or deployment safety.",
+          "sources": []
+        },
+        {
+          "name": "Japan-ASEAN AI safety and security partnership (17 Nov 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "MOFA PDF returned HTTP 403; secondary snippet only.",
+          "sources": []
+        },
+        {
+          "name": "CAC filing system for internet information services using new technologies (9 Nov 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "Primary CAC notice not located; snippet suggests a general new-technology filing system rather than an AI-specific measure.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B2 states",
+      "summary": "No new frontier/GPAI statute enacted or passed since 23 Nov found; most recent is Illinois (Jul 2026), already handled (P-0180).",
+      "queries": [
+        "state frontier AI safety bill signed November 2026"
+      ],
+      "limits": "Legislatures mostly out of session; snippet-level search only.",
+      "candidates": []
+    },
+    {
+      "area": "B3 institutes, evaluators, compute and NIST/CAISI",
+      "summary": "NIST CAISSI published an initial public draft, NIST SP 2400-801 Practices for Evaluating SI-Driven Uplift (24 Nov 2026; comments to 22 Feb 2027). BIS added seven Malaysia/Singapore/Thailand entities for advanced-computing diversion risk (25 Nov). Apollo published its embedded-evaluation pilot with OpenAI (16 Nov) and METR an assessment of AI R&D acceleration at Anthropic (Oct 2026); both are covered by pending lab proposals. Nothing new from AVERI, CAIS or FSI beyond FSI's team-page change (noted on fsi:desc).",
+      "queries": [
+        "CAISI NIST guidance frontier AI November 2026",
+        "nist.gov/caisi news",
+        "FR API agencies=industry-and-security-bureau publication_date>=2026-11-23",
+        "FR API agencies=national-institute-of-standards-and-technology publication_date>=2026-11-23",
+        "METR OR Apollo Research OR AVERI new report November 2026",
+        "metr.org home",
+        "apolloresearch.ai/blog",
+        "averi.org/updates",
+        "frontiersecurityinstitute.org"
+      ],
+      "limits": "Other B1 jurisdictions' export controls not searched; CAIS blog not re-crawled.",
+      "candidates": [
+        {
+          "name": "NIST SP 2400-801 (initial public draft) Practices for Evaluating SI-Driven Uplift",
+          "result": "update to existing entry",
+          "reason": "Draft voluntary CAISI evaluation guidance; could be mentioned in the caisi entry (outside this group's items). Not drafted: draft for comment, and caisi wording belongs to another group.",
+          "sources": [
+            "S-0438"
+          ]
+        },
+        {
+          "name": "BIS Entity List additions for advanced-computing diversion (25 Nov 2026)",
+          "result": "screened out",
+          "reason": "Routine enforcement of existing controls; no change to the bis entry's described regime.",
+          "sources": [
+            "S-0439"
+          ]
+        },
+        {
+          "name": "Apollo embedded-evaluation pilot with OpenAI (16 Nov 2026)",
+          "result": "update to existing entry",
+          "reason": "Covered by pending P-0203 (OpenAI embedded independent assessments).",
+          "proposal": "P-0203",
+          "sources": [
+            "S-0440"
+          ]
+        },
+        {
+          "name": "METR independent assessment of AI R&D acceleration at Anthropic (Oct 2026)",
+          "result": "update to existing entry",
+          "reason": "Related to pending P-0190 (embedded METR evaluator at Anthropic).",
+          "proposal": "P-0190",
+          "sources": [
+            "S-0203"
+          ]
+        }
+      ]
     }
   ],
   "usage": null
