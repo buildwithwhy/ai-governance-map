@@ -3,7 +3,7 @@
   "label": "Weekly audit 2026-11-30",
   "partial": true,
   "started_at": "2026-11-30T04:51:16Z",
-  "finished_at": null,
+  "finished_at": "2026-11-30T05:29:32Z",
   "scope": {
     "entries": [],
     "note": null
@@ -240,5 +240,12 @@
       ]
     }
   ],
-  "usage": null
+  "usage": "about $19",
+  "highlights": [
+    "Coverage: 74 items checked, 68 against outside sources (39 no change, 3 changed, 18 unresolved — mostly comparative wording — 8 inaccessible) and 6 internally. This week's set was the last 68 items still resting on their 10 Oct verification, which completes the first eight-week rotation: every item that can be verified has now been re-verified since 1 Nov. 26 items still rest on 10 Oct because every re-check since has ended unresolved (a comparative claim) or inaccessible (ico.org.uk, ftc.gov, meti.go.jp, mas.gov.sg, coe.int); 68 items have never been verified for the same reasons. 273 sources behind earlier checks were re-fetched (253 retrieved): no material change — the EU GPAI Code page was updated on 25 Nov with the same 22 signatories (Meta still absent), and a NIST listing and Apollo's home page rotated content.",
+    "P-0154 (FSI) is now held as 'needs research': FSI's team page again lists Jeremy Pelter and Aaron Frank, whom the proposal removes, so it is not put to you this week. New question P-0209: the Korea evaluation note names 'fairness', but the Act's duties (Arts. 32 and 34) and the Decree name safety, trustworthiness and explanation (recommended: reword). The Meta coverage notes were compared against v2.1 for the first time and hold (the rename itself is P-0149).",
+    "Awaiting your decision in total: 59 proposals (37 corrections, 1 new entry, 21 questions with drafted options and a recommendation); held: P-0154 and P-0187 (White House Accord, no official text). No answers have been saved on the page since 6 Nov, so nothing has been applied for five runs; the oldest pending proposals date from 6 Nov.",
+    "Discovery since 23 Nov: NIST CAISSI published draft SP 2400-801 on evaluating SI-driven uplift (24 Nov, comments to 22 Feb 2027), logged as an update to the CAISI entry; Australia's AI Standards legislation still has no bill or exposure draft; BIS Entity List additions (25 Nov) screened out as routine; the Paris Call's endorsement list grew (Iceland added; P-0196 gives no counts). No new framework versions, no new state frontier law.",
+    "Nothing was applied, so the map's content date stays 11 Oct 2026. Process note: the first headless-browser pass stopped early and its recording step logged 16 unattempted sources as failures; those records were removed and the second pass's real outcomes kept."
+  ]
 }
