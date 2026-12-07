@@ -68,8 +68,8 @@
     },
     "entry:eu-aia:context": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -78,13 +78,13 @@
           "S-0150"
         ],
         "proposals": [],
-        "note": "OJ text: 10^25 presumption (Art. 51(2)); evaluations incl. adversarial testing, serious-incident reporting and cybersecurity for systemic-risk GPAI (Art. 55(1)(a),(c),(d)); the Digital Omnibus does not amend Arts. 51 or 93. SB 53's frontier tier starts at 10^26 (S-0150#2), so every model above California's line is above the EU's, and models between 10^25 and 10^26 are covered only in the EU — the comparison follows from the thresholds. Prohibited practices, high-risk conformity assessment, FRIA and registration were verified at baseline (S-0002) and not re-quoted.",
+        "note": "OJ text: 10^25 presumption (Art. 51(2), x1); evaluations incl. adversarial testing, serious-incident reporting, cybersecurity (Art. 55(1)(a),(c),(d), x2-x4); copyright policy for all GPAI (x7); FRIA (x8); Art. 93(1)(c) restrict/withdraw/recall and Art. 88(1) AI Office enforcement (x5-x6). Digital Omnibus does not amend Arts. 51, 55 or 93 (eu-omni y1). SB 53 frontier tier at 10^26 (sb53 z1), so the comparison follows. Prohibited practices, conformity assessment and registration are headings of the same text, not re-quoted beyond FRIA.",
         "missing": null,
         "hash": "17be873e9bdb"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -93,7 +93,7 @@
           "S-0150"
         ],
         "proposals": [],
-        "note": "OJ text: 10^25 presumption (Art. 51(2)); evaluations incl. adversarial testing, serious-incident reporting and cybersecurity for systemic-risk GPAI (Art. 55(1)(a),(c),(d)); the Digital Omnibus does not amend Arts. 51 or 93. SB 53's frontier tier starts at 10^26 (S-0150#2), so every model above California's line is above the EU's, and models between 10^25 and 10^26 are covered only in the EU — the comparison follows from the thresholds. Prohibited practices, high-risk conformity assessment, FRIA and registration were verified at baseline (S-0002) and not re-quoted.",
+        "note": "OJ text: 10^25 presumption (Art. 51(2), x1); evaluations incl. adversarial testing, serious-incident reporting, cybersecurity (Art. 55(1)(a),(c),(d), x2-x4); copyright policy for all GPAI (x7); FRIA (x8); Art. 93(1)(c) restrict/withdraw/recall and Art. 88(1) AI Office enforcement (x5-x6). Digital Omnibus does not amend Arts. 51, 55 or 93 (eu-omni y1). SB 53 frontier tier at 10^26 (sb53 z1), so the comparison follows. Prohibited practices, conformity assessment and registration are headings of the same text, not re-quoted beyond FRIA.",
         "missing": null,
         "hash": "17be873e9bdb"
       }
@@ -5977,32 +5977,34 @@
     },
     "entry:aisr:desc": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "524c8c58a049"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "524c8c58a049"
       }
@@ -6026,126 +6028,136 @@
     },
     "entry:aisr:cov": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "6f4a7cb3c475"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "6f4a7cb3c475"
       }
     },
     "entry:aisr:cov:thresh": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "527168e89c84"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "527168e89c84"
       }
     },
     "entry:aisr:cov:eval": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "fc6e9133aa3e"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0121",
           "S-0120",
-          "S-0119"
+          "S-0119",
+          "S-0121",
+          "S-0122"
         ],
         "proposals": [],
-        "note": "Changed sources S-0120/S-0121: no new publication after 3 Feb 2026 (iasr-pubs p2); 2026 Report text unchanged (Bengio chair; sandbagging passage and glossary; no policy recommendations) (iasr-2026 p1-p3, p8). 'Literature review'/'baseline' phrasing is characterisation.",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "fc6e9133aa3e"
       }
     },
     "entry:aisr:cov:elicit": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0120",
+          "S-0119",
           "S-0121",
           "S-0122"
         ],
         "proposals": [],
-        "note": "2026 edition names sandbagging as an evaluation limitation (iasr-2026 p1); the 2025 edition questions red-teaming reliability and never uses 'sandbag' (iasr-2025 p1, p2).",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "a05d641a308c"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0120",
+          "S-0119",
           "S-0121",
           "S-0122"
         ],
         "proposals": [],
-        "note": "2026 edition names sandbagging as an evaluation limitation (iasr-2026 p1); the 2025 edition questions red-teaming reliability and never uses 'sandbag' (iasr-2025 p1, p2).",
+        "note": "No publication after the 2026 Report (3 Feb 2026) (aisr-pubs p1-p2). Bengio chairs, through 2026; no policy recommendations (aisr-about a1-a3). 2026 Report names sandbagging as an evaluation limitation and defines it (aisr-2026 r1-r2); describes evaluation gaps (r3) and threshold practice without setting thresholds (r4-r5). 2025 edition questions red-teaming reliability and never uses 'sandbag' (aisr-2025 q1-q2). 'Literature review', 'baseline' and 'across the AISI Network' framing is characterisation, carried over.",
         "missing": null,
         "hash": "a05d641a308c"
       }
@@ -6425,34 +6437,32 @@
     },
     "entry:aisi-net:cov:elicit": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "changed",
         "scope": "external",
         "sources": [
-          "S-0125",
-          "S-0124"
+          "S-0125"
         ],
         "proposals": [
           "P-0157"
         ],
-        "note": "The Jul 2026 guidance covers capability elicitation for automated evaluations only, and lists red-team testing and agentic evaluations as out of scope. The note's jailbreak, agentic-scaffolding and sandbagging claims are unsupported.",
+        "note": "Pending P-0157 already covers it: the Jul 2026 guidance puts red-team testing and agentic evaluations out of scope (naaimes-bp b1-b2). No newer Network guidance found in discovery.",
         "missing": null,
         "hash": "750c3ad0c3fd"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "changed",
         "scope": "external",
         "sources": [
-          "S-0125",
-          "S-0124"
+          "S-0125"
         ],
         "proposals": [
           "P-0157"
         ],
-        "note": "The Jul 2026 guidance covers capability elicitation for automated evaluations only, and lists red-team testing and agentic evaluations as out of scope. The note's jailbreak, agentic-scaffolding and sandbagging claims are unsupported.",
+        "note": "Pending P-0157 already covers it: the Jul 2026 guidance puts red-team testing and agentic evaluations out of scope (naaimes-bp b1-b2). No newer Network guidance found in discovery.",
         "missing": null,
         "hash": "750c3ad0c3fd"
       }
@@ -6639,84 +6649,80 @@
     },
     "entry:ai-summits": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0129",
-          "S-0132",
           "S-0130",
-          "S-0131",
-          "S-0068",
+          "S-0132",
+          "S-0069",
           "S-0133",
           "S-0134",
-          "S-0069"
+          "S-0034"
         ],
         "proposals": [],
-        "note": "Changed sources S-0130 and S-0132: unchanged in substance. New Delhi Declaration endorsed by 92 countries/IOs incl. UK, USA, EU (pib-decl p2, p3; the old observation failed on invisible U+2060 characters); Paris signatory list lacks UK and US (paris p2). Delhi commitments 13 signees (S-0069); Geneva 2027 and UAE 2028 (S-0133, S-0134, passages still found). Link impact.indiaai.gov.in retrieved today (S-0129).",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "a1ddfd11dfc6"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0129",
-          "S-0132",
           "S-0130",
-          "S-0131",
-          "S-0068",
+          "S-0132",
+          "S-0069",
           "S-0133",
           "S-0134",
-          "S-0069"
+          "S-0034"
         ],
         "proposals": [],
-        "note": "Changed sources S-0130 and S-0132: unchanged in substance. New Delhi Declaration endorsed by 92 countries/IOs incl. UK, USA, EU (pib-decl p2, p3; the old observation failed on invisible U+2060 characters); Paris signatory list lacks UK and US (paris p2). Delhi commitments 13 signees (S-0069); Geneva 2027 and UAE 2028 (S-0133, S-0134, passages still found). Link impact.indiaai.gov.in retrieved today (S-0129).",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "a1ddfd11dfc6"
       }
     },
     "entry:ai-summits:desc": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0129",
-          "S-0132",
           "S-0130",
-          "S-0131",
-          "S-0068",
+          "S-0132",
+          "S-0069",
           "S-0133",
           "S-0134",
-          "S-0069"
+          "S-0034"
         ],
         "proposals": [],
-        "note": "Changed sources S-0130 and S-0132: unchanged in substance. New Delhi Declaration endorsed by 92 countries/IOs incl. UK, USA, EU (pib-decl p2, p3; the old observation failed on invisible U+2060 characters); Paris signatory list lacks UK and US (paris p2). Delhi commitments 13 signees (S-0069); Geneva 2027 and UAE 2028 (S-0133, S-0134, passages still found). Link impact.indiaai.gov.in retrieved today (S-0129).",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "feaa04d0605f"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0129",
-          "S-0132",
           "S-0130",
-          "S-0131",
-          "S-0068",
+          "S-0132",
+          "S-0069",
           "S-0133",
           "S-0134",
-          "S-0069"
+          "S-0034"
         ],
         "proposals": [],
-        "note": "Changed sources S-0130 and S-0132: unchanged in substance. New Delhi Declaration endorsed by 92 countries/IOs incl. UK, USA, EU (pib-decl p2, p3; the old observation failed on invisible U+2060 characters); Paris signatory list lacks UK and US (paris p2). Delhi commitments 13 signees (S-0069); Geneva 2027 and UAE 2028 (S-0133, S-0134, passages still found). Link impact.indiaai.gov.in retrieved today (S-0129).",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "feaa04d0605f"
       }
@@ -6774,56 +6780,80 @@
     },
     "entry:ai-summits:cov": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0129",
+          "S-0130",
+          "S-0132",
+          "S-0069",
+          "S-0133",
+          "S-0134",
           "S-0034"
         ],
         "proposals": [],
-        "note": "Seoul commitments (titled 'Frontier AI Safety Commitments, AI Seoul Summit 2024') ask signatories to set intolerable-risk thresholds and publish safety frameworks (p3, p5); the summit itself sets none.",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "cb4096651cf7"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0129",
+          "S-0130",
+          "S-0132",
+          "S-0069",
+          "S-0133",
+          "S-0134",
           "S-0034"
         ],
         "proposals": [],
-        "note": "Seoul commitments (titled 'Frontier AI Safety Commitments, AI Seoul Summit 2024') ask signatories to set intolerable-risk thresholds and publish safety frameworks (p3, p5); the summit itself sets none.",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "cb4096651cf7"
       }
     },
     "entry:ai-summits:cov:thresh": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0129",
+          "S-0130",
+          "S-0132",
+          "S-0069",
+          "S-0133",
+          "S-0134",
           "S-0034"
         ],
         "proposals": [],
-        "note": "Seoul commitments (titled 'Frontier AI Safety Commitments, AI Seoul Summit 2024') ask signatories to set intolerable-risk thresholds and publish safety frameworks (p3, p5); the summit itself sets none.",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "d2b6ee059646"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
+          "S-0129",
+          "S-0130",
+          "S-0132",
+          "S-0069",
+          "S-0133",
+          "S-0134",
           "S-0034"
         ],
         "proposals": [],
-        "note": "Seoul commitments (titled 'Frontier AI Safety Commitments, AI Seoul Summit 2024') ask signatories to set intolerable-risk thresholds and publish safety frameworks (p3, p5); the summit itself sets none.",
+        "note": "Link impact.indiaai.gov.in live (impact i1). New Delhi Declaration endorsed by 92 incl. USA and EU (pib-decl d1-d3); Paris 2025 signatory list lacks US and UK (paris2025 s2); Delhi commitments 13 signees (delhi-commit c1-c2); Geneva 21-22 Jun 2027, fifth summit (geneva g1-g2); UAE hosts 2028 (wam-uae w1-w2). Seoul commitments ask firms to set thresholds and publish safety frameworks (seoul-commit k1-k3); the summit sets none. layer/jur/pow/status consistent with an L1 multilateral voluntary series.",
         "missing": null,
         "hash": "d2b6ee059646"
       }
@@ -6890,8 +6920,8 @@
     },
     "entry:oecd": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -6899,13 +6929,13 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "d6d3408ef984"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -6913,15 +6943,15 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "d6d3408ef984"
       }
     },
     "entry:oecd:desc": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -6929,13 +6959,13 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "6095c38f60cd"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -6943,45 +6973,49 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "6095c38f60cd"
       }
     },
     "entry:oecd:context": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
-        "outcome": "no_change",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
+        "outcome": "changed",
         "scope": "external",
         "sources": [
           "S-0136",
           "S-0135"
         ],
-        "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "proposals": [
+          "P-0160"
+        ],
+        "note": "Pending P-0160 covers the outdated 'human-centred' label: principle ii is 'respect for the rule of law, human rights and democratic values, including fairness and privacy' (oecd-legal o6). G20 adoption (o7, oecd-ai a3) and 2024 safety update (o8) still hold.",
         "missing": null,
         "hash": "f2fa6a0eef1d"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
-        "outcome": "no_change",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
+        "outcome": "changed",
         "scope": "external",
         "sources": [
           "S-0136",
           "S-0135"
         ],
-        "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "proposals": [
+          "P-0160"
+        ],
+        "note": "Pending P-0160 covers the outdated 'human-centred' label: principle ii is 'respect for the rule of law, human rights and democratic values, including fairness and privacy' (oecd-legal o6). G20 adoption (o7, oecd-ai a3) and 2024 safety update (o8) still hold.",
         "missing": null,
         "hash": "f2fa6a0eef1d"
       }
     },
     "entry:oecd:cov": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -6989,13 +7023,13 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "404315679482"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -7003,15 +7037,15 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "404315679482"
       }
     },
     "entry:oecd:cov:mit": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -7019,13 +7053,13 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "c6cf9d19d6c0"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -7033,15 +7067,15 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "c6cf9d19d6c0"
       }
     },
     "entry:oecd:cov:update": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -7049,13 +7083,13 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "0273de859c51"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -7063,15 +7097,15 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "0273de859c51"
       }
     },
     "entry:oecd:cov:acct": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -7079,13 +7113,13 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "34c2a98dc795"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
@@ -7093,7 +7127,7 @@
           "S-0135"
         ],
         "proposals": [],
-        "note": "Changed sources S-0135/S-0136: unchanged in substance. Adopted 22/05/2019, amended 03/05/2024; 38 Members + 12 Non-Members (latest Cambodia and Croatia, 15/05/2026) + EU = 50 countries plus the EU (oecd-legal p1-p3, p9); OECD.AI summary still says 47 (stale, p2). Five values-based principles and five recommendations; G20 principles drawn from them (oecd-ai p3-p5); 1.4 robustness/override/decommission (p4, p5); transparency and accountability principles (p6, p7); reporting to Council after five years and regularly thereafter (p8). 'De facto reference point' is characterisation.",
+        "note": "Adopted 22/05/2019, amended 03/05/2024 (oecd-legal o1-o2); 38 Members + 12 Non-Members + EU = 50 countries plus the EU, unchanged since May 2026 (o3-o5); OECD.AI still says 47 (stale, oecd-ai a2). Five principles incl. robustness/safety and accountability (o6, o10); 2024 override/decommission language (o8); report to Council five years after adoption and regularly thereafter (o9). Link oecd.ai/en/ai-principles live (oecd-ai a1). 'Encouraged to embed rather than report' is characterisation.",
         "missing": null,
         "hash": "34c2a98dc795"
       }
@@ -7490,20 +7524,16 @@
     },
     "entry:unesco:cov:acct": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
-        "outcome": "changed",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
+        "outcome": "inaccessible",
         "scope": "external",
-        "sources": [
-          "S-0143",
-          "S-0318",
-          "S-0319"
-        ],
+        "sources": [],
         "proposals": [
           "P-0159"
         ],
-        "note": "Monitoring is the Executive Board's responsibility, through periodic consultations and consolidated reports on Member State implementation (2025; next 2029). The Readiness Assessment Methodology is a voluntary diagnostic for interested Member States (para. 49).",
-        "missing": null,
+        "note": "Pending P-0159 already covers the monitoring error. unesco.org refused curl (empty reply) and timed out in headless Chromium today, so not re-read; no new UNESCO instrument found in discovery.",
+        "missing": "UNESCO Recommendation text (para. 49) and monitoring pages: unesco.org served a CAPTCHA bot challenge / empty replies on 2026-12-07; pending P-0159 already proposes the fix on evidence from 2026-11-30",
         "hash": "0eeddf2f01fc"
       },
       "last_success": {
@@ -14346,18 +14376,16 @@
     },
     "entry:kr-ai:desc": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
-        "outcome": "changed",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
+        "outcome": "inaccessible",
         "scope": "external",
-        "sources": [
-          "S-0350"
-        ],
+        "sources": [],
         "proposals": [
           "P-0182"
         ],
-        "note": "MSIT announced a deferral of 'at least one year', not a fixed 22 Jan 2027 start.",
-        "missing": null,
+        "note": "Pending P-0182 already covers the fixed Jan 22, 2027 date (MSIT announced 'at least one year'). korea.kr reset the connection (curl) and returned 502 (headless) today; no amendment found in discovery (secondary leads only).",
+        "missing": "MSIT policy news on korea.kr (connection reset to curl, HTTP 502 in headless Chromium on 2026-12-07); pending P-0182 already proposes the fix",
         "hash": "493d91827642"
       },
       "last_success": {
@@ -14724,8 +14752,8 @@
     },
     "entry:jp-ai:context": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "changed",
         "scope": "external",
         "sources": [
@@ -14734,13 +14762,13 @@
         "proposals": [
           "P-0183"
         ],
-        "note": "Art. 19 places the HQ in the Cabinet (Art. 22: headed by the PM; Art. 26: affairs handled by the Cabinet Office). The analytic sentences remain unverifiable and are carried over.",
+        "note": "Pending P-0183 covers it: Art. 19 places the HQ in the Cabinet; Art. 26 assigns its affairs to the Cabinet Office (jp-act j1-j2). The analytic sentences remain unverifiable and are carried over.",
         "missing": null,
         "hash": "7483d53f9bb1"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "changed",
         "scope": "external",
         "sources": [
@@ -14749,7 +14777,7 @@
         "proposals": [
           "P-0183"
         ],
-        "note": "Art. 19 places the HQ in the Cabinet (Art. 22: headed by the PM; Art. 26: affairs handled by the Cabinet Office). The analytic sentences remain unverifiable and are carried over.",
+        "note": "Pending P-0183 covers it: Art. 19 places the HQ in the Cabinet; Art. 26 assigns its affairs to the Cabinet Office (jp-act j1-j2). The analytic sentences remain unverifiable and are carried over.",
         "missing": null,
         "hash": "7483d53f9bb1"
       }
@@ -15907,268 +15935,266 @@
     },
     "entry:un-ai": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "9ae70dd7d1e9"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "9ae70dd7d1e9"
       }
     },
     "entry:un-ai:desc": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "42025a5b1d08"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "42025a5b1d08"
       }
     },
     "entry:un-ai:cov": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "f37bc4d61c0b"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "f37bc4d61c0b"
       }
     },
     "entry:un-ai:cov:eval": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "151ae8b152e1"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "151ae8b152e1"
       }
     },
     "entry:un-ai:cov:acct": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "0eb77d8d9a2a"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "0eb77d8d9a2a"
       }
     },
     "entry:un-ai:cov:update": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "bb1f43b6071d"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
-          "S-0145",
           "S-0144",
+          "S-0145",
           "S-0146",
           "S-0147",
           "S-0317",
           "S-0148"
         ],
         "proposals": [],
-        "note": "Link resolves to the Panel site. Res. 79/325 adopted 26 Aug 2025 sets up a 40-member Panel and an annual Dialogue. Co-chairs are Bengio and Ressa. The Preliminary Report came out 1 Jul 2026 and the first thematic brief (agents, loss of control) 21 Sep 2026. The first Dialogue met in Geneva on 6-7 Jul 2026; the next is in New York, 3-4 May 2027, and the Dialogue alternates between Geneva and New York. The Panel gives up to two updates a year to the GA plenary and presents its annual report at the Dialogue, plus thematic briefs as it deems necessary. pow 1 matches peer L1 science bodies (aisr); status active.",
+        "note": "Res. 79/325 (26 Aug 2025): 40 members, annual non-prescriptive report plus thematic briefs, up to two GA updates a year, annual report at the Dialogue, Dialogue annual alternating Geneva/New York, non-military (unres u1-u5, u7). Co-chairs Bengio and Ressa; Preliminary Report 1 Jul 2026 (un-pr-prelim e1-e2); first brief 21 Sep 2026 on the OpenAI–Hugging Face incident (un-pr-brief f1). First Dialogue Geneva 6-7 Jul 2026; next New York 3-4 May 2027 (un-dial l1-l2). A second brief (capacity-building, 22 Nov 2026) is out (un-panel h1); desc does not claim to list all briefs, so no edit. Link live.",
         "missing": null,
         "hash": "bb1f43b6071d"
       }
     },
     "entry:un-ai:context": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "changed",
         "scope": "external",
         "sources": [
           "S-0144",
-          "S-0148",
           "S-0317",
-          "S-0147",
-          "S-0121"
+          "S-0148",
+          "S-0147"
         ],
         "proposals": [
           "P-0156"
         ],
-        "note": "Verified: non-prescriptive annual report presented at the Dialogue; Dialogue topics include safe, secure and trustworthy AI, human rights and interoperability; non-military only; co-chairs' summaries (2026 themes not negotiated); Sep 2026 brief on the OpenAI–Hugging Face incident. Omitted: para. 8 consultations for 2027. \"Put loss-of-control risk on the UN agenda\" and the \"counterpart\" framing are interpretive.",
+        "note": "Pending P-0156 covers the para. 8 consultations (unres u8); 2027 co-chairs appointed 16 Oct 2026 and first Member State consultations held 19 Nov 2026 (un-dial l3, un-cons27). Rest verified: non-prescriptive report presented at the Dialogue, topics (u3, u5, u6), co-chairs' summaries not negotiated (un-dial-sum m1), non-military (u1), Sep 2026 brief (un-pr-brief f1). 'Counterpart' and 'put on the UN agenda' are interpretive.",
         "missing": null,
         "hash": "b81e86e300b9"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "changed",
         "scope": "external",
         "sources": [
           "S-0144",
-          "S-0148",
           "S-0317",
-          "S-0147",
-          "S-0121"
+          "S-0148",
+          "S-0147"
         ],
         "proposals": [
           "P-0156"
         ],
-        "note": "Verified: non-prescriptive annual report presented at the Dialogue; Dialogue topics include safe, secure and trustworthy AI, human rights and interoperability; non-military only; co-chairs' summaries (2026 themes not negotiated); Sep 2026 brief on the OpenAI–Hugging Face incident. Omitted: para. 8 consultations for 2027. \"Put loss-of-control risk on the UN agenda\" and the \"counterpart\" framing are interpretive.",
+        "note": "Pending P-0156 covers the para. 8 consultations (unres u8); 2027 co-chairs appointed 16 Oct 2026 and first Member State consultations held 19 Nov 2026 (un-dial l3, un-cons27). Rest verified: non-prescriptive report presented at the Dialogue, topics (u3, u5, u6), co-chairs' summaries not negotiated (un-dial-sum m1), non-military (u1), Sep 2026 brief (un-pr-brief f1). 'Counterpart' and 'put on the UN agenda' are interpretive.",
         "missing": null,
         "hash": "b81e86e300b9"
       }
@@ -17155,30 +17181,32 @@
     },
     "entry:eu-aia:cov:halt": {
       "last_attempt": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0185",
-          "S-0041"
+          "S-0041",
+          "S-0150"
         ],
         "proposals": [],
-        "note": "Art. 93(1)(c): the Commission may request providers to restrict making available, withdraw or recall the model; Art. 88(1) entrusts Chapter V enforcement to the AI Office. Not amended by Reg. 2026/1744.",
+        "note": "OJ text: 10^25 presumption (Art. 51(2), x1); evaluations incl. adversarial testing, serious-incident reporting, cybersecurity (Art. 55(1)(a),(c),(d), x2-x4); copyright policy for all GPAI (x7); FRIA (x8); Art. 93(1)(c) restrict/withdraw/recall and Art. 88(1) AI Office enforcement (x5-x6). Digital Omnibus does not amend Arts. 51, 55 or 93 (eu-omni y1). SB 53 frontier tier at 10^26 (sb53 z1), so the comparison follows. Prohibited practices, conformity assessment and registration are headings of the same text, not re-quoted beyond FRIA.",
         "missing": null,
         "hash": "104931feaa04"
       },
       "last_success": {
-        "run": "2026-11-06-weekly",
-        "date": "2026-11-06",
+        "run": "2026-12-07-weekly",
+        "date": "2026-12-07",
         "outcome": "no_change",
         "scope": "external",
         "sources": [
           "S-0185",
-          "S-0041"
+          "S-0041",
+          "S-0150"
         ],
         "proposals": [],
-        "note": "Art. 93(1)(c): the Commission may request providers to restrict making available, withdraw or recall the model; Art. 88(1) entrusts Chapter V enforcement to the AI Office. Not amended by Reg. 2026/1744.",
+        "note": "OJ text: 10^25 presumption (Art. 51(2), x1); evaluations incl. adversarial testing, serious-incident reporting, cybersecurity (Art. 55(1)(a),(c),(d), x2-x4); copyright policy for all GPAI (x7); FRIA (x8); Art. 93(1)(c) restrict/withdraw/recall and Art. 88(1) AI Office enforcement (x5-x6). Digital Omnibus does not amend Arts. 51, 55 or 93 (eu-omni y1). SB 53 frontier tier at 10^26 (sb53 z1), so the comparison follows. Prohibited practices, conformity assessment and registration are headings of the same text, not re-quoted beyond FRIA.",
         "missing": null,
         "hash": "104931feaa04"
       }

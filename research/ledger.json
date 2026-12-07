@@ -21242,6 +21242,141 @@
             "gap:acct"
           ],
           "hash": "b6a1331107fc"
+        },
+        {
+          "v": 2,
+          "created": "2026-12-07T05:01:47Z",
+          "run": "2026-12-07-weekly",
+          "author": "claude",
+          "title": "FMF context: mention the Jailbreak Rating Framework v1.0 (Nov 2026) and/or the Dec 2026 committee convening White House Accord signatories?",
+          "kind": "flag",
+          "changes": [],
+          "why": "The context says the FMF's only member commitment is the 2025 information-sharing agreement. It now also hosts the implementation work for the White House Accord, with participants (NVIDIA, SpaceXSI) beyond its usual membership, and has published its first specification.",
+          "rationale": "Both developments come from the FMF's own pages. The committee post (4 Dec 2026) says the Committee convenes Accord signatories, names the six participants and the Accord's four commitments, and says FMF and signatories will publish progress updates. The JRF evidence is unchanged from v1 (v1.0, preliminary, comments until 21 Dec 2026). Recommend (c): both sentences are FMF activities stated as such, and 'beyond that it imposes no obligations' stays true because the Accord commitments are the signatories', not the FMF's. (d) suits a maintainer who prefers to wait for the revised JRF; (a) suits one who wants to wait until P-0187 (the Accord entry, still lacking an official text) is decided. If P-0187 is accepted, a fmf↔Accord connection could follow; it is not drafted here.",
+          "evidence": [
+            {
+              "source": "S-0441",
+              "passage": "S-0441#1",
+              "stance": "supports",
+              "supports": "Committee announced 4 Dec 2026"
+            },
+            {
+              "source": "S-0441",
+              "passage": "S-0441#2",
+              "stance": "supports",
+              "supports": "Committee convenes Accord signatories; participants named; aim is practices and standards for implementing the Accord"
+            },
+            {
+              "source": "S-0441",
+              "passage": "S-0441#3",
+              "stance": "supports",
+              "supports": "Accord's four voluntary commitments"
+            },
+            {
+              "source": "S-0082",
+              "passage": "S-0082#16",
+              "stance": "supports",
+              "supports": "Listed as FMF's latest news"
+            },
+            {
+              "source": "S-0321",
+              "passage": "S-0321#2",
+              "stance": "supports",
+              "supports": "JRF released 5 Nov 2026"
+            },
+            {
+              "source": "S-0321",
+              "passage": "S-0321#3",
+              "stance": "supports",
+              "supports": "Version 1.0, open for feedback"
+            },
+            {
+              "source": "S-0321",
+              "passage": "S-0321#8",
+              "stance": "supports",
+              "supports": "Drawn up with member firms' security experts; rating method"
+            },
+            {
+              "source": "S-0321",
+              "passage": "S-0321#9",
+              "stance": "supports",
+              "supports": "Preliminary, not operational guidance"
+            },
+            {
+              "source": "S-0082",
+              "passage": "S-0082#17",
+              "stance": "supports",
+              "supports": "Listed as an FMF Specification"
+            }
+          ],
+          "uncertainty": "The Accord's own text has not been seen in an official copy (P-0187); the committee sentence relies only on the FMF's account. JRF v1.0 may be revised after 21 Dec 2026.",
+          "confidence": "medium",
+          "question": "The FMF released v1.0 of its Jailbreak Rating Framework on 5 Nov 2026, and on 4 Dec 2026 set up a committee to convene the signatories of the White House Accord on Super Intelligence and help them implement its commitments. Which, if either, should the fmf context mention?",
+          "knock_on_notes": {
+            "entry:fmf:desc": "not changed: member list unaffected (NVIDIA and SpaceXSI take part in the committee, not shown as FMF members)",
+            "entry:fmf:cov:acct": "checked against the post; still accurate as worded, though option c/d makes the context the fuller account"
+          },
+          "unverified_carryover": [
+            "Some critics argue it is too closely held by its member labs; others that its remit is too narrow to drive policy change. The substantive contribution is in the research outputs, not the political coordination."
+          ],
+          "conflict_resolution": null,
+          "options": [
+            {
+              "key": "a",
+              "label": "Keep as is",
+              "changes": []
+            },
+            {
+              "key": "b",
+              "label": "Add the Jailbreak Rating Framework sentence only (v1 option b)",
+              "changes": [
+                {
+                  "op": "set_field",
+                  "entity": "fmf",
+                  "field": "context",
+                  "from": "Funds safety research grants, coordinates evaluation methodology between member labs, and convenes shared technical forums. Since Mar 2025 all members have signed a voluntary agreement to share information on frontier-AI vulnerabilities, threats and capabilities of concern; beyond that it imposes no obligations and does not lobby. Some critics argue it is too closely held by its member labs; others that its remit is too narrow to drive policy change. The substantive contribution is in the research outputs, not the political coordination.",
+                  "to": "Funds safety research grants, coordinates evaluation methodology between member labs, and convenes shared technical forums. Since Mar 2025 all members have signed a voluntary agreement to share information on frontier-AI vulnerabilities, threats and capabilities of concern; beyond that it imposes no obligations and does not lobby. In Nov 2026 it released v1.0 of a Jailbreak Rating Framework for Frontier Cyber Threats, a preliminary method, drawn up with member firms' security experts, for rating how serious a successful cyber jailbreak is. Some critics argue it is too closely held by its member labs; others that its remit is too narrow to drive policy change. The substantive contribution is in the research outputs, not the political coordination."
+                }
+              ]
+            },
+            {
+              "key": "c",
+              "label": "Add both the JRF and the Accord-committee sentences",
+              "changes": [
+                {
+                  "op": "set_field",
+                  "entity": "fmf",
+                  "field": "context",
+                  "from": "Funds safety research grants, coordinates evaluation methodology between member labs, and convenes shared technical forums. Since Mar 2025 all members have signed a voluntary agreement to share information on frontier-AI vulnerabilities, threats and capabilities of concern; beyond that it imposes no obligations and does not lobby. Some critics argue it is too closely held by its member labs; others that its remit is too narrow to drive policy change. The substantive contribution is in the research outputs, not the political coordination.",
+                  "to": "Funds safety research grants, coordinates evaluation methodology between member labs, and convenes shared technical forums. Since Mar 2025 all members have signed a voluntary agreement to share information on frontier-AI vulnerabilities, threats and capabilities of concern; beyond that it imposes no obligations and does not lobby. In Nov 2026 it released v1.0 of a Jailbreak Rating Framework for Frontier Cyber Threats, a preliminary method, drawn up with member firms' security experts, for rating how serious a successful cyber jailbreak is. In Dec 2026 it set up a committee convening the signatories of the White House Accord on Super Intelligence (Anthropic, Google, Meta, NVIDIA, OpenAI, SpaceXSI) to develop practices and standards for implementing the Accord's commitments. Some critics argue it is too closely held by its member labs; others that its remit is too narrow to drive policy change. The substantive contribution is in the research outputs, not the political coordination."
+                }
+              ]
+            },
+            {
+              "key": "d",
+              "label": "Add the Accord-committee sentence only",
+              "changes": [
+                {
+                  "op": "set_field",
+                  "entity": "fmf",
+                  "field": "context",
+                  "from": "Funds safety research grants, coordinates evaluation methodology between member labs, and convenes shared technical forums. Since Mar 2025 all members have signed a voluntary agreement to share information on frontier-AI vulnerabilities, threats and capabilities of concern; beyond that it imposes no obligations and does not lobby. Some critics argue it is too closely held by its member labs; others that its remit is too narrow to drive policy change. The substantive contribution is in the research outputs, not the political coordination.",
+                  "to": "Funds safety research grants, coordinates evaluation methodology between member labs, and convenes shared technical forums. Since Mar 2025 all members have signed a voluntary agreement to share information on frontier-AI vulnerabilities, threats and capabilities of concern; beyond that it imposes no obligations and does not lobby. In Dec 2026 it set up a committee convening the signatories of the White House Accord on Super Intelligence (Anthropic, Google, Meta, NVIDIA, OpenAI, SpaceXSI) to develop practices and standards for implementing the Accord's commitments. Some critics argue it is too closely held by its member labs; others that its remit is too narrow to drive policy change. The substantive contribution is in the research outputs, not the political coordination."
+                }
+              ]
+            }
+          ],
+          "recommended": "c",
+          "knock_on": [
+            "entry:pai:context",
+            "entry:pai:cov:mit",
+            "edge:fmf|rsp",
+            "edge:fmf|prep",
+            "edge:fmf|fsf",
+            "edge:fmf|meta-faif",
+            "gap:acct"
+          ],
+          "hash": "c1e349c9eead"
         }
       ],
       "decision": {
@@ -21256,7 +21391,10 @@
       "research": {
         "status": "verified",
         "missing": [],
-        "updated": "2026-11-16"
+        "updated": "2026-12-07",
+        "linked": [
+          "P-0187"
+        ]
       }
     },
     {

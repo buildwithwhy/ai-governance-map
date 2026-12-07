@@ -1,5 +1,5 @@
 {
-  "next": 441,
+  "next": 444,
   "sources": {
     "S-0001": {
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
@@ -626,6 +626,12 @@
           "locator": "Signatories of the code of practice",
           "text": "[Observation, not a quotation] Signatory list in today's copy: 22 providers (AI Studio Delta to WRITER, incl. Reflection AI), as on 6 Nov; Meta not listed, no reason given for any absence. 'Last update' moved from 7 Oct to 25 Nov 2026; list and xAI sentence unchanged; no earlier copy to diff the rest.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0003#24",
+          "locator": "Signatories list",
+          "text": "Pleias Reflection AI, Inc. ServiceNow WRITER",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -2684,6 +2690,24 @@
           "locator": "Signatory list (retrieved 2026-11-06)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] The page still lists the 16 original organisations (Amazon … Zhipu.ai) and the four added (Magic, Minimax, 01.ai, NVIDIA). The text is unchanged; the earlier preamble passage now fails only because the page renders an inline '[footnote 1]' marker after 'systems'.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0034#28",
+          "locator": "Preamble",
+          "text": "and to demonstrate how they have achieved this by publishing a safety framework focused on severe risks by the upcoming AI Summit in France.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0034#29",
+          "locator": "Outcome 1, II",
+          "text": "Set out thresholds … at which severe risks posed by a model or system, unless adequately mitigated, would be deemed intolerable.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0034#30",
+          "locator": "Outcome 1, IV",
+          "text": "Set out explicit processes they intend to follow if their model or system poses risks that meet or exceed the pre-defined thresholds.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -3163,7 +3187,7 @@
     "S-0041": {
       "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202601744",
       "title": "Regulation (EU) 2026/1744 (Digital Omnibus on AI)",
-      "publisher": "Publications Office of the EU",
+      "publisher": "Official Journal of the EU (EUR-Lex)",
       "type": "primary",
       "dates": {
         "adopted": "2026-07-08",
@@ -3171,16 +3195,6 @@
         "in_force": "2026-07-27"
       },
       "fetches": [
-        {
-          "date": "2026-11-09",
-          "at": "2026-11-09T05:06:22Z",
-          "run": "2026-11-09-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-09",
-          "sha256": "ae9da46507fe752b",
-          "bytes": 365419
-        },
         {
           "date": "2026-11-16",
           "at": "2026-11-16T05:01:43Z",
@@ -3222,6 +3236,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
           "sha256": "d265d3739ba432a8",
           "bytes": 365419
+        },
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:30Z",
+          "run": "2026-12-07-weekly",
+          "via": "curl -sSL -A 'Mozilla/5.0', 2026-12-07 (EUR-Lex intermittently returns empty HTTP 202 to repeat fetches)",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "51d8693a5a3c73ac",
+          "bytes": 353498
         }
       ],
       "passages": [
@@ -3368,6 +3392,12 @@
           "locator": "Art. 1 amending Art. 111, new para. 4",
           "text": "Providers of AI systems, including general-purpose AI systems, generating synthetic audio, image, video or text content, that have been placed on the market before 2 August 2026 shall take the necessary steps in order to comply with Article 50(2) by 2 December 2026.",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0041#25",
+          "locator": "Whole text (searched)",
+          "text": "[Observation, not a quotation] Searched the Omnibus text on 2026-12-07 for amendments to Articles 51, 55 and 93 of Regulation 2024/1689: Article 51 appears only in the list of delegated-act powers (amended Art. 97); Articles 55 and 93 are not amended.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -5912,7 +5942,7 @@
       "publisher": "India AI Impact Summit / MeitY (linked from impact.indiaai.gov.in/outcome-resources)",
       "type": "primary",
       "dates": {
-        "published": "2026-02-19"
+        "published": "2026-02-23"
       },
       "fetches": [
         {
@@ -6030,6 +6060,18 @@
           "locator": "Commitment 2, Outcome 2(2)",
           "text": "Collaborate with local ecosystems for the development and application of evaluations for under-represented languages and cultural contexts.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0069#10",
+          "locator": "List of Signees",
+          "text": "List of Signees Organisation (as on 23rd February 2026):",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0069#11",
+          "locator": "List of Signees",
+          "text": "12. Sarvam AI 13. Socket Labs",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -7477,6 +7519,18 @@
           "locator": "Latest News list (top entry)",
           "text": "Latest News Introducing the FMF Jailbreak Rating Framework for Frontier Cyber Threats. November 5, 2026.",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0082#16",
+          "locator": "Latest News",
+          "text": "Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments. December 4, 2026.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0082#17",
+          "locator": "Specifications",
+          "text": "Jailbreak Rating Framework for Frontier Cyber Risks. November 5, 2026.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -11580,6 +11634,12 @@
           "locator": "Future Reporting",
           "text": "Professor Bengio will continue as Chair through 2026.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0119#10",
+          "locator": "About, para. 3",
+          "text": "bringing together insights from more than 100 independent experts and chaired by Turing Award winning computer scientist, Professor Yoshua Bengio",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -11687,6 +11747,18 @@
           "locator": "Latest entry",
           "text": "The second International AI Safety Report, published in February 2026, is the next iteration of the comprehensive review",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0120#7",
+          "locator": "Publications list, first item",
+          "text": "3 February 2026 — Annual Report International AI Safety Report 2026",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0120#8",
+          "locator": "Publications list (whole page)",
+          "text": "[Observation, not a quotation] Checked every item on the Publications page on 2026-12-07: the newest is the International AI Safety Report 2026 and its two summaries (3 February 2026); nothing published since.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -11940,6 +12012,36 @@
           "locator": "Reference 348",
           "text": "“Frontier Models Are Capable of In-Context Scheming” (Apollo Research, 2024)",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0121#31",
+          "locator": "§3 evaluation challenges",
+          "text": "Finally, models can underperform during evaluations compared to other contexts, a pattern termed ‘sandbagging’ that has been observed in experiments.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0121#32",
+          "locator": "Glossary",
+          "text": "Sandbagging: Behaviour where a model or system performs below its capabilities on evaluations, potentially to avoid further scrutiny or restrictions.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0121#33",
+          "locator": "§3 evaluation challenges",
+          "text": "many benchmarks fail to accurately measure the specific capability they claim to assess.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0121#34",
+          "locator": "Risk management, Frontier AI Safety Frameworks",
+          "text": "They vary in the risks they cover, how they define capability thresholds, and what actions are triggered when thresholds are reached.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0121#35",
+          "locator": "Loss of control, evidence gaps",
+          "text": "it remains difficult to assess the thresholds at which AI models would be sufficiently likely to undermine control to warrant mandatory mitigation.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -12031,6 +12133,18 @@
           "locator": "Whole document (retrieved 2026-11-06)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] A case-insensitive search of today's online text of the 2025 Report for 'sandbag' finds no occurrence.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0122#4",
+          "locator": "§3 red-teaming",
+          "text": "Research has also called into question whether red-teaming can produce reliable and reproducible results.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0122#5",
+          "locator": "Whole report (searched)",
+          "text": "[Observation, not a quotation] Searched the 2025 report text for 'sandbag': no occurrence.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -12544,6 +12658,18 @@
           "locator": "whole document",
           "text": "[Observation, not a quotation] Searched the Network best practice for 'pre-deployment', 'access agreement' and 'sandbag': it describes evaluation practice for automated evaluations and does not mention members' pre-deployment access arrangements or the Network sharing access.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0125#17",
+          "locator": "A.2 Scope",
+          "text": "The following evaluations are also out of scope: • Safeguard or \"red-team testing\", which involves adversarial probing of AI systems to identify vulnerabilities.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0125#18",
+          "locator": "A.2 Scope",
+          "text": "Agentic evaluations, which assess AI agent performance, including in tool-use and long-horizon task execution.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -12949,6 +13075,12 @@
           "locator": "More About Summit",
           "text": "The India–AI Impact Summit 2026 marks a defining global inflection point — transitioning from dialogue to demonstrable impact.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0129#2",
+          "locator": "Home, summit overview",
+          "text": "The India–AI Impact Summit 2026 marks a defining global inflection point — transitioning from dialogue to demonstrable impact.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -13071,6 +13203,24 @@
           "locator": "Annexure, endorser list (retrieved 2026-11-06)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] The numbered endorser list still runs to 92 and includes '88. UK', '89. USA', '91. EU' and '92. IFAD'. Many list items now carry an invisible word-joiner character (U+2060) before the number, which is why the earlier observation no longer matched; the content is unchanged.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0130#9",
+          "locator": "Lede",
+          "text": "The Declaration has been endorsed by 92 countries and international organisations",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0130#10",
+          "locator": "Annexed list of endorsers",
+          "text": "62. Paraguay 89. USA",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0130#11",
+          "locator": "Annexed list of endorsers",
+          "text": "64. Philippines 91. EU",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -13259,6 +13409,18 @@
           "locator": "Signatory countries (list, retrieved 2026-11-06)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] The 'Signatory countries' list (Armenia … Zimbabwe, African Union Commission, European Union) contains neither the United Kingdom nor the United States; 'United Kingdom' appears only in note [2], a membership list of another body. Only the page's 'Latest news' sidebar has changed.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0132#7",
+          "locator": "Signatory countries (heading)",
+          "text": "Signatory countries:",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0132#8",
+          "locator": "Signatory countries list",
+          "text": "[Observation, not a quotation] Read the whole 'Signatory countries' list (Armenia to European Union): neither the United States nor the United Kingdom is listed. 'United Kingdom' appears only in footnote [2], a separate membership list.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -13267,7 +13429,9 @@
       "title": "Geneva AI Summit 2027: International Summit on Artificial Intelligence in Geneva",
       "publisher": "Federal Office of Communications OFCOM/BAKOM (Switzerland)",
       "type": "primary",
-      "dates": {},
+      "dates": {
+        "published": "2026-08-14"
+      },
       "fetches": [
         {
           "date": "2026-11-09",
@@ -13366,28 +13530,30 @@
           "locator": "Intro",
           "text": "will take place at the exhibition and conference centre Palexpo in Geneva on 21 and 22 June 2027.",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0133#7",
+          "locator": "Body, para. 1",
+          "text": "will take place at the exhibition and conference centre Palexpo in Geneva on 21 and 22 June 2027",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0133#8",
+          "locator": "Body, para. 2",
+          "text": "The Geneva AI Summit 2027 is the fifth international summit dedicated to AI governance.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
     "S-0134": {
       "url": "https://www.wam.ae/en/article/1732iqa-uae-strengthens-its-global-leadership-host-2028",
       "title": "UAE strengthens its global leadership as host of 2028 AI Summit; co-chair of 2027 edition",
-      "publisher": "Emirates News Agency (WAM, UAE state news agency)",
+      "publisher": "Emirates News Agency (WAM)",
       "type": "primary",
       "dates": {
         "published": "2026-02-21"
       },
       "fetches": [
-        {
-          "date": "2026-11-06",
-          "at": "2026-11-06T18:13:21Z",
-          "run": "2026-11-06-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, rendered DOM saved, weekly re-fetch 2026-11-06",
-          "sha256": "10456cc1219d4410",
-          "bytes": 81611
-        },
         {
           "date": "2026-11-09",
           "at": "2026-11-09T05:06:23Z",
@@ -13427,6 +13593,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
           "sha256": "13a13414a3f57754",
           "bytes": 81612
+        },
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:27Z",
+          "run": "2026-12-07-weekly",
+          "via": "headless Chromium (Playwright) via session proxy, 2026-12-07 (JavaScript-only page; curl gets an empty shell)",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "79be0721deda3483",
+          "bytes": 81990
         }
       ],
       "passages": [
@@ -13441,6 +13617,18 @@
           "locator": "article, para 2",
           "text": "In 2027, the UAE will co-chair the Summit alongside the Swiss Confederation in Geneva",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0134#3",
+          "locator": "Article, para. 1",
+          "text": "The United Arab Emirates will host the Artificial Intelligence Summit in 2028",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0134#4",
+          "locator": "Article, para. 2",
+          "text": "In 2027, the UAE will co-chair the Summit alongside the Swiss Confederation in Geneva",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -13584,28 +13772,30 @@
           "locator": "Recommendations for policymakers",
           "text": "Investing in AI research and development Fostering an inclusive AI-enabling ecosystem Shaping an enabling interoperable governance and policy environment for AI Building human capacity and preparing for labour market transition International co-operation for trustworthy AI",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0135#13",
+          "locator": "Principles for trustworthy AI",
+          "text": "The OECD AI Principles were initially adopted in 2019 and updated in May 2024.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0135#14",
+          "locator": "Countries adhering",
+          "text": "Today, there are 47 adherents to the Principles.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
     "S-0136": {
       "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449",
-      "title": "Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449), Compendium of OECD Legal Instruments",
+      "title": "Recommendation of the Council on Artificial Intelligence (OECD/LEGAL/0449)",
       "publisher": "OECD",
       "type": "primary",
       "dates": {
         "adopted": "2019-05-22"
       },
       "fetches": [
-        {
-          "date": "2026-11-06",
-          "at": "2026-11-06T18:13:21Z",
-          "run": "2026-11-06-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, rendered DOM saved, weekly re-fetch 2026-11-06",
-          "sha256": "cdea8fb34f099f2e",
-          "bytes": 82298
-        },
         {
           "date": "2026-11-09",
           "at": "2026-11-09T05:06:23Z",
@@ -13644,6 +13834,16 @@
           "status": "ok",
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
           "sha256": "d5fd041d10fee16d",
+          "bytes": 82195
+        },
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:27Z",
+          "run": "2026-12-07-weekly",
+          "via": "headless Chromium (Playwright) via session proxy, 2026-12-07 (oecd.org refuses automated clients)",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "7d6d3649130c2369",
           "bytes": 82195
         }
       ],
@@ -13773,6 +13973,42 @@
           "locator": "Adherents (count, retrieved 2026-11-06)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] The Adherents list still shows 38 OECD Members, 12 Non-Members (Argentina, Brazil, Cambodia, Croatia, Egypt, Malta, Peru, Romania, Saudi Arabia, Singapore, Ukraine, Uruguay; the latest, Cambodia and Croatia, dated 15/05/2026) and, under 'Other', the European Union: 50 countries plus the EU.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0136#22",
+          "locator": "Instrument header",
+          "text": "Adopted on: 22/05/2019",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0136#23",
+          "locator": "Instrument header",
+          "text": "Amended on: 03/05/2024",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0136#24",
+          "locator": "Adherents (whole list)",
+          "text": "[Observation, not a quotation] The Adherents list on 2026-12-07 shows 38 OECD Members (Australia to United States), 12 Non-Members (Argentina, Brazil, Cambodia, Croatia, Egypt, Malta, Peru, Romania, Saudi Arabia, Singapore, Ukraine, Uruguay) and the EU: 50 countries plus the EU, unchanged since Croatia and Cambodia (15/05/2026).",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0136#25",
+          "locator": "Background",
+          "text": "the first section sets out five complementary principles relevant to all stakeholders: i) inclusive growth, sustainable development and well-being; ii) respect for the rule of law, human rights and democratic values, including fairness and privacy; iii) transparency and explainability; iv) robustness, security and safety; and v) accountability.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0136#26",
+          "locator": "Background",
+          "text": "In June 2019, at the Osaka Summit, G20 Leaders welcomed the G20 AI Principles, drawn from the Recommendation.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0136#27",
+          "locator": "Principle 1.5(a)",
+          "text": "actors should be accountable for the proper functioning of AI systems",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -14717,6 +14953,48 @@
           "locator": "para. 8",
           "text": "Decides that the Co-Chairs of the second Dialogue will hold intergovernmental consultations to agree on common understandings on priority areas for international artificial intelligence governance, taking into account the summaries of the previous Dialogues",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0144#17",
+          "locator": "Preamble",
+          "text": "the activities of the Panel and the Dialogue are limited to the non‑military domain",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0144#18",
+          "locator": "para. 1",
+          "text": "comprising 40 members, serving in their personal capacity, selected for a term of three years",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0144#19",
+          "locator": "para. 1(a)",
+          "text": "one annual policy -relevant but non‑prescriptive summary report including thematic briefs as it deems necessary",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0144#20",
+          "locator": "para. 1(d)",
+          "text": "To provide updates on its work up to twice a year to hear views through an interactive dialogue of the plenary of the General Assembly",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0144#21",
+          "locator": "para. 1(e)",
+          "text": "To present its annual report at the Global Dialogue on Artificial Intelligence Governance;",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0144#22",
+          "locator": "para. 4(a), (d), (e)",
+          "text": "The development of safe, secure and trustworthy artificial intelligence systems; … The interoperability and compatibility of artificial intelligence governance approaches; … Respect for and protection and promotion of human rights in the field of artificial intelligence;",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0144#23",
+          "locator": "para. 8",
+          "text": "Decides that the Co-Chairs of the second Dialogue will hold intergovernmental consultations to agree on common understandings on priority areas",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -14818,6 +15096,18 @@
           "locator": "Latest Releases",
           "text": "Thematic Brief on AI Capacity-Building (22 November)",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0145#6",
+          "locator": "Publications",
+          "text": "Preliminary Report (01 July) Thematic Brief on AI Agents, Misalignment and the Risk of Losing Human Control (21 September) Thematic Brief on AI Capacity-Building (22 November)",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0145#7",
+          "locator": "Intro",
+          "text": "Established with Resolution A/RES/79/325 on 26 August 2025",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -14957,6 +15247,18 @@
           "locator": "About the Panel, para. 3",
           "text": "includes members from the International Telecommunication Union (ITU) and the UN Educational, Scientific and Cultural Organization (UNESCO)",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0146#12",
+          "locator": "Dateline",
+          "text": "NEW YORK, 1 July 2026 – The UN Independent International Scientific Panel on Artificial Intelligence today officially released its Preliminary Report",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0146#13",
+          "locator": "About the Panel",
+          "text": "The Panel is co-chaired by Yoshua Bengio (Canada) and Maria Ressa (Philippines)",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -15060,6 +15362,12 @@
           "locator": "About the Panel",
           "text": "Its first Co- Chairs are Yoshua Bengio (Canada) and Maria Ressa (Philippines).",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0147#6",
+          "locator": "Dateline",
+          "text": "NEW YORK, 21 September 2026 – The Independent International Scientific Panel on AI, established by the UN General Assembly, released its first thematic brief, an assessment of the breach of Hugging Face's systems by AI agents under evaluation at OpenAI this summer.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -15204,7 +15512,7 @@
     "S-0150": {
       "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
       "title": "SB-53 (Chapter 138, Statutes of 2025), chaptered text",
-      "publisher": "California Legislative Counsel",
+      "publisher": "California Legislative Information",
       "type": "primary",
       "dates": {
         "adopted": "2025-09-29",
@@ -15212,14 +15520,6 @@
         "effective": "2026-01-01"
       },
       "fetches": [
-        {
-          "date": "2026-11-16",
-          "at": "2026-11-16T05:05:29Z",
-          "run": "2026-11-16-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-16 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
         {
           "date": "2026-11-16",
           "at": "2026-11-16T05:09:40Z",
@@ -15255,6 +15555,16 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-11-30 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:30Z",
+          "run": "2026-12-07-weekly",
+          "via": "headless Chromium (Playwright) via session proxy, 2026-12-07 (leginfo refuses curl)",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "e0c9c10d0f727227",
+          "bytes": 135417
         }
       ],
       "passages": [
@@ -15449,6 +15759,12 @@
           "locator": "Whole text (search)",
           "text": "[Observation, not a quotation] Searched the chaptered text for Anthropic, OpenAI, Google, Microsoft, Meta and xAI: none is named.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0150#33",
+          "locator": "§22757.11(i)(1)",
+          "text": "“Frontier model” means a foundation model that was trained using a quantity of computing power greater than 10^26 integer or floating-point operations.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -18398,16 +18714,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-06",
-          "at": "2026-11-06T18:13:22Z",
-          "run": "2026-11-06-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, rendered DOM saved, weekly re-fetch 2026-11-06",
-          "sha256": "713643156992740d",
-          "bytes": 1318739
-        },
-        {
           "date": "2026-11-09",
           "at": "2026-11-09T05:06:22Z",
           "run": "2026-11-09-weekly",
@@ -18446,6 +18752,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
           "sha256": "331850e103205a41",
           "bytes": 1318739
+        },
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:28Z",
+          "run": "2026-12-07-weekly",
+          "via": "curl -sSL -A 'Mozilla/5.0', 2026-12-07 (EUR-Lex intermittently returns empty HTTP 202 to repeat fetches)",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "210176df180bf0df",
+          "bytes": 1264462
         }
       ],
       "passages": [
@@ -18586,6 +18902,24 @@
           "locator": "Art. 55(1)(d)",
           "text": "ensure an adequate level of cybersecurity protection for the general-purpose AI model with systemic risk and the physical infrastructure of the model.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0185#24",
+          "locator": "Art. 55(1)(c)",
+          "text": "keep track of, document, and report, without undue delay, to the AI Office and, as appropriate, to national competent authorities, relevant information about serious incidents",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0185#25",
+          "locator": "Art. 53(1)(c)",
+          "text": "put in place a policy to comply with Union law on copyright and related rights",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0185#26",
+          "locator": "Art. 27 heading",
+          "text": "Fundamental rights impact assessment for high-risk AI systems",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -29417,6 +29751,12 @@
           "locator": "Whole Act (searched)",
           "text": "[Observation, not a quotation] Searched the full statute text for 罰 (penalty/fine) and for 演算 or 計算量 (compute): no occurrence. The Act contains no penalties, compute thresholds or mandatory pre-deployment testing; business duties are limited to cooperation (Art. 7).",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0296#15",
+          "locator": "Art. 19",
+          "text": "内閣に、人工知能戦略本部（以下「本部」という。）を置く。 [The AI Strategic Headquarters is established in the Cabinet.]",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -31212,6 +31552,18 @@
           "locator": "Meet the 2027 Co-Chairs",
           "text": "On 16 October 2026, the President of the General Assembly appointed two Permanent Representatives as Co-Chairs of the 2027 Dialogue, in line with General Assembly resolution 79/325.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0317#4",
+          "locator": "Save the date",
+          "text": "3–4 May 2027 | New York",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0317#5",
+          "locator": "Meet the 2027 Co-Chairs",
+          "text": "On 16 October 2026, the President of the General Assembly appointed two Permanent Representatives as Co-Chairs of the 2027 Dialogue",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -31477,6 +31829,12 @@
           "locator": "Parties table, all rows",
           "text": "[Observation, not a quotation] Checked every row of the parties table (Albania to Uruguay) on 2026-11-30: only the EU (15-05-2026) and Bosnia and Herzegovina (28-10-2026) carry a ratification date, and the 'Entry into force' column is empty for every row. Page metadata DCTERMS.modified is still 2026-11-06, so nothing changed since the 23 Nov run.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0320#11",
+          "locator": "Parties table (all rows)",
+          "text": "[Observation, not a quotation] Checked every row on 2026-12-07 (page modified 2026-12-03): only the EU (15-05-2026) and Bosnia and Herzegovina (28-10-2026) show a ratification; the entry-into-force column is empty. No new ratification since the 30 Nov run.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -31586,6 +31944,24 @@
           "locator": "Framework Categories",
           "text": "This framework rates a single, successful jailbreak across four key categories: capability gain, capability scope, ease of deployment, and ease of discovery.",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0321#7",
+          "locator": "Version box",
+          "text": "Written comments can be submitted to comments@frontiermodelforum.org until December 21, 2026.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0321#8",
+          "locator": "Introduction",
+          "text": "Drawing on input from security experts across the members of the Frontier Model Forum (FMF), this preliminary framework provides a shared vocabulary and a structured method for rating successful jailbreaks.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0321#9",
+          "locator": "Introduction",
+          "text": "should be treated as a starting point for discussion rather than as guidance to apply operationally.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -36462,7 +36838,7 @@
     "S-0408": {
       "url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security",
       "title": "Paris Call for AI safety and security",
-      "publisher": "Élysée (Presidency of the French Republic)",
+      "publisher": "Élysée (Presidency of France)",
       "type": "primary",
       "dates": {
         "published": "2026-11-09",
@@ -36480,6 +36856,18 @@
           "content_type": "text/html; charset=UTF-8",
           "sha256": "6694a5df5971dc60",
           "bytes": 178066
+        },
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:31Z",
+          "run": "2026-12-07-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.elysee.fr/en/emmanuel-macron/2026/11/10/paris-call-for-ai-safety-and-security",
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "4a58b0be642a5267",
+          "bytes": 178154
         }
       ],
       "passages": [
@@ -36566,6 +36954,18 @@
           "locator": "Third commitment",
           "text": "Policy makers commit to offer secure and confidential channels through which whistleblowers, including employees and other relevant stakeholders, can raise concerns about systemic risks on reasonable grounds without fear of legal or professional retaliation.",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0408#15",
+          "locator": "Signatories",
+          "text": "Heads of States and Governments: Austria, Bahrain, Canada, Croatia, Cyprus, Denmark, Estonia, Finland, France, Germany, Iceland, Ireland",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0408#16",
+          "locator": "Closing",
+          "text": "The statement remains open to new endorsements and is being updated.",
+          "retrieved": "2026-12-07"
         }
       ]
     },
@@ -38210,6 +38610,119 @@
           "locator": "Latest, 16 November 2026",
           "text": "Our pilot with OpenAI: six evaluators, four months across training, evals and internal deployment, with public reports and meta-transparency on our limits.",
           "retrieved": "2026-11-30"
+        }
+      ]
+    },
+    "S-0441": {
+      "url": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/",
+      "title": "Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments",
+      "publisher": "Frontier Model Forum",
+      "type": "primary",
+      "dates": {
+        "published": "2026-12-04"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:30Z",
+          "run": "2026-12-07-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/",
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "3700ee8e278b866d",
+          "bytes": 103169
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0441#1",
+          "locator": "Byline",
+          "text": "Posted on: 4th December 2026",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0441#2",
+          "locator": "Para. 1",
+          "text": "The Frontier Model Forum (FMF) is pleased to announce it has established a Committee to convene the signatories of the White House Accord on Super Intelligence and Joint Commitment on Frontier Responsibilities. With participation from Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI, the Committee will advance best practices and standards for implementing the Accord commitments.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0441#3",
+          "locator": "Para. 3",
+          "text": "The White House Accord sets out four voluntary commitments that work as layers of controls and oversight: robust internal controls, internal assurance, external assessments and independent board oversight.",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0441#4",
+          "locator": "Para. 7",
+          "text": "an independent committee of each signatory’s board will meet by January 31, 2027 to review progress in implementing the Accord’s commitments",
+          "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0441#5",
+          "locator": "Whole post (links checked)",
+          "text": "[Observation, not a quotation] The post neither quotes the Accord's text nor links to any official copy of it (whitehouse.gov or a signatory); its only outbound links are FMF's own pages and social accounts.",
+          "retrieved": "2026-12-07"
+        }
+      ]
+    },
+    "S-0442": {
+      "url": "https://www.un.org/global-dialogue-ai-governance/en/consultations-2027",
+      "title": "Consultations for the 2027 Dialogue",
+      "publisher": "United Nations",
+      "type": "primary",
+      "dates": {},
+      "fetches": [
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:31Z",
+          "run": "2026-12-07-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.un.org/global-dialogue-ai-governance/en/consultations-2027",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "de514dafe99d61c5",
+          "bytes": 63356
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0442#1",
+          "locator": "Consultations table",
+          "text": "First informal consultations with Member States",
+          "retrieved": "2026-12-07"
+        }
+      ]
+    },
+    "S-0443": {
+      "url": "https://genevaaisummit.swiss/",
+      "title": "Geneva AI Summit 2027 (official website)",
+      "publisher": "Swiss Confederation (DETEC/FDFA)",
+      "type": "primary",
+      "dates": {},
+      "fetches": [
+        {
+          "date": "2026-12-07",
+          "at": "2026-12-07T05:01:32Z",
+          "run": "2026-12-07-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://genevaaisummit.swiss/",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "fd2ffdae6b7ad962",
+          "bytes": 108441
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0443#1",
+          "locator": "Call for Input",
+          "text": "The Call for Input is open to everyone until 18 December 2026.",
+          "retrieved": "2026-12-07"
         }
       ]
     }
