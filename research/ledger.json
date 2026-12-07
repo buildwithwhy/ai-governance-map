@@ -1,5 +1,5 @@
 {
-  "next": 210,
+  "next": 211,
   "proposals": [
     {
       "id": "P-0001",
@@ -20417,6 +20417,220 @@
             "gap:halt"
           ],
           "hash": "a60139638853"
+        },
+        {
+          "v": 3,
+          "created": "2026-12-07T05:02:23Z",
+          "run": "2026-12-07-weekly",
+          "author": "claude",
+          "title": "Add the White House Accord on Super Intelligence (29 Sep 2026) as a Layer 5 voluntary cross-firm commitment?",
+          "kind": "flag",
+          "changes": [],
+          "why": "It is the first cross-firm frontier commitment brokered by this administration and the first in which the main US labs commit to independent external assessment and board-level oversight of safety controls. Since 4 Dec 2026 it also has an implementation body: an FMF committee of the signatories.",
+          "rationale": "Recommend (a): it is a cross-firm commitment (Layer 5, like seoul-commit) with no legal force (pow 1, as for seoul-commit and delhi-commit), and its sponsor is the US federal government, so 'us' fits better than 'co'. Update 2026-12-07: the Frontier Model Forum's post of 4 Dec 2026 (primary) confirms the accord, the participating signatories (Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI, xAI's successor name) and all four commitments, including external assessments and independent board oversight, which were the two points v2 said were missing; Anthropic's 15 Oct post confirms its own signature. The verbatim wording and the 29 Sep date come from the American Presidency Project copy, which reproduces the PDF the White House distributed that day; no primary source contradicts it. The evidence now meets RUBRIC §7 for the entry's facts, so the status moves to verified. Options (a) and (b) now also mention the FMF committee and add a connection to fmf.",
+          "evidence": [
+            {
+              "source": "S-0441",
+              "passage": "S-0441#6",
+              "stance": "supports",
+              "supports": "FMF (primary) confirms the Accord and the participating signatory companies"
+            },
+            {
+              "source": "S-0441",
+              "passage": "S-0441#7",
+              "stance": "supports",
+              "supports": "Four voluntary commitments: internal controls, internal assurance, external assessments, independent board oversight"
+            },
+            {
+              "source": "S-0441",
+              "passage": "S-0441#8",
+              "stance": "supports",
+              "supports": "External assessments by independent auditors or evaluators"
+            },
+            {
+              "source": "S-0441",
+              "passage": "S-0441#9",
+              "stance": "supports",
+              "supports": "Board committees to meet by 31 Jan 2027; FMF committee role"
+            },
+            {
+              "source": "S-0355",
+              "passage": "S-0355#7",
+              "stance": "supports",
+              "supports": "A signatory confirms it signed and the external auditor/evaluator pledge"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#11",
+              "stance": "supports",
+              "supports": "Archive copy reproduces the PDF the White House distributed on 29 Sep 2026"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#10",
+              "stance": "supports",
+              "supports": "Possible codification wording"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#4",
+              "stance": "supports",
+              "supports": "Title and date"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#5",
+              "stance": "supports",
+              "supports": "Four layers; internal controls (cyber, bio, chemical)"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#6",
+              "stance": "supports",
+              "supports": "Internal team; external auditor or evaluator"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#7",
+              "stance": "supports",
+              "supports": "Independent board committee"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#8",
+              "stance": "supports",
+              "supports": "Regular meetings; possible codification"
+            },
+            {
+              "source": "S-0312",
+              "passage": "S-0312#9",
+              "stance": "supports",
+              "supports": "Signatories"
+            },
+            {
+              "source": "S-0351",
+              "passage": "S-0351#3",
+              "stance": "supports",
+              "supports": "Still no whitehouse.gov copy of the text"
+            }
+          ],
+          "uncertainty": "No whitehouse.gov copy of the text exists (fact sheet re-searched today), so the link remains the archive copy. The archive's signature block names 'XAI'; the FMF post names SpaceXSI (see P-0151). The phrases 'cybersecurity, biosecurity, and chemical threats' and 'may make sense' are quoted from the archive copy only. The FMF connection overlaps the fmf entry, which R1 reviews this run.",
+          "confidence": "medium",
+          "question": "Six frontier developers' leaders and the President signed a 'Joint Commitment on Frontier Responsibilities' (internal controls, internal assurance, external auditor/evaluator, independent board committee); the FMF now convenes the signatories to implement it. Add it, and with which jurisdiction?",
+          "knock_on_notes": {
+            "entity:fmf": "connection added only by options (a)/(b); fmf entry text reviewed by R1"
+          },
+          "unverified_carryover": [],
+          "conflict_resolution": null,
+          "options": [
+            {
+              "key": "a",
+              "label": "Add as L5, jur us, pow 1, active",
+              "changes": [
+                {
+                  "op": "add_entity",
+                  "after": "delhi-commit",
+                  "entity": {
+                    "id": "wh-si-accord",
+                    "name": "White House SI Accord",
+                    "layer": 5,
+                    "jur": "us",
+                    "pow": 1,
+                    "status": "active",
+                    "link": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+                    "desc": "Sep 29, 2026. One-page 'Joint Commitment on Frontier Responsibilities' signed by President Trump and the heads of Google, Anthropic, Meta, OpenAI, xAI and Nvidia: four layers of controls and audits. Voluntary; no enforcement.",
+                    "context": "Commits each signatory to internal controls monitoring model capabilities and alignment, an internal team checking them, an independent external auditor or evaluator, and an independent board committee overseeing both. Signatories will meet regularly to set standards; the text says codifying the steps into law 'may make sense' over time. It names no regulator, reporting channel or deadline. In Dec 2026 the Frontier Model Forum set up a committee of the signatories to turn the four commitments into common definitions and standards; each signatory's independent board committee is to meet by Jan 31, 2027. Sits beside the Seoul commitments as a cross-firm pledge, with external assessment and board oversight that Seoul did not specify.",
+                    "cov": {
+                      "eval": "Commits signatories to partner with an independent external auditor or evaluator assessing whether their controls, monitoring and detection operate as intended. Auditor qualifications are not defined; voluntary.",
+                      "mit": "Commits signatories to internal controls monitoring capabilities and alignment during training and deployment (cybersecurity, biosecurity, chemical threats) and preventing models from hacking or accessing systems in unintended ways.",
+                      "acct": "An independent committee of each signatory's board oversees the control teams and the internal and external auditors and ensures issues are remediated. No public reporting or government oversight is specified."
+                    }
+                  }
+                },
+                {
+                  "op": "add_edge",
+                  "a": "wh-si-accord",
+                  "b": "seoul-commit",
+                  "rel": "Later cross-firm pledge; adds external audit and board-committee oversight to Seoul's published-framework commitments"
+                },
+                {
+                  "op": "add_edge",
+                  "a": "wh-si-accord",
+                  "b": "fmf",
+                  "rel": "FMF convenes the signatories' committee (Dec 2026) that sets common standards for implementing the Accord"
+                }
+              ]
+            },
+            {
+              "key": "b",
+              "label": "Add as L5, jur co (cross-firm), pow 1, active",
+              "changes": [
+                {
+                  "op": "add_entity",
+                  "after": "delhi-commit",
+                  "entity": {
+                    "id": "wh-si-accord",
+                    "name": "White House SI Accord",
+                    "layer": 5,
+                    "jur": "co",
+                    "pow": 1,
+                    "status": "active",
+                    "link": "https://www.presidency.ucsb.edu/documents/white-house-accord-super-intelligence",
+                    "desc": "Sep 29, 2026. One-page 'Joint Commitment on Frontier Responsibilities' signed by President Trump and the heads of Google, Anthropic, Meta, OpenAI, xAI and Nvidia: four layers of controls and audits. Voluntary; no enforcement.",
+                    "context": "Commits each signatory to internal controls monitoring model capabilities and alignment, an internal team checking them, an independent external auditor or evaluator, and an independent board committee overseeing both. Signatories will meet regularly to set standards; the text says codifying the steps into law 'may make sense' over time. It names no regulator, reporting channel or deadline. In Dec 2026 the Frontier Model Forum set up a committee of the signatories to turn the four commitments into common definitions and standards; each signatory's independent board committee is to meet by Jan 31, 2027. Sits beside the Seoul commitments as a cross-firm pledge, with external assessment and board oversight that Seoul did not specify.",
+                    "cov": {
+                      "eval": "Commits signatories to partner with an independent external auditor or evaluator assessing whether their controls, monitoring and detection operate as intended. Auditor qualifications are not defined; voluntary.",
+                      "mit": "Commits signatories to internal controls monitoring capabilities and alignment during training and deployment (cybersecurity, biosecurity, chemical threats) and preventing models from hacking or accessing systems in unintended ways.",
+                      "acct": "An independent committee of each signatory's board oversees the control teams and the internal and external auditors and ensures issues are remediated. No public reporting or government oversight is specified."
+                    }
+                  }
+                },
+                {
+                  "op": "add_edge",
+                  "a": "wh-si-accord",
+                  "b": "seoul-commit",
+                  "rel": "Later cross-firm pledge; adds external audit and board-committee oversight to Seoul's published-framework commitments"
+                },
+                {
+                  "op": "add_edge",
+                  "a": "wh-si-accord",
+                  "b": "fmf",
+                  "rel": "FMF convenes the signatories' committee (Dec 2026) that sets common standards for implementing the Accord"
+                }
+              ]
+            },
+            {
+              "key": "c",
+              "label": "Do not add yet",
+              "changes": []
+            }
+          ],
+          "recommended": "a",
+          "knock_on": [
+            "entry:ai-summits:desc",
+            "entry:ai-summits:context",
+            "entry:ai-summits:cov:thresh",
+            "entry:ai-summits:cov:update",
+            "entry:hiroshima:context",
+            "entry:hiroshima:cov:eval",
+            "entry:delhi-commit:context",
+            "entry:delhi-commit:cov:acct",
+            "edge:ai-summits|seoul-commit",
+            "edge:seoul-commit|rsp",
+            "edge:seoul-commit|prep",
+            "edge:seoul-commit|fsf",
+            "edge:seoul-commit|meta-faif",
+            "edge:seoul-commit|xai-rmf",
+            "gap:halt",
+            "entry:pai:context",
+            "entry:pai:cov:mit",
+            "edge:fmf|rsp",
+            "edge:fmf|prep",
+            "edge:fmf|fsf",
+            "edge:fmf|meta-faif",
+            "gap:acct"
+          ],
+          "hash": "f68afcefb78f"
         }
       ],
       "decision": {
@@ -20429,11 +20643,9 @@
       "decision_log": [],
       "applied": null,
       "research": {
-        "status": "needs-source-access",
-        "missing": [
-          "An official copy of the full accord text (whitehouse.gov, the President's post, or a signatory's publication of the text) to confirm the other signatories and the board-committee layer; Anthropic's 15 Oct 2026 post confirms the accord, its own signature and the external auditor/evaluator pledge only"
-        ],
-        "updated": "2026-11-09"
+        "status": "verified",
+        "missing": [],
+        "updated": "2026-12-07"
       }
     },
     {
@@ -23583,6 +23795,106 @@
         "status": "verified",
         "missing": [],
         "updated": "2026-11-30"
+      }
+    },
+    {
+      "id": "P-0210",
+      "fingerprint": "3220779a4344",
+      "targets": [
+        "entry:co-aia:context"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-07T05:02:23Z",
+          "run": "2026-12-07-weekly",
+          "author": "claude",
+          "title": "Colorado ADMT Act context: SB 26-189 repeals and replaces SB 24-205 from Jan 1, 2027; the repeal has not yet taken effect",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "co-aia",
+              "field": "context",
+              "from": "The original Colorado AI Act would have imposed duty-of-care and algorithmic-impact-assessment duties on developers and deployers of 'high-risk AI systems' for consequential decisions. After federal preemption pressure (xAI litigation, DOJ intervention, April 27 court stay), Colorado repealed the law and replaced it with SB 26-189 — a narrower regime of developer documentation, consumer notice, post-adverse-decision explanations and rights to correction and human review when automated decision-making technology is used in consequential decisions, without the impact-assessment, duty-of-care, or risk-management obligations of the original. Marks a retreat from the comprehensive state-AI-regulation template.",
+              "to": "The original Colorado AI Act would have imposed duty-of-care and algorithmic-impact-assessment duties on developers and deployers of 'high-risk AI systems' for consequential decisions. After federal preemption pressure (xAI litigation, DOJ intervention, April 27 court stay), Colorado enacted SB 26-189 (signed May 14, 2026), which repeals and replaces it from Jan 1, 2027 with a narrower regime of developer documentation, consumer notice, post-adverse-decision explanations and rights to correction and human review when automated decision-making technology is used in consequential decisions, without the impact-assessment, duty-of-care, or risk-management obligations of the original. Marks a retreat from the comprehensive state-AI-regulation template."
+            }
+          ],
+          "why": "The context says Colorado 'repealed the law', which reads as though SB 24-205 is already off the books; the repeal-and-reenactment takes effect only on Jan 1, 2027. Pending P-0201 makes the same correction in the desc; without this edit the context would still contradict it.",
+          "rationale": "SB 26-189 Sec. 1 repeals and reenacts Part 17 and Sec. 5(1) makes the act take effect Jan 1, 2027; the bill page records the Governor's signature on May 14, 2026. The edit changes only the clause that states the repeal and keeps the rest of the sentence.",
+          "evidence": [
+            {
+              "source": "S-0160",
+              "passage": "S-0160#25",
+              "stance": "supports",
+              "supports": "Sec. 1 repeals and reenacts Part 17"
+            },
+            {
+              "source": "S-0160",
+              "passage": "S-0160#29",
+              "stance": "supports",
+              "supports": "Takes effect Jan 1, 2027"
+            },
+            {
+              "source": "S-0159",
+              "passage": "S-0159#4",
+              "stance": "supports",
+              "supports": "Signed May 14, 2026"
+            },
+            {
+              "source": "S-0159",
+              "passage": "S-0159#7",
+              "stance": "supports",
+              "supports": "Repeals and reenacts SB 24-205's provisions"
+            },
+            {
+              "source": "S-0349",
+              "passage": "S-0349#3",
+              "stance": "supports",
+              "supports": "Apr 27, 2026 order barring enforcement ('court stay')"
+            }
+          ],
+          "uncertainty": "Low. Whether SB 24-205 is enforceable meanwhile is governed by the Apr 27, 2026 court order (covered by P-0181).",
+          "confidence": "high",
+          "question": null,
+          "knock_on_notes": {
+            "entry:co-aia:desc": "needs change — see P-0201",
+            "entry:co-aia:cov:timing": "needs change — see P-0181"
+          },
+          "unverified_carryover": [
+            "'Marks a retreat from the comprehensive state-AI-regulation template' (analytic)"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "entry:tx-raiga:cov:mit",
+            "edge:us-preempt|co-aia",
+            "edge:co-doi|co-aia",
+            "gap:mit",
+            "faq:which-ai-laws-are-binding-with-penalties"
+          ],
+          "hash": "d4eb7d06f88b"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "linked": [
+          "P-0201",
+          "P-0181"
+        ],
+        "updated": "2026-12-07"
       }
     }
   ]

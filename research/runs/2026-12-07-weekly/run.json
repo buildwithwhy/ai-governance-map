@@ -141,6 +141,111 @@
           "sources": []
         }
       ]
+    },
+    {
+      "area": "B1 United States (federal)",
+      "summary": "FR API since 30 Nov: no presidential AI document (5 PRESDOCU items, none on AI), no BIS AI/chip rule, no NIST, FTC or Commerce AI action; no Commerce §4 evaluation under EO 14365. FRONTIER Act: bill-status XML still shows only the 23 Jul referral. EO 14409 framework: only a secondary report that it was finalized but not published. White House Accord: no whitehouse.gov text; the FMF's 4 Dec post (primary) confirms its four commitments and signatories, used to revise P-0187.",
+      "queries": [
+        "FR API publication_date>=2026-11-30 term=\"artificial intelligence\"",
+        "FR API publication_date>=2026-11-30 term=\"super intelligence\"",
+        "FR API publication_date>=2026-11-30 term=\"frontier model\" / \"advanced computing\"",
+        "FR API publication_date>=2026-11-30 type=PRESDOCU",
+        "FR API agencies BIS, NIST, FTC, Commerce since 2026-11-30",
+        "AI executive order December 2026 White House artificial intelligence",
+        "Commerce evaluation of state AI laws EO 14365 onerous list published",
+        "FRONTIER Act H.R. 9925 Obernolte markup hearing",
+        "\"covered frontier model\" voluntary framework Treasury NSA CISA published EO 14409",
+        "\"White House Accord on Super Intelligence\" text signatories"
+      ],
+      "limits": "congress.gov refuses automated clients (govinfo bulk status used); commerce.gov not crawled; search snippets only for leads.",
+      "candidates": [
+        {
+          "name": "FMF Technical Committee to advance the White House Accord (4 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "Primary confirmation of the Accord's four commitments and signatories; used to revise pending P-0187 (adds the committee and an fmf connection). The fmf entry itself is R1's.",
+          "proposal": "P-0187",
+          "sources": [
+            "S-0441",
+            "S-0312",
+            "S-0355",
+            "S-0351"
+          ]
+        },
+        {
+          "name": "EO 14409 covered-frontier-model framework (reportedly finalized Aug 2026, unpublished)",
+          "result": "lead — source inaccessible",
+          "reason": "Only a Cloud Security Alliance research note (secondary) says it exists; no government text published.",
+          "sources": []
+        },
+        {
+          "name": "Commerce evaluation of state AI laws under EO 14365 §4",
+          "result": "screened out",
+          "reason": "No publication found in the FR API or searches; P-0185 already notes its absence.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B2 states (CA, CO, NY, TX, others)",
+      "summary": "Colorado: the Department of Law adopted the ADMT & Chatbot Safety Act Rules (4 CCR 904-6) on 19 Nov 2026; they await the AG's formal opinion and Secretary of State filing and take effect on the date the SoS publishes. NY: DIGIT's RAISE Portal is open; large frontier developers must register by 1 Jan 2027; no DFS RAISE regulations proposed. CA: no Cal OES SB 53 regulation found. TX: no TRAIGA amendment or enforcement action found. No other state frontier/GPAI statute enacted or passed since 30 Nov.",
+      "queries": [
+        "coag.gov/ai rulemaking page (fetched)",
+        "DFS DIGIT RAISE Act proposed regulation frontier developer registration December 2026",
+        "site:dfs.ny.gov RAISE Act DIGIT",
+        "California Office of Emergency Services SB 53 critical safety incident reporting mechanism regulations 2026",
+        "state frontier AI safety law signed 2026 SB 53 RAISE analogue Michigan Massachusetts New Jersey",
+        "Texas TRAIGA amendment OR attorney general AI enforcement November 2026"
+      ],
+      "limits": "nysenate.gov and leginfo refuse automated clients; NYS Register and Colorado SoS filings not crawled; legislatures mostly out of session.",
+      "candidates": [
+        {
+          "name": "Colorado ADMT & Chatbot Safety Act Rules, 4 CCR 904-6 (adopted 19 Nov 2026)",
+          "result": "update to existing entry",
+          "reason": "Implementing rules for co-aia (post-adverse-outcome disclosures, consumer rights) plus chatbot rules; not yet filed or effective, and nothing in the entry is wrong. Recheck after SoS filing (expected before 1 Jan 2027) and then consider a line in co-aia's accountability note.",
+          "sources": [
+            "S-0164",
+            "S-0444"
+          ]
+        },
+        {
+          "name": "NY RAISE Portal and registration by 1 Jan 2027",
+          "result": "update to existing entry",
+          "reason": "Implementation step already implied by the entry (DIGIT, disclosure statements); no edit needed. Published list of filers to be checked after 1 Jan 2027.",
+          "sources": [
+            "S-0398",
+            "S-0445"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B1 United Kingdom; B3 regulators, AISIs and evaluators",
+      "summary": "No new UK AI bill or AISI statutory power since 30 Nov found; the 12 Oct 2026 measures remain exploratory (secondary snippets only). No new evaluator mechanism from METR, Apollo, AVERI, CAIS or FSI found since 30 Nov; FSI team page (P-0154 held) not re-checked by this group.",
+      "queries": [
+        "UK AI Security Institute announcement December 2026 frontier AI bill",
+        "METR OR \"Apollo Research\" OR AVERI OR \"Center for AI Safety\" announcement December 2026 frontier evaluation"
+      ],
+      "limits": "Snippet-level search only; gov.uk, aisi.gov.uk and evaluator sites not crawled individually by this group (R1 covers several of these entries).",
+      "candidates": []
+    },
+    {
+      "area": "B4 labs",
+      "summary": "Anthropic RSP page now 'Last updated Dec 2, 2026' but the policy is still v3.4 (effective 8 Jul 2026); the change is publication of excerpts from the Alignment Stress-Testing Team's adversarial review of the Aug 2026 Risk Report. Not a new framework version or governance change; P-0190 already covers the METR access note. No new framework versions from OpenAI, Google DeepMind, Meta or xAI found since 30 Nov.",
+      "queries": [
+        "https://www.anthropic.com/responsible-scaling-policy (fetched)",
+        "frontier safety framework new version December 2026 OpenAI Google DeepMind Meta xAI"
+      ],
+      "limits": "Lab pages other than Anthropic's RSP page not fetched by this group.",
+      "candidates": [
+        {
+          "name": "Anthropic: excerpts of internal adversarial review of Aug 2026 Risk Report (Dec 2026)",
+          "result": "screened out",
+          "reason": "Transparency publication under the existing RSP v3.4, not a new version, commitment or governance change; not material to the rsp entry.",
+          "sources": [
+            "S-0005"
+          ]
+        }
+      ]
     }
   ],
   "usage": null

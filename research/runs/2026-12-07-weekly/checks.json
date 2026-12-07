@@ -466,5 +466,637 @@
     "note": "Pending P-0183 covers it: Art. 19 places the HQ in the Cabinet; Art. 26 assigns its affairs to the Cabinet Office (jp-act j1-j2). The analytic sentences remain unverifiable and are carried over.",
     "missing": null,
     "hash": "7483d53f9bb1"
+  },
+  "entry:us-action": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0274",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Map link fetched today: White House PDF, unchanged (same hash as 23/30 Nov), 'JULY 2025' Plan of recommended policy actions; layer 2, jur us, pow 2 (P-0091 precedent for policy documents), status active. No successor plan or rescission found in the FR API or searches since 30 Nov.",
+    "missing": null,
+    "hash": "50d1a603efaf"
+  },
+  "entry:us-preempt:desc": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0239",
+      "S-0273",
+      "S-0111"
+    ],
+    "proposals": [],
+    "note": "EO 14365 dated 11 Dec 2025 (heading) and Sec. 3 Task Force; AG memorandum of 9 Jan 2026 establishing the Task Force; DOJ release of 24 Apr 2026 (still 'Updated October 20, 2026') on the motion to intervene in xAI's suit on Equal Protection grounds. FR API since 30 Nov shows no Commerce Sec. 4 evaluation or new presidential AI document.",
+    "missing": null,
+    "hash": "000fbbed69f5"
+  },
+  "entry:us-frontier-access-eo": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0039",
+      "S-0038"
+    ],
+    "proposals": [],
+    "note": "EO 14409 re-read today (govinfo PDF unchanged; FR API: signed 2026-06-02, published 2026-06-05, 91 FR 34565, no corrections). Treasury/NSA/CISA lead with NIST only consulted (Sec. 3); classified cyber benchmark with NSA Director designation (3(a)); voluntary access up to 30 days before release to other trusted partners (3(b)(ii)); framework and benchmark within 60 days (Sec. 3); no licensing/preclearance (3(c)); no enforceable rights (5(c)); clearinghouse (2(d)); DOJ enforcement priority (Sec. 4). No published framework found (secondary report says it was finalized but not published).",
+    "missing": null,
+    "hash": "1133adc92418"
+  },
+  "entry:us-frontier-access-eo:desc": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0039",
+      "S-0038"
+    ],
+    "proposals": [],
+    "note": "EO 14409 re-read today (govinfo PDF unchanged; FR API: signed 2026-06-02, published 2026-06-05, 91 FR 34565, no corrections). Treasury/NSA/CISA lead with NIST only consulted (Sec. 3); classified cyber benchmark with NSA Director designation (3(a)); voluntary access up to 30 days before release to other trusted partners (3(b)(ii)); framework and benchmark within 60 days (Sec. 3); no licensing/preclearance (3(c)); no enforceable rights (5(c)); clearinghouse (2(d)); DOJ enforcement priority (Sec. 4). No published framework found (secondary report says it was finalized but not published).",
+    "missing": null,
+    "hash": "a0b8a32b198e"
+  },
+  "entry:us-frontier-access-eo:cov:eval": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0039",
+      "S-0038"
+    ],
+    "proposals": [],
+    "note": "EO 14409 re-read today (govinfo PDF unchanged; FR API: signed 2026-06-02, published 2026-06-05, 91 FR 34565, no corrections). Treasury/NSA/CISA lead with NIST only consulted (Sec. 3); classified cyber benchmark with NSA Director designation (3(a)); voluntary access up to 30 days before release to other trusted partners (3(b)(ii)); framework and benchmark within 60 days (Sec. 3); no licensing/preclearance (3(c)); no enforceable rights (5(c)); clearinghouse (2(d)); DOJ enforcement priority (Sec. 4). No published framework found (secondary report says it was finalized but not published).",
+    "missing": null,
+    "hash": "e8fa2f19f410"
+  },
+  "entry:us-frontier-access-eo:cov:timing": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0039",
+      "S-0038"
+    ],
+    "proposals": [],
+    "note": "EO 14409 re-read today (govinfo PDF unchanged; FR API: signed 2026-06-02, published 2026-06-05, 91 FR 34565, no corrections). Treasury/NSA/CISA lead with NIST only consulted (Sec. 3); classified cyber benchmark with NSA Director designation (3(a)); voluntary access up to 30 days before release to other trusted partners (3(b)(ii)); framework and benchmark within 60 days (Sec. 3); no licensing/preclearance (3(c)); no enforceable rights (5(c)); clearinghouse (2(d)); DOJ enforcement priority (Sec. 4). No published framework found (secondary report says it was finalized but not published).",
+    "missing": null,
+    "hash": "f39db4d0bbe4"
+  },
+  "entry:us-frontier-access-eo:cov:acct": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0039",
+      "S-0038"
+    ],
+    "proposals": [],
+    "note": "EO 14409 re-read today (govinfo PDF unchanged; FR API: signed 2026-06-02, published 2026-06-05, 91 FR 34565, no corrections). Treasury/NSA/CISA lead with NIST only consulted (Sec. 3); classified cyber benchmark with NSA Director designation (3(a)); voluntary access up to 30 days before release to other trusted partners (3(b)(ii)); framework and benchmark within 60 days (Sec. 3); no licensing/preclearance (3(c)); no enforceable rights (5(c)); clearinghouse (2(d)); DOJ enforcement priority (Sec. 4). No published framework found (secondary report says it was finalized but not published).",
+    "missing": null,
+    "hash": "086c034e86ac"
+  },
+  "entry:us-frontier-access-eo:context": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0038",
+      "S-0039"
+    ],
+    "proposals": [],
+    "note": "EO 14409 re-read today (govinfo PDF unchanged; FR API: signed 2026-06-02, published 2026-06-05, 91 FR 34565, no corrections). Treasury/NSA/CISA lead with NIST only consulted (Sec. 3); classified cyber benchmark with NSA Director designation (3(a)); voluntary access up to 30 days before release to other trusted partners (3(b)(ii)); framework and benchmark within 60 days (Sec. 3); no licensing/preclearance (3(c)); no enforceable rights (5(c)); clearinghouse (2(d)); DOJ enforcement priority (Sec. 4). No published framework found (secondary report says it was finalized but not published). Factual core of the context holds: NSA/Treasury/CISA lead, CAISI not named, NIST consulted, cyber scope, 'overly burdensome regulation'. The 'notable shift' characterisation, the comparison with UK AISI's access agreements and the forecast about developer participation are analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "8a96e8bdcabf"
+  },
+  "entry:us-frontier-act": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "5560be16c6ae"
+  },
+  "entry:us-frontier-act:desc": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "31acc8a9ce6a"
+  },
+  "entry:us-frontier-act:context": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "d0b87c961abe"
+  },
+  "entry:us-frontier-act:cov": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "12178294ade2"
+  },
+  "entry:us-frontier-act:cov:thresh": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "d145740b547b"
+  },
+  "entry:us-frontier-act:cov:eval": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "688b4f362249"
+  },
+  "entry:us-frontier-act:cov:timing": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "31dc9fcd18c4"
+  },
+  "entry:us-frontier-act:cov:mit": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "c21258de9b05"
+  },
+  "entry:us-frontier-act:cov:sec": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "bdc8231f2889"
+  },
+  "entry:us-frontier-act:cov:halt": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "a6c6fdbded12"
+  },
+  "entry:us-frontier-act:cov:acct": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "994e206c14c1"
+  },
+  "entry:us-frontier-act:cov:update": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0277",
+      "S-0347",
+      "S-0239"
+    ],
+    "proposals": [],
+    "note": "Introduced text (govinfo, unchanged) and bill-status XML re-read today: introduced 23 Jul 2026 by Obernolte with Trahan and others; latest action still the joint committee referral, so proposed / pow 2 hold. >10^26 incl. fine-tuning (§2(12)); large/very large tests (§2(15),(22)); Under Secretary for AI Security (§2(21)); framework thresholds, deployment/internal-use decisions, weight security (§4(a)); annual review and 30-day justification (§4(b)); minimum-framework regulations reviewed yearly (§3(b)); annual audit, reports to Under Secretary/AG/opted-in AGs (§4(c)); transparency report at deployment (§4(d)); 72h/24h incidents (§4(h)); weight exfiltration as incident (§2(7)(A)); $1M per violation (§4(j)); licensed IVO incl. internal use (§5(b)); emergency orders (§8); preemption with deployer, minors and procurement carve-outs (§9). Context's link to EO 14365: §8 calls for a preemptive federal framework by legislation. Link resolves to the bill text.",
+    "missing": null,
+    "hash": "3e367b20ab65"
+  },
+  "entry:co-aia": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0160",
+      "S-0159",
+      "S-0162",
+      "S-0164"
+    ],
+    "proposals": [],
+    "note": "Session law (unchanged hash) and bill page: SB 26-189 signed 14 May 2026, repeals and reenacts Part 17, effective 1 Jan 2027; developer documentation, consumer notice, adverse-outcome explanation, correction and human review; violations are deceptive trade practices enforced by the AG, cure notice until 1 Jan 2030, no new private right of action. SB 24-205's reasonable-care and impact-assessment/risk-management duties (bill page) are gone. AG page calls it the 'ADMT Act'. Link resolves. New: the Department of Law adopted the ADMT & Chatbot Safety Act Rules (4 CCR 904-6) on 19 Nov 2026, pending the AG's opinion and filing; the entry does not mention the rules, so nothing is wrong (logged in discovery).",
+    "missing": null,
+    "hash": "ded909b70011"
+  },
+  "entry:co-aia:cov:mit": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0160",
+      "S-0159",
+      "S-0162",
+      "S-0164"
+    ],
+    "proposals": [],
+    "note": "Session law (unchanged hash) and bill page: SB 26-189 signed 14 May 2026, repeals and reenacts Part 17, effective 1 Jan 2027; developer documentation, consumer notice, adverse-outcome explanation, correction and human review; violations are deceptive trade practices enforced by the AG, cure notice until 1 Jan 2030, no new private right of action. SB 24-205's reasonable-care and impact-assessment/risk-management duties (bill page) are gone. AG page calls it the 'ADMT Act'. Link resolves. New: the Department of Law adopted the ADMT & Chatbot Safety Act Rules (4 CCR 904-6) on 19 Nov 2026, pending the AG's opinion and filing; the entry does not mention the rules, so nothing is wrong (logged in discovery).",
+    "missing": null,
+    "hash": "516508a93ec8"
+  },
+  "entry:co-aia:cov:acct": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0160",
+      "S-0159",
+      "S-0162",
+      "S-0164"
+    ],
+    "proposals": [],
+    "note": "Session law (unchanged hash) and bill page: SB 26-189 signed 14 May 2026, repeals and reenacts Part 17, effective 1 Jan 2027; developer documentation, consumer notice, adverse-outcome explanation, correction and human review; violations are deceptive trade practices enforced by the AG, cure notice until 1 Jan 2030, no new private right of action. SB 24-205's reasonable-care and impact-assessment/risk-management duties (bill page) are gone. AG page calls it the 'ADMT Act'. Link resolves. New: the Department of Law adopted the ADMT & Chatbot Safety Act Rules (4 CCR 904-6) on 19 Nov 2026, pending the AG's opinion and filing; the entry does not mention the rules, so nothing is wrong (logged in discovery).",
+    "missing": null,
+    "hash": "f1be6e557f55"
+  },
+  "entry:co-aia:context": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0160",
+      "S-0159",
+      "S-0162",
+      "S-0349",
+      "S-0111"
+    ],
+    "proposals": [
+      "P-0210"
+    ],
+    "note": "'Colorado repealed the law and replaced it' states the repeal as done; SB 26-189's repeal-and-reenactment takes effect 1 Jan 2027 (Sec. 5(1)), the same tense issue P-0201 fixes in the desc. Other facts hold: SB 24-205 duties (bill page), DOJ intervention 24 Apr, 27 Apr court order (fiscal note), narrower regime. 'Retreat from the template' is analytic carryover.",
+    "missing": null,
+    "hash": "b4a4f7e90669"
+  },
+  "entry:co-aia:cov:timing": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0160",
+      "S-0349"
+    ],
+    "proposals": [
+      "P-0181"
+    ],
+    "note": "Unchanged problem already covered by pending P-0181: the repeal takes effect 1 Jan 2027 (Sec. 5(1)) and the 27 Apr 2026 court order, not an earlier repeal, bars enforcement of SB 24-205.",
+    "missing": null,
+    "hash": "5624f484aa49"
+  },
+  "entry:ny-raise": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364",
+      "S-0157",
+      "S-0398",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "S08828 text re-read (page changed only in markup): signed Chap. 96 on 27 Mar 2026; original signed Chap. 699 on 19 Dec 2025; effective 1 Jan 2027 (§3); $1M/$3M (§1427) vs $10M/$30M originally; >10^26 incl. fine-tuning and >$500M revenue replacing the $100M compute-cost test, matching SB 53 §22757.11(i),(j); mitigations (§1421(1)(c)); annual review (§1421(2)(a)); 72-hour reporting (§1422(3)(a)) vs SB 53's 15 days (§22757.13(c)(1)); rulemaking authority (§1429), no DFS rules yet. DFS pages: registration by 1 Jan 2027 via the RAISE Portal. Map link (nysenate.gov) not opened: the site refuses automated clients; the same bill is read from nyassembly.gov.",
+    "missing": null,
+    "hash": "174aa4418123"
+  },
+  "entry:ny-raise:desc": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364",
+      "S-0157",
+      "S-0398",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "S08828 text re-read (page changed only in markup): signed Chap. 96 on 27 Mar 2026; original signed Chap. 699 on 19 Dec 2025; effective 1 Jan 2027 (§3); $1M/$3M (§1427) vs $10M/$30M originally; >10^26 incl. fine-tuning and >$500M revenue replacing the $100M compute-cost test, matching SB 53 §22757.11(i),(j); mitigations (§1421(1)(c)); annual review (§1421(2)(a)); 72-hour reporting (§1422(3)(a)) vs SB 53's 15 days (§22757.13(c)(1)); rulemaking authority (§1429), no DFS rules yet. DFS pages: registration by 1 Jan 2027 via the RAISE Portal. Map link (nysenate.gov) not opened: the site refuses automated clients; the same bill is read from nyassembly.gov.",
+    "missing": null,
+    "hash": "602bc745d195"
+  },
+  "entry:ny-raise:cov": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364",
+      "S-0157",
+      "S-0398",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "S08828 text re-read (page changed only in markup): signed Chap. 96 on 27 Mar 2026; original signed Chap. 699 on 19 Dec 2025; effective 1 Jan 2027 (§3); $1M/$3M (§1427) vs $10M/$30M originally; >10^26 incl. fine-tuning and >$500M revenue replacing the $100M compute-cost test, matching SB 53 §22757.11(i),(j); mitigations (§1421(1)(c)); annual review (§1421(2)(a)); 72-hour reporting (§1422(3)(a)) vs SB 53's 15 days (§22757.13(c)(1)); rulemaking authority (§1429), no DFS rules yet. DFS pages: registration by 1 Jan 2027 via the RAISE Portal. Map link (nysenate.gov) not opened: the site refuses automated clients; the same bill is read from nyassembly.gov.",
+    "missing": null,
+    "hash": "eb5f7934d3b4"
+  },
+  "entry:ny-raise:cov:thresh": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364",
+      "S-0157",
+      "S-0398",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "S08828 text re-read (page changed only in markup): signed Chap. 96 on 27 Mar 2026; original signed Chap. 699 on 19 Dec 2025; effective 1 Jan 2027 (§3); $1M/$3M (§1427) vs $10M/$30M originally; >10^26 incl. fine-tuning and >$500M revenue replacing the $100M compute-cost test, matching SB 53 §22757.11(i),(j); mitigations (§1421(1)(c)); annual review (§1421(2)(a)); 72-hour reporting (§1422(3)(a)) vs SB 53's 15 days (§22757.13(c)(1)); rulemaking authority (§1429), no DFS rules yet. DFS pages: registration by 1 Jan 2027 via the RAISE Portal. Map link (nysenate.gov) not opened: the site refuses automated clients; the same bill is read from nyassembly.gov.",
+    "missing": null,
+    "hash": "c9e0fe34aeea"
+  },
+  "entry:ny-raise:cov:mit": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364",
+      "S-0157",
+      "S-0398",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "S08828 text re-read (page changed only in markup): signed Chap. 96 on 27 Mar 2026; original signed Chap. 699 on 19 Dec 2025; effective 1 Jan 2027 (§3); $1M/$3M (§1427) vs $10M/$30M originally; >10^26 incl. fine-tuning and >$500M revenue replacing the $100M compute-cost test, matching SB 53 §22757.11(i),(j); mitigations (§1421(1)(c)); annual review (§1421(2)(a)); 72-hour reporting (§1422(3)(a)) vs SB 53's 15 days (§22757.13(c)(1)); rulemaking authority (§1429), no DFS rules yet. DFS pages: registration by 1 Jan 2027 via the RAISE Portal. Map link (nysenate.gov) not opened: the site refuses automated clients; the same bill is read from nyassembly.gov.",
+    "missing": null,
+    "hash": "d3370a5de7bd"
+  },
+  "entry:ny-raise:cov:timing": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364",
+      "S-0157",
+      "S-0398",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "S08828 text re-read (page changed only in markup): signed Chap. 96 on 27 Mar 2026; original signed Chap. 699 on 19 Dec 2025; effective 1 Jan 2027 (§3); $1M/$3M (§1427) vs $10M/$30M originally; >10^26 incl. fine-tuning and >$500M revenue replacing the $100M compute-cost test, matching SB 53 §22757.11(i),(j); mitigations (§1421(1)(c)); annual review (§1421(2)(a)); 72-hour reporting (§1422(3)(a)) vs SB 53's 15 days (§22757.13(c)(1)); rulemaking authority (§1429), no DFS rules yet. DFS pages: registration by 1 Jan 2027 via the RAISE Portal. Map link (nysenate.gov) not opened: the site refuses automated clients; the same bill is read from nyassembly.gov.",
+    "missing": null,
+    "hash": "f0446a6301e8"
+  },
+  "entry:ny-raise:cov:update": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364",
+      "S-0157",
+      "S-0398",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "S08828 text re-read (page changed only in markup): signed Chap. 96 on 27 Mar 2026; original signed Chap. 699 on 19 Dec 2025; effective 1 Jan 2027 (§3); $1M/$3M (§1427) vs $10M/$30M originally; >10^26 incl. fine-tuning and >$500M revenue replacing the $100M compute-cost test, matching SB 53 §22757.11(i),(j); mitigations (§1421(1)(c)); annual review (§1421(2)(a)); 72-hour reporting (§1422(3)(a)) vs SB 53's 15 days (§22757.13(c)(1)); rulemaking authority (§1429), no DFS rules yet. DFS pages: registration by 1 Jan 2027 via the RAISE Portal. Map link (nysenate.gov) not opened: the site refuses automated clients; the same bill is read from nyassembly.gov.",
+    "missing": null,
+    "hash": "88fd7e301a72"
+  },
+  "entry:ny-raise:context": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0031",
+      "S-0364"
+    ],
+    "proposals": [],
+    "note": "Factual core holds: published frameworks, 72-hour reporting, DFS office (§1420(16)); Mar 2026 amendments moved to the >$500M revenue threshold and cut penalties from $10M/$30M to $1M/$3M. 'Establishes a dual-coast template that federal preemption hasn't yet dislodged' is analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "24c8c84abe7c"
+  },
+  "entry:ny-raise:cov:acct": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0033",
+      "S-0157",
+      "S-0445"
+    ],
+    "proposals": [],
+    "note": "Facts hold: DFS office (DIGIT) implementing the article (§1420(16)), AG penalties (§1427), published list of large frontier developers that filed (§1428(6)); DIGIT registration by 1 Jan 2027. 'The first US state-level body with dedicated authority over frontier general-purpose AI developers' is a comparative claim not settled by these sources.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "8d2a2c75c5d9"
+  },
+  "entry:il-aisma": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0170",
+      "S-0348",
+      "S-0446",
+      "S-0364",
+      "S-0033"
+    ],
+    "proposals": [],
+    "note": "Public Act 104-0538 and bill status re-read today (chain completed from the AIA URL): Governor approved 6 Jul 2026, effective 1 Jan 2027 (Sec. 99); short title matches; framework from 1 Jan 2028 (10(a)); audits from 1 Jan 2028 or 90 days after qualifying (10(d)); >10^26 incl. fine-tuning, >$500M revenue (Sec. 5) as in SB 53 and RAISE; 72-hour reporting to the Agency (IEMA-OHS) and AG (15(c)); transparency reports before or with deployment (10(c)); 30-day justification (10(b)); $1M/$3M (Sec. 25). Map link resolves. Status 'phasing' fits.",
+    "missing": null,
+    "hash": "8952da1cadc3"
+  },
+  "entry:il-aisma:desc": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0170",
+      "S-0348",
+      "S-0446",
+      "S-0364",
+      "S-0033"
+    ],
+    "proposals": [],
+    "note": "Public Act 104-0538 and bill status re-read today (chain completed from the AIA URL): Governor approved 6 Jul 2026, effective 1 Jan 2027 (Sec. 99); short title matches; framework from 1 Jan 2028 (10(a)); audits from 1 Jan 2028 or 90 days after qualifying (10(d)); >10^26 incl. fine-tuning, >$500M revenue (Sec. 5) as in SB 53 and RAISE; 72-hour reporting to the Agency (IEMA-OHS) and AG (15(c)); transparency reports before or with deployment (10(c)); 30-day justification (10(b)); $1M/$3M (Sec. 25). Map link resolves. Status 'phasing' fits.",
+    "missing": null,
+    "hash": "f059db54e8e5"
+  },
+  "entry:il-aisma:cov": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0170",
+      "S-0348",
+      "S-0446",
+      "S-0364",
+      "S-0033"
+    ],
+    "proposals": [],
+    "note": "Public Act 104-0538 and bill status re-read today (chain completed from the AIA URL): Governor approved 6 Jul 2026, effective 1 Jan 2027 (Sec. 99); short title matches; framework from 1 Jan 2028 (10(a)); audits from 1 Jan 2028 or 90 days after qualifying (10(d)); >10^26 incl. fine-tuning, >$500M revenue (Sec. 5) as in SB 53 and RAISE; 72-hour reporting to the Agency (IEMA-OHS) and AG (15(c)); transparency reports before or with deployment (10(c)); 30-day justification (10(b)); $1M/$3M (Sec. 25). Map link resolves. Status 'phasing' fits.",
+    "missing": null,
+    "hash": "9310d6fd6ad7"
+  },
+  "entry:il-aisma:cov:thresh": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0170",
+      "S-0348",
+      "S-0446",
+      "S-0364",
+      "S-0033"
+    ],
+    "proposals": [],
+    "note": "Public Act 104-0538 and bill status re-read today (chain completed from the AIA URL): Governor approved 6 Jul 2026, effective 1 Jan 2027 (Sec. 99); short title matches; framework from 1 Jan 2028 (10(a)); audits from 1 Jan 2028 or 90 days after qualifying (10(d)); >10^26 incl. fine-tuning, >$500M revenue (Sec. 5) as in SB 53 and RAISE; 72-hour reporting to the Agency (IEMA-OHS) and AG (15(c)); transparency reports before or with deployment (10(c)); 30-day justification (10(b)); $1M/$3M (Sec. 25). Map link resolves. Status 'phasing' fits.",
+    "missing": null,
+    "hash": "c8d9a7cbc369"
+  },
+  "entry:il-aisma:cov:timing": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0170",
+      "S-0348",
+      "S-0446",
+      "S-0364",
+      "S-0033"
+    ],
+    "proposals": [],
+    "note": "Public Act 104-0538 and bill status re-read today (chain completed from the AIA URL): Governor approved 6 Jul 2026, effective 1 Jan 2027 (Sec. 99); short title matches; framework from 1 Jan 2028 (10(a)); audits from 1 Jan 2028 or 90 days after qualifying (10(d)); >10^26 incl. fine-tuning, >$500M revenue (Sec. 5) as in SB 53 and RAISE; 72-hour reporting to the Agency (IEMA-OHS) and AG (15(c)); transparency reports before or with deployment (10(c)); 30-day justification (10(b)); $1M/$3M (Sec. 25). Map link resolves. Status 'phasing' fits.",
+    "missing": null,
+    "hash": "bc6b9e7276fa"
+  },
+  "entry:il-aisma:context": {
+    "run": "2026-12-07-weekly",
+    "date": "2026-12-07",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0170"
+    ],
+    "proposals": [
+      "P-0180"
+    ],
+    "note": "Problem unchanged and covered by pending P-0180: Sec. 18(e) gives the Agency its own $1,000/day disclosure penalty, so 'AG enforcement only' is wrong, and Sec. 15(c) puts incident reporting on every frontier developer.",
+    "missing": null,
+    "hash": "66bbbbb2e69a"
   }
 }
