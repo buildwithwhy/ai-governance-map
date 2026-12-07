@@ -3,7 +3,7 @@
   "label": "Weekly audit 2026-12-07",
   "partial": true,
   "started_at": "2026-12-07T04:51:00Z",
-  "finished_at": null,
+  "finished_at": "2026-12-07T05:04:36Z",
   "scope": {
     "entries": [],
     "note": null
@@ -248,5 +248,12 @@
       ]
     }
   ],
-  "usage": null
+  "usage": "about $19",
+  "highlights": [
+    "Coverage: 75 items checked, 69 against outside sources (57 no change, 7 changed, 3 unresolved, 2 inaccessible) and 6 internally. This week starts the second eight-week rotation with the oldest cohort (last verified 6 Nov): the AI Safety Report, summit series, OECD, UN Panel, US Action Plan and executive orders, the FRONTIER Act, Colorado, New York RAISE and Illinois. 272 sources behind earlier checks were re-fetched (256 retrieved; California's legislature site and coe.int loaded this week): no material change in recorded evidence — coe.int now lists exactly the two ratifications P-0161 v2 proposes (EU, Bosnia and Herzegovina).",
+    "P-0187 (White House Accord on Super Intelligence) is now verified and ready for your decision (v3): the Frontier Model Forum's 4 Dec post, a primary source, confirms the Accord, its participants (Anthropic, Google, Meta, NVIDIA, OpenAI, SpaceXSI) and its four commitments, including external assessments and independent board committees due by 31 Jan 2027. The exact wording rests on the American Presidency Project's reproduction of the White House PDF. Recommended: add as a Layer 5 US entry.",
+    "P-0195 v2: the FMF context question now also covers the FMF's 4 Dec technical committee convening the Accord signatories (recommended: add both sentences). New P-0210: Colorado's context says the state 'repealed the law', but the repeal takes effect on 1 Jan 2027 (same fix as P-0201 for the desc).",
+    "Awaiting your decision in total: 61 proposals (38 corrections, 1 new entry, 22 questions with drafted options and a recommendation); held: P-0154 (FSI). No answers have been saved on the page since 6 Nov, so nothing has been applied for six runs.",
+    "Discovery since 30 Nov: Colorado's Department of Law adopted ADMT and chatbot rules (4 CCR 904-6) on 19 Nov, pending the AG's opinion and filing (logged for next run); New York RAISE registration due 1 Jan 2027; Anthropic published excerpts of an internal adversarial review of its August Risk Report (RSP still v3.4; screened out); no new federal rules, BIS rules, framework versions or CoE ratifications. Nothing was applied, so the map's content date stays 11 Oct 2026."
+  ]
 }
