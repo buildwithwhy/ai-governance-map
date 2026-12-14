@@ -1,5 +1,5 @@
 {
-  "next": 211,
+  "next": 212,
   "proposals": [
     {
       "id": "P-0001",
@@ -23895,6 +23895,163 @@
           "P-0181"
         ],
         "updated": "2026-12-07"
+      }
+    },
+    {
+      "id": "P-0211",
+      "fingerprint": "ded954a28b5b",
+      "targets": [
+        "entry:rsp:cov:halt",
+        "text:index.html:d8027862317d"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-14T05:05:14Z",
+          "run": "2026-12-14-weekly",
+          "author": "claude",
+          "title": "Anthropic RSP · Halting and Accountability: Dec 2026 determination that an internal model crosses the automated R&D threshold, pretraining delayed",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_cov",
+              "entity": "rsp",
+              "cat": "halt",
+              "from": "Since v3.0, Anthropic commits to delay development and deployment in two competitor-dependent scenarios. If it has a significant lead with a highly capable model, it delays until it has a strong argument that catastrophic risk is contained. If all competitors with such models can make that argument, it delays until it matches their risk-reduction posture. Earlier versions committed not to train or deploy models without adequate safeguards, whatever other developers did. Anthropic says it would strongly consider pausing in other cases too.",
+              "to": "Since v3.0, Anthropic commits to delay development and deployment in two competitor-dependent scenarios. If it has a significant lead with a highly capable model, it delays until it has a strong argument that catastrophic risk is contained. If all competitors with such models can make that argument, it delays until it matches their risk-reduction posture. Earlier versions committed not to train or deploy models without adequate safeguards, whatever other developers did. Anthropic says it would strongly consider pausing in other cases too. In Dec 2026, having determined that an internal model crosses its automated R&D threshold, Anthropic said neither scenario applies and delayed its next major pretraining run by at least six weeks to improve weight security and alignment."
+            },
+            {
+              "op": "replace_text",
+              "file": "index.html",
+              "from": "(published Feb and Aug 2026)",
+              "to": "(published Feb and Aug 2026, with off-cycle updates on misalignment and automated R&D in Dec 2026)",
+              "count": 1
+            }
+          ],
+          "why": "For the first time under v3, Anthropic says one of its RSP capability thresholds has been crossed by an individual model and reports what it did under the competitor-dependent delay commitments; the halting note otherwise describes only the commitments, and the accountability note lists Risk Reports only to August.",
+          "rationale": "The AI R&D Risk Update (10 Dec 2026) says Model 7 is the first model determined to cross the 'Automated R&D in key domains' threshold (aird#a1, #a6), that Anthropic does not meet the criteria for either competitor scenario (#a3, #a4), and that it delayed its next major pretraining run by at least six weeks for weight security and alignment (#a2); the news post confirms the delay and the two updates (risk-news#n1, #n3). The document describes itself as an off-cycle update under RSP §3.1 (#a5), and the policy page logs both updates under 10 Dec while still listing v3.4 as current (rsp-page#p1, #p2, #p10, #p11). The commitments themselves are unchanged (rsp34#r6, #r7). The edit records an action Anthropic reports, not an inference from the commitment.",
+          "evidence": [
+            {
+              "source": "S-0447",
+              "passage": "S-0447#1",
+              "stance": "supports",
+              "supports": "first model determined to cross the automated R&D threshold"
+            },
+            {
+              "source": "S-0447",
+              "passage": "S-0447#6",
+              "stance": "supports",
+              "supports": "threshold met under scenario (2)"
+            },
+            {
+              "source": "S-0447",
+              "passage": "S-0447#3",
+              "stance": "supports",
+              "supports": "neither competitor-dependent scenario applies"
+            },
+            {
+              "source": "S-0447",
+              "passage": "S-0447#4",
+              "stance": "supports",
+              "supports": "why the lead scenario does not apply"
+            },
+            {
+              "source": "S-0447",
+              "passage": "S-0447#2",
+              "stance": "supports",
+              "supports": "next major pretraining run delayed ≥6 weeks for security and alignment"
+            },
+            {
+              "source": "S-0447",
+              "passage": "S-0447#5",
+              "stance": "supports",
+              "supports": "off-cycle update under RSP §3.1"
+            },
+            {
+              "source": "S-0448",
+              "passage": "S-0448#1",
+              "stance": "supports",
+              "supports": "two updates (misalignment, automated R&D) published 10 Dec 2026"
+            },
+            {
+              "source": "S-0448",
+              "passage": "S-0448#3",
+              "stance": "supports",
+              "supports": "pretraining delay confirmed"
+            },
+            {
+              "source": "S-0005",
+              "passage": "S-0005#37",
+              "stance": "supports",
+              "supports": "updates logged on the policy page; v3.4 still current"
+            },
+            {
+              "source": "S-0006",
+              "passage": "S-0006#29",
+              "stance": "supports",
+              "supports": "competitor-dependent delay commitment unchanged"
+            }
+          ],
+          "uncertainty": "Most of the evidence for the threshold determination is redacted; the map text attributes the determination to Anthropic. The post says pretraining is delayed 'until January', the report 'by at least six weeks'; the edit uses the report. The model is internal and not publicly deployed. P-0190 also edits the acct note, at a different, non-overlapping phrase.",
+          "confidence": "high",
+          "question": null,
+          "knock_on_notes": {
+            "entry:rsp:cov:timing": "checked, still accurate (the Dec update is the off-cycle analysis the note describes)",
+            "entry:rsp:desc": "checked, still accurate (v3.4 remains current)",
+            "entry:rsp:cov:thresh": "checked, still accurate (four thresholds unchanged)"
+          },
+          "unverified_carryover": [],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "entry:ca-sb53:cov:thresh",
+            "entry:gpai-cop:desc",
+            "entry:eu-genai-code:desc",
+            "entry:fmf:desc",
+            "entry:fmf:cov:eval",
+            "entry:prep:cov:thresh",
+            "entry:fsf:context",
+            "entry:fsf:cov:thresh",
+            "entry:fsf:cov:acct",
+            "entry:meta-faif:cov:thresh",
+            "entry:meta-faif:cov:sec",
+            "entry:metr:context",
+            "entry:metr:cov:eval",
+            "entry:apollo:cov:elicit",
+            "edge:ca-sb53|rsp",
+            "edge:seoul-commit|rsp",
+            "edge:gpai-cop|rsp",
+            "edge:fmf|rsp",
+            "edge:metr|rsp",
+            "edge:apollo|rsp",
+            "edge:uk-aisi|rsp",
+            "edge:ny-raise|rsp",
+            "gap:mit",
+            "gap:halt",
+            "faq:which-ai-labs-have-published-frontier-safety-fra",
+            "faq:what-is-sandbagging-in-ai-safety"
+          ],
+          "hash": "b39c3d8268f0"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "linked": [
+          "P-0190"
+        ],
+        "updated": "2026-12-14"
       }
     }
   ]

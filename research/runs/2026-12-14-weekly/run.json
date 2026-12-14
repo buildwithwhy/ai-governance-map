@@ -8,6 +8,120 @@
     "entries": [],
     "note": null
   },
-  "discovery": [],
+  "discovery": [
+    {
+      "area": "B4 labs (Anthropic, OpenAI, Google DeepMind, Meta, xAI/SpaceXSI), since 2026-12-07",
+      "summary": "One significant change: on 10 Dec 2026 Anthropic said an internal model ('Model 7') crosses its RSP automated R&D threshold, rated that risk 'uncertain', said neither competitor-dependent delay scenario applies and delayed its next major pretraining run (proposal rsp-aird); the RSP itself is still v3.4. No new framework versions from Google DeepMind (v3.1), Meta (v2.1), xAI/SpaceXSI (30 Jun 2026 edition) or OpenAI (v2) found. Meta's old v2 link is now dead (covered by P-0149). No lab has yet published a RAISE Act framework or announced a board committee under the White House Accord.",
+      "queries": [
+        "https://www.anthropic.com/responsible-scaling-policy (fetched)",
+        "https://www.anthropic.com/news (fetched)",
+        "https://deepmind.google/frontier-safety/ (fetched)",
+        "https://x.ai/safety and https://x.ai/news (headless Chromium)",
+        "https://research.meta.ai/blog/developing-capable-models-responsibly (fetched)",
+        "https://www.dfs.ny.gov/digit/Frontier-Developers (fetched)",
+        "frontier safety framework update December 2026",
+        "board committee White House Accord on Super Intelligence frontier AI company December 2026",
+        "RAISE Act frontier developer registration New York January 2027 safety framework published",
+        "Meta board AI committee established superintelligence scaling framework",
+        "SpaceXSI frontier AI framework new version Grok December 2026",
+        "Anthropic Long-Term Benefit Trust IPO governance change board 2026",
+        "Anthropic \"Model 7\" automated R&D threshold delay pretraining",
+        "OpenAI Preparedness Framework version 3 December 2026",
+        "Google DeepMind Gemini 5 frontier safety framework report December 2026"
+      ],
+      "limits": "OpenAI's own pages not fetched by this group (covered by other groups; search found no Preparedness v3). Anthropic's Trust Center FCF PDF could not be opened in headless Chromium this run (the 'View' control did not render), so no newer FCF version was checked. SEC EDGAR filings (Anthropic S-1/424B4) not fetched: EDGAR asks automated clients for a contact User-Agent.",
+      "candidates": [
+        {
+          "name": "Anthropic AI R&D Risk Update (10 Dec 2026): Model 7 crosses the automated R&D threshold; pretraining delayed",
+          "result": "update to existing entry",
+          "reason": "First threshold crossing under RSP v3 and first use of the competitor-dependent delay commitments; material to the halt and acct notes.",
+          "proposal": "P-0211",
+          "sources": [
+            "S-0447",
+            "S-0448",
+            "S-0005"
+          ]
+        },
+        {
+          "name": "Anthropic Alignment Risk Update (10 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "Off-cycle update on misalignment risk ('low' but increased); recorded with the AI R&D update in the acct note.",
+          "proposal": "P-0211",
+          "sources": [
+            "S-0448"
+          ]
+        },
+        {
+          "name": "Anthropic IPO (S-1 26 Oct, closed 20 Nov 2026) and LTBT Class T director rights",
+          "result": "lead — source inaccessible",
+          "reason": "Press reports describe LTBT board-election rights and an amendment threshold in the S-1; Anthropic's own S-1 post says nothing about governance and the SEC filing was not opened. No change to the LTBT's role is shown on the RSP page.",
+          "sources": []
+        },
+        {
+          "name": "Anthropic Public Benefit Fund (18 Oct 2026)",
+          "result": "screened out",
+          "reason": "Equity commitment to a public-benefit LLC; not a frontier safety framework or safety governance body.",
+          "sources": []
+        },
+        {
+          "name": "Meta board AI committee (announced 2 Oct 2026 as future)",
+          "result": "screened out",
+          "reason": "Only the 2 Oct commitment found (already in P-0149); no evidence the committee has been established.",
+          "proposal": "P-0149",
+          "sources": [
+            "S-0305"
+          ]
+        },
+        {
+          "name": "Meta v2 framework link now dead",
+          "result": "update to existing entry",
+          "reason": "The map's link returns 'content isn't available'; P-0149 already moves the link to the v2.1 PDF.",
+          "proposal": "P-0149",
+          "sources": [
+            "S-0107"
+          ]
+        },
+        {
+          "name": "Google DeepMind FSF: newer version or new model report",
+          "result": "screened out",
+          "reason": "Frontier-safety page still lists v3.1 as newest and Gemini 4 Argon as the latest report (P-0189 pending).",
+          "sources": [
+            "S-0302"
+          ]
+        },
+        {
+          "name": "xAI/SpaceXSI: new framework edition",
+          "result": "screened out",
+          "reason": "Safety page still links the 30 Jun 2026 edition (byte-identical); heading rebrand is covered by P-0151.",
+          "proposal": "P-0151",
+          "sources": [
+            "S-0110",
+            "S-0307",
+            "S-0449"
+          ]
+        },
+        {
+          "name": "RAISE Act frameworks/registration (due 1 Jan 2027)",
+          "result": "screened out",
+          "reason": "DFS guidance restates the framework duty; no lab RAISE framework or registration list published yet. Revisit after 1 Jan 2027 (P-0043).",
+          "sources": [
+            "S-0398"
+          ]
+        },
+        {
+          "name": "White House Accord board committees (due 31 Jan 2027)",
+          "result": "screened out",
+          "reason": "No lab announcement of a board committee found since 7 Dec; FMF committee already in P-0187/P-0195.",
+          "sources": []
+        },
+        {
+          "name": "FLI AI Safety Index Winter 2026",
+          "result": "screened out",
+          "reason": "Third-party grading report (commentary), not a mechanism; could later serve as a cited 'independent review' for the xAI notes.",
+          "sources": []
+        }
+      ]
+    }
+  ],
   "usage": null
 }

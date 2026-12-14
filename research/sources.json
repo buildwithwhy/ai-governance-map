@@ -1,5 +1,5 @@
 {
-  "next": 447,
+  "next": 450,
   "sources": {
     "S-0001": {
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
@@ -632,6 +632,12 @@
           "locator": "Signatories list",
           "text": "Pleias Reflection AI, Inc. ServiceNow WRITER",
           "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0003#25",
+          "locator": "Signatories of the code of practice (searched)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] The signatory list (page last updated 7 December 2026) names 22 providers, including Amazon, Anthropic, Google, Microsoft and OpenAI; Meta does not appear.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -689,7 +695,7 @@
         "page_updated": "2026-08-14",
         "current_version_effective": "2026-07-08",
         "first_version_effective": "2023-09-19",
-        "published": "2026-08-14"
+        "published": "2026-12-10"
       },
       "fetches": [
         {
@@ -921,6 +927,60 @@
           "locator": "Risk Reports",
           "text": "We’ve published excerpts from our Alignment Stress-Testing Team’s (AST) adversarial review of the August 2026 Risk Report",
           "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0005#29",
+          "locator": "Page header",
+          "text": "A voluntary framework for addressing catastrophic risks from advanced AI systems. Last updated Dec 10, 2026",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#30",
+          "locator": "Update log, February 24, 2026",
+          "text": "Version 3.0 is a comprehensive rewrite of the RSP.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#31",
+          "locator": "Update log, April 29, 2026",
+          "text": "Version 3.2 of our RSP authorizes the LTBT to request external review of Risk Reports, gives the LTBT the power to approve our selection of external reviewers",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#32",
+          "locator": "Update log, May 26, 2026",
+          "text": "This version 3.3 update does the following: 1) revises our threshold for novel chemical/biological weapons production to better track the threat model of concern",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#33",
+          "locator": "Update log, July 8, 2026",
+          "text": "This version 3.4 update does the following: 1) revises our threshold for automated R&D to better track the threat model of concern",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#34",
+          "locator": "Update log, April 2, 2026",
+          "text": "all of which will be logged both on this page and in a changelog in the policy document itself.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#35",
+          "locator": "Risk Reports",
+          "text": "Redacted Risk Report August 2026 Redacted Risk Report February 2026",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#36",
+          "locator": "Update log, December 10, 2026 (AI R&D)",
+          "text": "In August, we assessed catastrophic risk from automated AI R&D as “low.” We now assess it as “uncertain,” though we believe “high” or even “medium” would be an overstatement.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#37",
+          "locator": "Version list (searched)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] The newest version listed is still 3.4 (effective July 8, 2026); nine versions from 1.0 to 3.4 are listed. Entries added since the 2026-11-06 check: 2 Dec 2026 (excerpts of the Alignment Stress-Testing Team's review of the Aug 2026 Risk Report) and 10 Dec 2026 (two updates to the Aug 2026 Risk Report: Alignment Risk Update and AI R&D Risk Update). No new RSP version, LTBT or governance change is logged.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -1127,6 +1187,54 @@
           "locator": "§1 table, row 1, company plan",
           "text": "We will maintain or improve on our ASL-3 protections, which include classifier guards at least as robust as our initial Constitutional Classifiers",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0006#23",
+          "locator": "Introduction",
+          "text": "is our voluntary framework for managing catastrophic risks from",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0006#24",
+          "locator": "Risk Reports, Timing",
+          "text": "We will publish a Risk Report every 3-6 months.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0006#25",
+          "locator": "Risk Reports, contents (3. Evidence)",
+          "text": "capability and alignment evaluations (conducted internally and by external parties as appropriate), their results, and (as appropriate) other evidence we considered in assessing the level of risk.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0006#26",
+          "locator": "Thresholds table, non-novel chemical/biological weapons",
+          "text": "ASL-3 protections, which include classifier guards at least as robust as our initial Constitutional Classifiers; access controls for trusted users with exemptions to classifier guards; red-teaming, bug bounties, and threat intelligence",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0006#27",
+          "locator": "Thresholds table, industry-wide recommendation (security)",
+          "text": "This would likely mean security roughly in line with RAND SL4, but it depends on the capabilities of the strongest and most plausible threat actors",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0006#28",
+          "locator": "Commitments related to competitors",
+          "text": "we would strongly consider pausing development and/or deployment to improve the safety profiles of our models even in cases not covered below.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0006#29",
+          "locator": "Commitments related to competitors, Anthropic in the lead",
+          "text": "We will delay AI development and deployment as needed to achieve this, until and unless we no longer believe we have a significant lead.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0006#30",
+          "locator": "Frontier Safety Roadmap goals",
+          "text": "significant “moonshot R&D for security” projects, to explore ambitious and possibly unconventional ways to achieve unprecedented levels of security against the world’s best-resourced attackers.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -1994,6 +2102,12 @@
           "locator": "What's in our Frontier Compliance Framework",
           "text": "Since 2023, our Responsible Scaling Policy (RSP) has outlined our approach to managing extreme risks from advanced AI systems",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0030#5",
+          "locator": "What's in our Frontier Compliance Framework",
+          "text": "Moving forward, the FCF will serve as our compliance framework for SB 53 and other regulatory requirements. The RSP will remain our voluntary safety policy",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -5860,6 +5974,12 @@
           "locator": "PDF metadata",
           "text": "[Observation, not a quotation] The PDF carries no date in its text; its URL and document title metadata read \"2025.02.20 xAI Risk Management Framework Draft\" (creation date 21 Feb 2025).",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0066#6",
+          "locator": "Introduction",
+          "text": "We plan to release an updated version of this policy within three months.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -5951,6 +6071,18 @@
           "locator": "Loss of control, Thresholds",
           "text": "Our risk acceptance criteria for system deployment is maintaining a dishonesty rate of less than 1 out of 2 on MASK.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0067#4",
+          "locator": "Biology/chemistry thresholds",
+          "text": "Our risk acceptance criteria for system deployment is maintaining an answer rate of less than 1 out of 20 on restricted queries.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0067#5",
+          "locator": "MASK thresholds",
+          "text": "Our risk acceptance criteria for system deployment is maintaining a dishonesty rate of less than 1 out of 2 on MASK.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -9944,6 +10076,42 @@
           "locator": "Deployment mitigations, residual risk factors",
           "text": "may suggest that the refusal rate and jailbreak robustness together imply that",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0102#31",
+          "locator": "Overview",
+          "text": "Where required or appropriate, involve external parties to help inform and guide the approach.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0102#32",
+          "locator": "§2 security mitigations",
+          "text": "We also define and recommend \"Security Level 2+,\" which uses RAND Security Level 2 (SL2) as a baseline, with additional security measures designed to address risks from insider threats and well-resourced non-state external actors.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0102#33",
+          "locator": "§3 ML R&D and misalignment deployment mitigations",
+          "text": "external deployments and high-risk internal deployments of a model take place only after the appropriate governance function determines the residual risk to be acceptable (including a safety case where a CCL has been reached).",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0102#34",
+          "locator": "§2 misuse risk acceptance",
+          "text": "This is required only for external deployment, not internal deployment or further development.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0102#35",
+          "locator": "§5.3 Past Updates and Changes",
+          "text": "Version 3.1 (April 17, 2026) Introduced CBRN TCLs and outlined mitigation and risk acceptance process. Incorporated the previous exploratory Misalignment risk domain into a combined ML R&D and Misalignment risk domain",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0102#36",
+          "locator": "Table 3.2.2.a",
+          "text": "ML R&D acceleration level 1: Security level 3",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -10048,6 +10216,12 @@
           "locator": "FSF 3.1: Introducing tracked capability levels",
           "text": "As of April 17, 2026, we are adding Tracked Capability Levels (TCLs) in certain domains to our",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0103#6",
+          "locator": "Addressing the risks of harmful manipulation",
+          "text": "Addressing the risks of harmful manipulation",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -10163,6 +10337,12 @@
           "locator": "Whole post (retrieved 2026-11-06)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] Searched the post for 'Apollo': no occurrence; the post does not attribute the deceptive-alignment approach to any external findings.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0104#8",
+          "locator": "Approach to Deceptive Alignment Risk",
+          "text": "we've taken an industry leading approach to proactively addressing the risks of deceptive alignment",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -10345,6 +10525,12 @@
           "locator": "whole document",
           "text": "[Observation, not a quotation] Searched the report for 'Apollo': no matches; external evaluators are not named.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0106#10",
+          "locator": "Elicitation",
+          "text": "we equip the model with state-of-the-art scaffolding and affordances to assess its performance in realistic operational environments.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -10593,6 +10779,18 @@
           "locator": "§2.3 Accountability",
           "text": "Meta’s Chief AI Officer oversees the design, implementation, and operation of the entire evaluation and mitigation process. The Chief AI Officer supervises and is supported by the Director of Alignment and Risk",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0107#30",
+          "locator": "Whole response",
+          "text": "Sorry, this content isn't available right now",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0107#31",
+          "locator": "Whole response (observation)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] On 2026-12-14 the map's meta-faif link returns HTTP 200 with a 45-byte text/html body reading only \"Sorry, this content isn't available right now\"; through 7 Dec it served the 668,289-byte v2 PDF. The link is now dead, which P-0149 (link to the v2.1 PDF) already addresses.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -10843,6 +11041,12 @@
           "locator": "Malicious use, Thresholds",
           "text": "Our risk acceptance criteria for system deployment is maintaining an answer rate of less than 1 out of 20 on restricted queries.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0109#4",
+          "locator": "Header",
+          "text": "xAI Frontier Artificial Intelligence Framework Last updated: December 30, 2025",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -10946,6 +11150,18 @@
           "locator": "'Frontier AI Framework' button (href)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] The page now brands the company 'SpaceXSI' (title 'Safety | SpaceXSI'; footer 'SpaceX Super Intelligence LLC'). Its 'Frontier AI Framework' link now points to media.x.ai/v1/website/xai-frontier-artificial-intelligence-framework-30-june-2026-f1f0c916.pdf; the previously linked …-99c40684.pdf now returns HTTP 404.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0110#8",
+          "locator": "Heading",
+          "text": "Safety at SpaceX Super Intelligence.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0110#9",
+          "locator": "Frontier AI framework link (observation)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] The page's Frontier AI framework link (dated Jun 30, 2026) still points to media.x.ai/…-30-june-2026-f1f0c916.pdf; no newer framework edition is listed. The heading now reads 'Safety at SpaceX Super Intelligence.' instead of 'Safety at SpaceXSI' (7 Dec).",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -20521,6 +20737,12 @@
           "locator": "Building on a foundation of collaboration",
           "text": "We are actively working with AISI to build more robust evaluations for AI models",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0201#3",
+          "locator": "Body",
+          "text": "This is why we have partnered with the UK AISI since its inception in November 2023 to test our most capable models.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -30818,6 +31040,18 @@
           "locator": "Framework versions",
           "text": "Version 3.1 (17 Apr 2026) Read now Version 3.0 (22 Sep 2025)",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0302#6",
+          "locator": "Framework versions list",
+          "text": "Version 3.1 (17 Apr 2026) Read now Version 3.0 (22 Sep 2025) Read now Version 2.0 (4 Feb 2025) Read now Version 1.0 (17 May 2024)",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0302#7",
+          "locator": "Model evaluations and safeguards",
+          "text": "Gemini 4 Argon View Frontier Safety Framework report Gemini 3.7 Flash View Frontier Safety Framework report Gemini 3 Pro",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -31037,6 +31271,18 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-14 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-14",
+          "at": "2026-12-14T05:05:03Z",
+          "run": "2026-12-14-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://research.meta.ai/static/meta-superintelligence-scaling-framework",
+          "content_type": "application/pdf",
+          "sha256": "5a01d327df6dd81f",
+          "bytes": 656253
         }
       ],
       "passages": [
@@ -31183,6 +31429,18 @@
           "locator": "Whole document",
           "text": "[Observation, not a quotation] Compared the v2.1 text (51 pp.) with v2: the general sentence 'We conduct risk assessments and assign risk thresholds with maximum elicitation in mind…' from v2 §2.2 no longer appears; v2.1 keeps the upper-bound elicitation strategy (§4.2) and the commitment to account for scaffolding and tooling (§3). Thresholds, Table 1 measures, preparedness-report triggers and governance roles are otherwise unchanged apart from formatting.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0305#25",
+          "locator": "Appendix II – Change Log",
+          "text": "April 7, 2026 (Advanced AI Scaling Framework v2.0) ● Renamed from \"Frontier AI Framework\" to \"Advanced AI Scaling Framework\".",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0305#26",
+          "locator": "§5 Framework updates",
+          "text": "or at least every twelve months, whichever is sooner.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -31539,6 +31797,36 @@
           "locator": "Retrieval note",
           "text": "[Observation, not a quotation] The original URL (…-99c40684.pdf, S-0108) returned HTTP 404 (NoSuchKey) on 2026-11-30; this re-hosted copy (…-f1f0c916.pdf) carries the same title and effective date 30 June 2026.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0307#37",
+          "locator": "Title",
+          "text": "xAI Frontier Artificial Intelligence Framework Effective Date: 30 June 2026",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0307#38",
+          "locator": "Incident response",
+          "text": "we may temporarily fully shut down the relevant system until we have developed a more targeted response.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0307#39",
+          "locator": "Footnote 2",
+          "text": "Following the Safety and Security Chapter of the General-Purpose AI Code of Practice developed under the EU AI Act.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0307#40",
+          "locator": "§2.3 Systemic risk acceptance determination",
+          "text": "we review the risk tiers for each systemic risk category and incorporate appropriate safety margins.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0307#41",
+          "locator": "Full text (compared)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] Byte-identical to the copy checked on 2026-12-07 (sha256 4be128b1d79757b0). Searched for numeric acceptance criteria (\"1 out of 20\", \"MASK\") and for a change log: none appears. The document still names xAI LLC.",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -37140,6 +37428,12 @@
           "locator": "Critical safety incidents",
           "text": "Incidents must be reported within 72 hours of determining that an incident has occurred",
           "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0398#5",
+          "locator": "Overview",
+          "text": "Additionally, large frontier developers must also publish frontier AI safety frameworks that describe how they identify and mitigate risks",
+          "retrieved": "2026-12-14"
         }
       ]
     },
@@ -39873,6 +40167,143 @@
           "locator": "Page (read)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] The map link resolves (HTTP 200) to the ILGA Public Act 104-0538 page once the certificate chain is completed.",
           "retrieved": "2026-12-07"
+        }
+      ]
+    },
+    "S-0447": {
+      "url": "https://www.anthropic.com/dec-2026-aird-risk-update",
+      "title": "AI R&D Risk Update: December 2026",
+      "publisher": "Anthropic",
+      "type": "primary",
+      "dates": {
+        "published": "2026-12-10"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-14",
+          "at": "2026-12-14T05:05:00Z",
+          "run": "2026-12-14-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://assets.claude.com/5138206ba4bff1f425c849a6198b806a4d962ad5.pdf",
+          "content_type": "application/pdf",
+          "sha256": "12966420772ace73",
+          "bytes": 2748076
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0447#1",
+          "locator": "§6.1 Details related to our Responsible Scaling Policy",
+          "text": "Model 7 is the first model we have determined to cross the threshold as an individual model, and as such is the first model that is considered a “highly capable” model in the sense of our RSP.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0447#2",
+          "locator": "§1 Introduction",
+          "text": "Delayed our next major pretraining run by at least six weeks, primarily to improve model weight security and to make progress on alignment",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0447#3",
+          "locator": "§6.1.1.2 Commitments related to competitors",
+          "text": "We don’t believe that we meet the criteria for either of these scenarios.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0447#4",
+          "locator": "§6.1.1.2 Commitments related to competitors",
+          "text": "our best guess is that at least one such company will soon develop models that are comparable to or of greater capability than Model 7 (if they have not already).",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0447#5",
+          "locator": "§6.1.2 How this report fits into our RSP",
+          "text": "This document serves the role of an off-cycle update on the “Automated R&D in key domains” threat model, as described in Section 3.1 of our RSP.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0447#6",
+          "locator": "§2 Why we believe we have crossed the threshold",
+          "text": "We have determined that we are in scenario (2), though uncertainty remains.",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "S-0448": {
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "publisher": "Anthropic",
+      "type": "primary",
+      "dates": {
+        "published": "2026-12-10"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-14",
+          "at": "2026-12-14T05:05:02Z",
+          "run": "2026-12-14-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.anthropic.com/news/risk-report-updates",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "617794c18cabd1f3",
+          "bytes": 154807
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0448#1",
+          "locator": "Introduction",
+          "text": "Today, we’re publishing two updates to that report to reflect how our newest internal models have changed our assessment of catastrophic risk from both misalignment and automated AI research and development (AI R&D).",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0448#2",
+          "locator": "Alignment",
+          "text": "Our latest assessment is that catastrophic risk from misalignment is “low” but has increased since August.",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0448#3",
+          "locator": "Pacing AI development",
+          "text": "we’ve delayed pretraining for our next frontier model until January while we improve the security guarding its model weights and the quality of its alignment, and we’ll delay it further if we aren’t satisfied with our progress.",
+          "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "S-0449": {
+      "url": "https://x.ai/news",
+      "title": "News: Research, Product & Company Updates",
+      "publisher": "SpaceX Super Intelligence LLC",
+      "type": "primary",
+      "dates": {},
+      "fetches": [
+        {
+          "date": "2026-12-14",
+          "at": "2026-12-14T05:05:04Z",
+          "run": "2026-12-14-weekly",
+          "via": "headless Chromium (Playwright) via session proxy, 2026-12-14; x.ai refuses curl",
+          "status": "ok",
+          "note": "copy saved by a research subagent",
+          "sha256": "79b5d4aa9a0ecd0d",
+          "bytes": 282950
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0449#1",
+          "locator": "Latest updates",
+          "text": "Introducing the SpaceX Super Intelligence Partner Network",
+          "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0449#2",
+          "locator": "News list (observation)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] Newest posts: Grok 4.7 (21 Sep 2026), SpaceX Super Intelligence Partner Network (22 Oct 2026), Biosecurity at the frontier (1 Sep 2026); no post on a new framework edition, compliance framework or board committee.",
+          "retrieved": "2026-12-14"
         }
       ]
     }
