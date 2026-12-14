@@ -131,6 +131,10 @@ function fetchSource(url, o) {
     if (fetch.status !== 'ok' && fs.existsSync(raw) && /Just a moment\.\.\.|cf-chl|challenge-platform/.test(fs.readFileSync(raw, 'utf8').slice(0, 20000))) {
       fetch.status = 'site_blocked'; fetch.note = 'website bot challenge (Cloudflare); the environment allowed the connection';
     }
+    // Some sites serve their verification interstitial with HTTP 200; a short page that is only that is not the source.
+    if (fetch.status === 'ok' && fs.statSync(raw).size < 30000 && /Please wait while your request is being verified|<title>\s*(Just a moment\.\.\.|One moment, please\.\.\.)\s*<\/title>/i.test(fs.readFileSync(raw, 'utf8'))) {
+      fetch.status = 'site_blocked'; fetch.note = 'website bot verification page served with HTTP 200; the environment allowed the connection';
+    }
   } catch (e) {
     const err = String(e.stderr || e.message);
     fetch.status = /CONNECT tunnel failed, response 403|EGRESS|blocked/i.test(err) ? 'blocked' : 'error';
