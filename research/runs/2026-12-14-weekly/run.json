@@ -3,7 +3,7 @@
   "label": "Weekly audit 2026-12-14",
   "partial": true,
   "started_at": "2026-12-14T04:51:32Z",
-  "finished_at": null,
+  "finished_at": "2026-12-14T05:07:26Z",
   "scope": {
     "entries": [],
     "note": null
@@ -277,5 +277,12 @@
       ]
     }
   ],
-  "usage": null
+  "usage": "about $21",
+  "highlights": [
+    "Coverage: 75 items checked, 69 against outside sources (45 no change, 15 changed — most already covered by pending proposals — 9 unresolved comparative claims) and 6 internally. Rolling set: the 6 Nov cohort for Anthropic's RSP, Google DeepMind's FSF, Meta's and xAI's frameworks, the Seoul, Hiroshima and Delhi commitments, the EU GPAI Code and AI Office, CAISI, Illinois and Texas. About 271 sources behind earlier checks were re-fetched (about 254 retrieved).",
+    "Main finding (P-0211): on 10 Dec 2026 Anthropic published off-cycle updates to its August Risk Report. It says an internal model ('Model 7') is the first it has determined to cross the RSP's 'Automated R&D in key domains' threshold; that neither competitor-dependent delay scenario applies; and that it has delayed its next major pretraining run by at least six weeks to improve weight security and alignment (its news post says 'until January'). The RSP itself is still v3.4. The proposal adds this to the RSP halting and accountability notes.",
+    "Other new proposals: NIST released the draft Super Intelligence Risk Management Framework (SI RMF) 2.0 on 9 Dec 2026, the first update to the 2023 AI RMF, with comments until 8 Feb 2027 (P-0213); the EU AI Office accountability note repeats the 'unique within EU architecture' claim that P-0198 removes elsewhere (P-0212 — note that option (a) of P-0172 edits the same note). Also confirmed: Meta's v2 PDF, the map's current link, is now dead (supports P-0149); the UK AI Security Institute moved to the Cabinet Office (no map text names its department, so no edit).",
+    "Awaiting your decision in total: 64 proposals (41 corrections, 1 new entry, 22 questions with drafted options and a recommendation); held: P-0154 (FSI). No answers have been saved on the page since 6 Nov, so nothing has been applied for seven runs.",
+    "Tooling: source fetch now recognises bot-verification pages served with HTTP 200 (internationalaisafetyreport.org did this today) and records them as blocked instead of retrieved. Discovery found nothing else new since 7 Dec: no new framework versions, federal or BIS rules, state frontier laws or CoE ratifications; Australia's AI Standards bill is still not published. Nothing was applied, so the map's content date stays 11 Oct 2026."
+  ]
 }
