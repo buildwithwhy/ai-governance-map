@@ -121,6 +121,160 @@
           "sources": []
         }
       ]
+    },
+    {
+      "area": "B1 United States (federal); B3 NIST/CAISI guidance, compute controls",
+      "summary": "FR API since 7 Dec: no presidential AI document (5 PRESDOCU items, none on AI), no NIST or FTC AI action; BIS published only a Syria country-group rule and paperwork notices. NIST released the draft SI RMF 2.0 (9 Dec 2026; comments to 8 Feb 2027) on the AI RMF page; drafted as a desc update to nist-rmf. CAISSI opened comment on draft NIST SP 2400-801 on uplift evaluations (24 Nov) — standards work already described in caisi; no edit.",
+      "queries": [
+        "FR API publication_date>=2026-12-07 term=\"artificial intelligence\"",
+        "FR API publication_date>=2026-12-07 term=\"super intelligence\"",
+        "FR API publication_date>=2026-12-07 term=\"frontier model\"",
+        "FR API publication_date>=2026-12-07 term=\"advanced computing\"",
+        "FR API publication_date>=2026-12-07 type=PRESDOCU",
+        "FR API agencies BIS, NIST, FTC since 2026-12-07",
+        "https://www.nist.gov/itl/ai-risk-management-framework (fetched; coordinator lead)",
+        "https://www.nist.gov/caissi (fetched)"
+      ],
+      "limits": "commerce.gov and congress.gov not crawled (refuse automated clients); search snippets used only for leads.",
+      "candidates": [
+        {
+          "name": "NIST draft SI RMF 2.0 (NIST SP 2400-101 ipd, 9 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "First update to the AI RMF; nist-rmf desc says only 'being revised'.",
+          "proposal": "P-0213",
+          "sources": [
+            "S-0182",
+            "S-0451"
+          ]
+        },
+        {
+          "name": "NIST SP 2400-801 draft, Practices for Evaluating SI-Driven Uplift (24 Nov 2026)",
+          "result": "screened out",
+          "reason": "Draft voluntary evaluation guidance within CAISSI's existing standards work, already covered by caisi:cov:eval; not a new mechanism.",
+          "sources": [
+            "S-0438",
+            "S-0174"
+          ]
+        },
+        {
+          "name": "BIS: Revisions to Syria's Country Group Status (FR 2026-25027, 10 Dec 2026)",
+          "result": "screened out",
+          "reason": "Country-group change for Syria; no change to advanced-chip or model-weight controls.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B1 EU, UK, China, Korea, Japan, Singapore, Australia",
+      "summary": "EU: GPAI Code signatory page updated 7 Dec with the same 22 providers; AI Act enforcement page updated 2 Dec, consistent with the map. UK: AISI's site now says it sits within the Cabinet Office; the official 22 Jul 2026 machinery-of-government fact sheet moved AISI there. No map text names AISI's department, so no edit. AISI published three technical best-practice documents on 10 Dec 2026 as discussion drafts. China, Korea: no new frontier-relevant rule found since 7 Dec. Australia: frontier AI Standards and a regulator announced (10 Nov), but no bill found; the minister's release could not be retrieved.",
+      "queries": [
+        "EU AI Office general-purpose AI December 2026 announcement",
+        "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai (fetched)",
+        "https://www.aisi.gov.uk/ and /blog (fetched; coordinator lead)",
+        "AI Security Institute moves to Cabinet Office machinery of government change 2026",
+        "gov.uk search API: AI Security Institute Cabinet Office",
+        "UK government frontier AI legislation announcement December 2026 AI Security Institute statutory",
+        "CAC 国家网信办 人工智能 管理办法 2026年12月",
+        "과학기술정보통신부 인공지능기본법 시행령 개정 고성능 AI 2026년 12월",
+        "China Korea Japan Singapore AI regulation frontier model new rule December 2026",
+        "Australia \"AI Standards\" bill 2026 parliament introduced"
+      ],
+      "limits": "Japan (Cabinet Office, J-AISI) and Singapore (IMDA) sites not crawled this run; aph.gov.au bills search returned 403; minister.defence.gov.au reset connections; CAC and MSIT checked via search only.",
+      "candidates": [
+        {
+          "name": "UK AISI moved into the Cabinet Office (MoG changes, Jul 2026)",
+          "result": "update to existing entry",
+          "reason": "Confirmed by the gov.uk fact sheet and AISI's own site; uk-aisi desc/context do not name a parent department, so nothing on the map is wrong. Optional context line left to the uk-aisi owner group.",
+          "sources": [
+            "S-0452",
+            "S-0193"
+          ]
+        },
+        {
+          "name": "UK AISI technical best practices v1 (monitoring, AI R&D automation transparency, risk documentation; 10 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "Voluntary discussion drafts, explicitly not final; they support the White House Accord. Revisit for uk-aisi once finalised.",
+          "sources": [
+            "S-0453"
+          ]
+        },
+        {
+          "name": "Australia: mandatory AI Standards for frontier AI companies with a new AI safety regulator (announced 10 Nov 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "No bill or exposure draft found; the minister's release reset connections and the parliamentary bills register refused the request. Re-check for a bill in early 2027.",
+          "sources": []
+        },
+        {
+          "name": "EU GPAI Code signatory page update (7 Dec 2026)",
+          "result": "screened out",
+          "reason": "The 22 providers are unchanged (names shortened); no new signatory or revised Code.",
+          "sources": [
+            "S-0003"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B2 states (CA, CO, NY, TX, others)",
+      "summary": "Colorado: the AG page still shows the ADMT & Chatbot Safety Act Rules adopted 19 Nov 2026 and awaiting the AG's formal opinion; not yet filed or effective. NY: DIGIT's page unchanged; large frontier developers must maintain a disclosure statement from 1 Jan 2027; no DFS RAISE regulation proposed. No other state frontier/GPAI statute enacted or passed since 7 Dec found.",
+      "queries": [
+        "https://coag.gov/ai/ (fetched, headless)",
+        "Colorado attorney general ADMT rules 4 CCR 904-6 filed Secretary of State December 2026",
+        "https://www.dfs.ny.gov/digit/Frontier-Developers (fetched)",
+        "New York RAISE Act DFS DIGIT regulations frontier developers December 2026",
+        "frontier AI safety bill signed governor December 2026 state legislature RAISE SB 53 analogue"
+      ],
+      "limits": "Colorado SoS eDocket and NYS Register not crawled; most legislatures are out of session.",
+      "candidates": [
+        {
+          "name": "Colorado ADMT & Chatbot Safety Act Rules, 4 CCR 904-6",
+          "result": "update to existing entry",
+          "reason": "Still awaiting the AG opinion and SoS filing; no effective date. Recheck before 1 Jan 2027.",
+          "sources": [
+            "S-0164"
+          ]
+        },
+        {
+          "name": "NY RAISE registration from 1 Jan 2027",
+          "result": "update to existing entry",
+          "reason": "Implementation step already reflected in ny-raise; no edit.",
+          "sources": [
+            "S-0398"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B3 multilateral and industry bodies",
+      "summary": "CoE AI Convention: the treaty database still lists only the EU (15 May 2026) and Bosnia and Herzegovina (28 Oct 2026) ratifications, as P-0161 v2 proposes; not in force. FMF: no new post since its 4 Dec technical committee (already in P-0187/P-0195). No new AISR report or key update, NAAIMES output, UN Panel output, OECD instrument or PAI commitment found since 7 Dec. Hiroshima Process: only new Friends Group members. Paris Declaration: covered by pending P-0196, not re-checked.",
+      "queries": [
+        "https://verdragenbank.overheid.nl/en/Treaty/Details/013947_p.html (fetched)",
+        "Council of Europe Framework Convention artificial intelligence ratification December 2026",
+        "https://www.frontiermodelforum.org/feed/ (fetched)",
+        "Frontier Model Forum OR \"Partnership on AI\" OR \"UN Scientific Panel on AI\" announcement December 2026",
+        "International AI Safety Report 2027 OR \"key update\" December 2026 Bengio",
+        "NAAIMES network AI measurement evaluation science December 2026 OR OECD AI recommendation frontier December 2026",
+        "https://www.soumu.go.jp/hiroshimaaiprocess/en/index.html (fetched)"
+      ],
+      "limits": "coe.int treaty office returned 403 (verdragenbank used); OECD, PAI, UN and AISR sites not crawled individually by this group.",
+      "candidates": [
+        {
+          "name": "Hiroshima AI Process Friends Group: new Partners' Community members (Nov 2026)",
+          "result": "screened out",
+          "reason": "Membership growth of a support group, not a new instrument; hiroshima entry text unaffected.",
+          "sources": [
+            "S-0070"
+          ]
+        },
+        {
+          "name": "CoE AI Convention ratifications",
+          "result": "update to existing entry",
+          "reason": "No change since P-0161 v2 (EU, Bosnia and Herzegovina).",
+          "sources": [
+            "S-0320"
+          ]
+        }
+      ]
     }
   ],
   "usage": null

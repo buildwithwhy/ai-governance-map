@@ -536,5 +536,569 @@
     "note": "Factual core verified: earlier editions set 1-in-20 and MASK 1-in-2 criteria (xai-aug25 q2, q3); the Jun 2026 edition follows the EU Code's Safety and Security Chapter, covers four domains, reviews risk tiers per category and states no numeric criteria (xai-fw w8, w9, w10); proceed only if acceptable, temporary shutdown (w5, w6); xAI sued over SB 24-205 (doj-xai j1). The 'independent reviews/analyses have flagged' sentences cite no review, and 'most visible lab opponent' is comparative.",
     "missing": "comparative/analytic claim; not verifiable from sources; the independent reviews referred to are not named, so that claim could not be checked",
     "hash": "d91260799310"
+  },
+  "entry:il-aisma:cov:acct": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0170",
+      "S-0348"
+    ],
+    "proposals": [
+      "P-0180"
+    ],
+    "note": "Re-read PA 104-0538: Sec. 18(e) still lets the Agency levy $1,000/day penalties for disclosure failures, so 'AG-only civil penalties' remains wrong; pending P-0180 corrects this note. Audit summary publication (Sec. 10(d)(4)(A)) and dates (Sec. 99; bill status: approved 6 Jul 2026, effective 1 Jan 2027) unchanged.",
+    "missing": null,
+    "hash": "284d7800a26c"
+  },
+  "entry:il-aisma:cov:update": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0170",
+      "S-0348"
+    ],
+    "proposals": [],
+    "note": "Sec. 10(b)(1)-(2): review at least once per year; material modifications published with a justification within 30 days. Bill status shows no later amendment (last action: PA 104-0538, 7/06/2026).",
+    "missing": null,
+    "hash": "eee5e10d5bd4"
+  },
+  "entry:tx-raiga:desc": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0165",
+      "S-0166"
+    ],
+    "proposals": [
+      "P-0184"
+    ],
+    "note": "Signed 22 Jun 2025, effective 1 Jan 2026 confirmed; 'Narrower than Colorado' still compares with the replaced SB 24-205. Pending P-0184 replaces it with dates and penalties (penalty bands re-read in the enrolled text).",
+    "missing": null,
+    "hash": "a78058d6e30c"
+  },
+  "entry:seoul-commit": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "0766e2a5c95b"
+  },
+  "entry:seoul-commit:desc": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "2cc5256bc603"
+  },
+  "entry:seoul-commit:cov": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "1150babfac9d"
+  },
+  "entry:seoul-commit:cov:eval": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "70b8cd63b839"
+  },
+  "entry:seoul-commit:cov:sec": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "b48e11699c88"
+  },
+  "entry:seoul-commit:cov:mit": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "0b271118e2bd"
+  },
+  "entry:seoul-commit:cov:halt": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "d22c664ff690"
+  },
+  "entry:seoul-commit:cov:acct": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0035",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Commitments page unchanged in substance (still 'Updated 7 February 2025'): 16 original signatories and four added (Magic, Minimax, 01.ai, NVIDIA); commitment I (pre-deployment risk assessment drawing on internal and external evaluations), II (thresholds), III (mitigations incl. robust security for unreleased weights), IV (not develop or deploy if risks cannot be kept below thresholds), VII (public transparency); preamble on cybersecurity and insider-threat safeguards. Press release: 16 companies spanning North America, Asia, Europe and the Middle East, including China and the UAE. Link resolves. Layer 5 / mu / pow 1 / active fit a voluntary cross-firm commitment.",
+    "missing": null,
+    "hash": "b09d71719c8f"
+  },
+  "entry:seoul-commit:context": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0034",
+      "S-0061"
+    ],
+    "proposals": [],
+    "note": "Factual core verified: 'Historic first' with companies spanning North America, Asia, Europe and the Middle East, including China and the UAE (press release); thresholds and actions if crossed (II, IV); voluntary. The closing sentence that the resulting public pressure created the norm SB 53 and RAISE codified is causal analysis.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "860383872711"
+  },
+  "entry:hiroshima": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0070"
+    ],
+    "proposals": [],
+    "note": "Link resolves to MIC's HAIP site (news through 30 Nov 2026, Friends Group meeting planned Feb 2027); launched May 2023 following the G7 Hiroshima Summit, with guiding principles and a code of conduct. Name, L5, mu, pow 2 (government-issued voluntary code, RUBRIC §4) and active fit.",
+    "missing": null,
+    "hash": "8a892f0f2ae5"
+  },
+  "entry:gpai-cop": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0003",
+      "S-0044",
+      "S-0089",
+      "S-0090"
+    ],
+    "proposals": [],
+    "note": "Signatory page now 'Last update 7 December 2026' but the list is the same 22 providers (incl. Amazon, Anthropic, Google, Microsoft, OpenAI); xAI Safety and Security chapter only; Meta absent ('Meta declined' rests on its absence; no Meta statement read). Voluntary code found adequate by Commission and AI Board (L5, eu, pow 2, active). Measure 1.1 (Framework confirmed two weeks before market placement), 1.2(1)(a) trigger-point evaluations, Commitment 7 Model Report before market placement, Measure 4.2 proceed/not-proceed incl. withdraw or recall. Q&As: review at least every two years; signatories invited to sign updated versions; no revised Code published.",
+    "missing": null,
+    "hash": "56e1400f1527"
+  },
+  "entry:gpai-cop:desc": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0003",
+      "S-0044",
+      "S-0089",
+      "S-0090"
+    ],
+    "proposals": [],
+    "note": "Signatory page now 'Last update 7 December 2026' but the list is the same 22 providers (incl. Amazon, Anthropic, Google, Microsoft, OpenAI); xAI Safety and Security chapter only; Meta absent ('Meta declined' rests on its absence; no Meta statement read). Voluntary code found adequate by Commission and AI Board (L5, eu, pow 2, active). Measure 1.1 (Framework confirmed two weeks before market placement), 1.2(1)(a) trigger-point evaluations, Commitment 7 Model Report before market placement, Measure 4.2 proceed/not-proceed incl. withdraw or recall. Q&As: review at least every two years; signatories invited to sign updated versions; no revised Code published.",
+    "missing": null,
+    "hash": "6f333f8c7a6d"
+  },
+  "entry:gpai-cop:cov:timing": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0003",
+      "S-0044",
+      "S-0089",
+      "S-0090"
+    ],
+    "proposals": [],
+    "note": "Signatory page now 'Last update 7 December 2026' but the list is the same 22 providers (incl. Amazon, Anthropic, Google, Microsoft, OpenAI); xAI Safety and Security chapter only; Meta absent ('Meta declined' rests on its absence; no Meta statement read). Voluntary code found adequate by Commission and AI Board (L5, eu, pow 2, active). Measure 1.1 (Framework confirmed two weeks before market placement), 1.2(1)(a) trigger-point evaluations, Commitment 7 Model Report before market placement, Measure 4.2 proceed/not-proceed incl. withdraw or recall. Q&As: review at least every two years; signatories invited to sign updated versions; no revised Code published.",
+    "missing": null,
+    "hash": "f0db71fec723"
+  },
+  "entry:gpai-cop:cov:halt": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0003",
+      "S-0044",
+      "S-0089",
+      "S-0090"
+    ],
+    "proposals": [],
+    "note": "Signatory page now 'Last update 7 December 2026' but the list is the same 22 providers (incl. Amazon, Anthropic, Google, Microsoft, OpenAI); xAI Safety and Security chapter only; Meta absent ('Meta declined' rests on its absence; no Meta statement read). Voluntary code found adequate by Commission and AI Board (L5, eu, pow 2, active). Measure 1.1 (Framework confirmed two weeks before market placement), 1.2(1)(a) trigger-point evaluations, Commitment 7 Model Report before market placement, Measure 4.2 proceed/not-proceed incl. withdraw or recall. Q&As: review at least every two years; signatories invited to sign updated versions; no revised Code published.",
+    "missing": null,
+    "hash": "78fcf6684530"
+  },
+  "entry:gpai-cop:cov:update": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0003",
+      "S-0044",
+      "S-0089",
+      "S-0090"
+    ],
+    "proposals": [],
+    "note": "Signatory page now 'Last update 7 December 2026' but the list is the same 22 providers (incl. Amazon, Anthropic, Google, Microsoft, OpenAI); xAI Safety and Security chapter only; Meta absent ('Meta declined' rests on its absence; no Meta statement read). Voluntary code found adequate by Commission and AI Board (L5, eu, pow 2, active). Measure 1.1 (Framework confirmed two weeks before market placement), 1.2(1)(a) trigger-point evaluations, Commitment 7 Model Report before market placement, Measure 4.2 proceed/not-proceed incl. withdraw or recall. Q&As: review at least every two years; signatories invited to sign updated versions; no revised Code published.",
+    "missing": null,
+    "hash": "cd238b604e75"
+  },
+  "entry:delhi-commit": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0068",
+      "S-0069",
+      "S-0034"
+    ],
+    "proposals": [],
+    "note": "PIB release of 19 Feb 2026 (link resolves): commitments a landmark summit outcome; India-based Sarvam, BharatGen, Gnani.ai and Soket. Text: two commitments (usage statistics by the next AI Summit; multilingual evaluation with local ecosystems), 13 signees as on 23 Feb 2026, progress reported 'to the extent practicable' through e.g. the HAIP Reporting Framework; no thresholds or mitigation commitments, unlike Seoul II-IV. The 'impact rather than safety framing' remark rests on the summit's name and content.",
+    "missing": null,
+    "hash": "176d4370ce85"
+  },
+  "entry:delhi-commit:desc": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0068",
+      "S-0069",
+      "S-0034"
+    ],
+    "proposals": [],
+    "note": "PIB release of 19 Feb 2026 (link resolves): commitments a landmark summit outcome; India-based Sarvam, BharatGen, Gnani.ai and Soket. Text: two commitments (usage statistics by the next AI Summit; multilingual evaluation with local ecosystems), 13 signees as on 23 Feb 2026, progress reported 'to the extent practicable' through e.g. the HAIP Reporting Framework; no thresholds or mitigation commitments, unlike Seoul II-IV. The 'impact rather than safety framing' remark rests on the summit's name and content.",
+    "missing": null,
+    "hash": "0dbc2ab88ffa"
+  },
+  "entry:delhi-commit:context": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0068",
+      "S-0069",
+      "S-0034"
+    ],
+    "proposals": [],
+    "note": "PIB release of 19 Feb 2026 (link resolves): commitments a landmark summit outcome; India-based Sarvam, BharatGen, Gnani.ai and Soket. Text: two commitments (usage statistics by the next AI Summit; multilingual evaluation with local ecosystems), 13 signees as on 23 Feb 2026, progress reported 'to the extent practicable' through e.g. the HAIP Reporting Framework; no thresholds or mitigation commitments, unlike Seoul II-IV. The 'impact rather than safety framing' remark rests on the summit's name and content.",
+    "missing": null,
+    "hash": "40bd185c3b69"
+  },
+  "entry:delhi-commit:cov": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0068",
+      "S-0069",
+      "S-0034"
+    ],
+    "proposals": [],
+    "note": "PIB release of 19 Feb 2026 (link resolves): commitments a landmark summit outcome; India-based Sarvam, BharatGen, Gnani.ai and Soket. Text: two commitments (usage statistics by the next AI Summit; multilingual evaluation with local ecosystems), 13 signees as on 23 Feb 2026, progress reported 'to the extent practicable' through e.g. the HAIP Reporting Framework; no thresholds or mitigation commitments, unlike Seoul II-IV. The 'impact rather than safety framing' remark rests on the summit's name and content.",
+    "missing": null,
+    "hash": "cd02e5419308"
+  },
+  "entry:delhi-commit:cov:eval": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0068",
+      "S-0069",
+      "S-0034"
+    ],
+    "proposals": [],
+    "note": "PIB release of 19 Feb 2026 (link resolves): commitments a landmark summit outcome; India-based Sarvam, BharatGen, Gnani.ai and Soket. Text: two commitments (usage statistics by the next AI Summit; multilingual evaluation with local ecosystems), 13 signees as on 23 Feb 2026, progress reported 'to the extent practicable' through e.g. the HAIP Reporting Framework; no thresholds or mitigation commitments, unlike Seoul II-IV. The 'impact rather than safety framing' remark rests on the summit's name and content.",
+    "missing": null,
+    "hash": "b53c3dbbe4ea"
+  },
+  "entry:delhi-commit:cov:acct": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0068",
+      "S-0069",
+      "S-0034"
+    ],
+    "proposals": [],
+    "note": "PIB release of 19 Feb 2026 (link resolves): commitments a landmark summit outcome; India-based Sarvam, BharatGen, Gnani.ai and Soket. Text: two commitments (usage statistics by the next AI Summit; multilingual evaluation with local ecosystems), 13 signees as on 23 Feb 2026, progress reported 'to the extent practicable' through e.g. the HAIP Reporting Framework; no thresholds or mitigation commitments, unlike Seoul II-IV. The 'impact rather than safety framing' remark rests on the summit's name and content.",
+    "missing": null,
+    "hash": "e0b6ee8b9339"
+  },
+  "entry:eu-aio": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0184",
+      "S-0043",
+      "S-0183",
+      "S-0041",
+      "S-0185"
+    ],
+    "proposals": [],
+    "note": "Decision of 24 Jan 2024 places the Office in DG CNECT; enforcement page (updated 2 Dec 2026): AI Office enforces GPAI rules, systems built on the provider's own GPAI model and AI in VLOPs/VLOSEs; enforcement powers from 2 Aug 2026. Omnibus 2026/1744 published 24.7.2026, in force on the third day; new Art. 75(1) exclusive competence incl. VLOP/VLOSE systems. Art. 93(1)(c) restrict, withdraw or recall supports the halt note. AI Office page link resolves.",
+    "missing": null,
+    "hash": "e4cd39744a47"
+  },
+  "entry:eu-aio:desc": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0184",
+      "S-0043",
+      "S-0183",
+      "S-0041",
+      "S-0185"
+    ],
+    "proposals": [],
+    "note": "Decision of 24 Jan 2024 places the Office in DG CNECT; enforcement page (updated 2 Dec 2026): AI Office enforces GPAI rules, systems built on the provider's own GPAI model and AI in VLOPs/VLOSEs; enforcement powers from 2 Aug 2026. Omnibus 2026/1744 published 24.7.2026, in force on the third day; new Art. 75(1) exclusive competence incl. VLOP/VLOSE systems. Art. 93(1)(c) restrict, withdraw or recall supports the halt note. AI Office page link resolves.",
+    "missing": null,
+    "hash": "dd6d9f85f58a"
+  },
+  "entry:eu-aio:cov": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0184",
+      "S-0043",
+      "S-0183",
+      "S-0041",
+      "S-0185"
+    ],
+    "proposals": [],
+    "note": "Decision of 24 Jan 2024 places the Office in DG CNECT; enforcement page (updated 2 Dec 2026): AI Office enforces GPAI rules, systems built on the provider's own GPAI model and AI in VLOPs/VLOSEs; enforcement powers from 2 Aug 2026. Omnibus 2026/1744 published 24.7.2026, in force on the third day; new Art. 75(1) exclusive competence incl. VLOP/VLOSE systems. Art. 93(1)(c) restrict, withdraw or recall supports the halt note. AI Office page link resolves.",
+    "missing": null,
+    "hash": "6204f3003ecd"
+  },
+  "entry:eu-aio:cov:halt": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0184",
+      "S-0043",
+      "S-0183",
+      "S-0041",
+      "S-0185"
+    ],
+    "proposals": [],
+    "note": "Decision of 24 Jan 2024 places the Office in DG CNECT; enforcement page (updated 2 Dec 2026): AI Office enforces GPAI rules, systems built on the provider's own GPAI model and AI in VLOPs/VLOSEs; enforcement powers from 2 Aug 2026. Omnibus 2026/1744 published 24.7.2026, in force on the third day; new Art. 75(1) exclusive competence incl. VLOP/VLOSE systems. Art. 93(1)(c) restrict, withdraw or recall supports the halt note. AI Office page link resolves.",
+    "missing": null,
+    "hash": "e969b48fd533"
+  },
+  "entry:eu-aio:context": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0450",
+      "S-0043"
+    ],
+    "proposals": [
+      "P-0198"
+    ],
+    "note": "'A centralised role unique within EU regulatory architecture' still contradicted by DSA Art. 56(2)-(3); pending P-0198 removes it. Other sentences match Arts 91-93 and the Omnibus; 'Effectively the EU's frontier-AI regulator' is analytic carryover.",
+    "missing": null,
+    "hash": "ae95d731e9d7"
+  },
+  "entry:eu-aio:cov:eval": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0185",
+      "S-0183"
+    ],
+    "proposals": [
+      "P-0162"
+    ],
+    "note": "Art. 92 still provides Office-conducted evaluations and API/source-code access requests, not 'pre-deployment access'; pending P-0162 corrects this.",
+    "missing": null,
+    "hash": "b3f33797ea4f"
+  },
+  "entry:eu-aio:cov:mit": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0185"
+    ],
+    "proposals": [],
+    "note": "Art. 93(1)(b)-(c) supports mitigation requests and restrict/withdraw/recall; panel advice feeds in via qualified alerts and Art. 92(1)(b) evaluations. But Arts 91-94 do not name serious-incident reports as a trigger for mitigation requests.",
+    "missing": "A provision or Commission guidance showing that mitigation requests can follow directly from serious-incident reports (Art. 93(1)(b) names only Art. 92 evaluation findings)",
+    "hash": "14e7d6b16219"
+  },
+  "entry:eu-aio:cov:acct": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0450",
+      "S-0043",
+      "S-0185"
+    ],
+    "proposals": [
+      "P-0212"
+    ],
+    "note": "Information requests (Art. 91) and the national/Office split are supported; 'unique within EU architecture' is contradicted by DSA Art. 56 (same claim P-0198 removes from the context).",
+    "missing": null,
+    "hash": "12329060ca35"
+  },
+  "entry:caisi": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0174",
+      "S-0176",
+      "S-0331",
+      "S-0177",
+      "S-0112",
+      "S-0438"
+    ],
+    "proposals": [],
+    "note": "Link resolves; page still titled CAISSI with the same About list (voluntary standards, voluntary agreements and unclassified national-security evaluations). News box adds the 24 Nov 2026 draft NIST SP 2400-801 on uplift evaluations (standards work, consistent with the note). DeepSeek V4 Pro evaluation dated 1 May 2026; 5 May 2026 bulletin on new agreements with Google DeepMind, Microsoft and xAI for pre-deployment evaluations; Anthropic's Opus 5.5 card reports CAISI testing. L4, us, pow 2, active fit an advisory institute.",
+    "missing": null,
+    "hash": "4d032539291c"
+  },
+  "entry:caisi:cov": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0174",
+      "S-0176",
+      "S-0331",
+      "S-0177",
+      "S-0112",
+      "S-0438"
+    ],
+    "proposals": [],
+    "note": "Link resolves; page still titled CAISSI with the same About list (voluntary standards, voluntary agreements and unclassified national-security evaluations). News box adds the 24 Nov 2026 draft NIST SP 2400-801 on uplift evaluations (standards work, consistent with the note). DeepSeek V4 Pro evaluation dated 1 May 2026; 5 May 2026 bulletin on new agreements with Google DeepMind, Microsoft and xAI for pre-deployment evaluations; Anthropic's Opus 5.5 card reports CAISI testing. L4, us, pow 2, active fit an advisory institute.",
+    "missing": null,
+    "hash": "cd02e5419308"
+  },
+  "entry:caisi:cov:eval": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0174",
+      "S-0176",
+      "S-0331",
+      "S-0177",
+      "S-0112",
+      "S-0438"
+    ],
+    "proposals": [],
+    "note": "Link resolves; page still titled CAISSI with the same About list (voluntary standards, voluntary agreements and unclassified national-security evaluations). News box adds the 24 Nov 2026 draft NIST SP 2400-801 on uplift evaluations (standards work, consistent with the note). DeepSeek V4 Pro evaluation dated 1 May 2026; 5 May 2026 bulletin on new agreements with Google DeepMind, Microsoft and xAI for pre-deployment evaluations; Anthropic's Opus 5.5 card reports CAISI testing. L4, us, pow 2, active fit an advisory institute.",
+    "missing": null,
+    "hash": "2ec4947f4aea"
+  },
+  "entry:caisi:cov:acct": {
+    "run": "2026-12-14-weekly",
+    "date": "2026-12-14",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0174",
+      "S-0331",
+      "S-0112"
+    ],
+    "proposals": [
+      "P-0169"
+    ],
+    "note": "'Direct evaluation accountability has migrated outside the agency' still contradicted by CAISSI's mission to lead unclassified national-security evaluations and the 2026 agreements; pending P-0169 corrects it. 'Widely adopted' unverified.",
+    "missing": null,
+    "hash": "2d7c1460a6c3"
   }
 }

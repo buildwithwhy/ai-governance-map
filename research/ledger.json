@@ -1,5 +1,5 @@
 {
-  "next": 212,
+  "next": 214,
   "proposals": [
     {
       "id": "P-0001",
@@ -24051,6 +24051,210 @@
         "linked": [
           "P-0190"
         ],
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "P-0212",
+      "fingerprint": "8dae0db42676",
+      "targets": [
+        "entry:eu-aio:cov:acct"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-14T05:07:00Z",
+          "run": "2026-12-14-weekly",
+          "author": "claude",
+          "title": "EU AI Office · Accountability: drop 'unique within EU architecture' (the DSA also gives the Commission exclusive enforcement powers), matching P-0198",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_cov",
+              "entity": "eu-aio",
+              "cat": "acct",
+              "from": "Information requests, scientific panel oversight, and direct enforcement of GPAI obligations. Centralised regulatory authority unique within EU architecture — most enforcement runs through national authorities, but GPAI sits with the Office.",
+              "to": "Information requests, scientific panel oversight, and direct enforcement of GPAI obligations. Centralised regulatory authority — most enforcement runs through national authorities, but GPAI sits with the Office."
+            }
+          ],
+          "why": "Pending P-0198 removes the same 'unique within EU regulatory architecture' claim from the AI Office's context and FAQ because the Digital Services Act already gives the Commission exclusive supervision of very large platforms. The accountability note repeats the claim, so it would still be wrong, and would contradict the corrected context, if only P-0198 were applied.",
+          "rationale": "DSA Art. 56(2) gives the Commission exclusive powers to supervise and enforce Section 5 of Chapter III, and Art. 56(3) powers over very large online platforms and search engines, so centralised Commission enforcement is not unique to the AI Office. The edit deletes only the words 'unique within EU architecture'; the national-versus-Office split it keeps matches the Commission's enforcement page.",
+          "evidence": [
+            {
+              "source": "S-0450",
+              "passage": "S-0450#1",
+              "stance": "supports",
+              "supports": "The Commission already holds exclusive and direct enforcement powers under the DSA"
+            },
+            {
+              "source": "S-0043",
+              "passage": "S-0043#10",
+              "stance": "supports",
+              "supports": "The AI Office enforces the GPAI rules"
+            },
+            {
+              "source": "S-0043",
+              "passage": "S-0043#5",
+              "stance": "supports",
+              "supports": "National authorities enforce the rules for other AI systems"
+            },
+            {
+              "source": "S-0185",
+              "passage": "S-0185#27",
+              "stance": "supports",
+              "supports": "Information requests to GPAI providers (Art. 91)"
+            }
+          ],
+          "uncertainty": "Low. Whether the AI Office's GPAI role is 'unique' in some narrower sense (an office inside a DG acting as a market regulator) is a judgment the sources do not settle; the edit drops the claim rather than re-asserting it.",
+          "confidence": "high",
+          "question": null,
+          "knock_on_notes": {
+            "entry:eu-aio:context": "needs change — pending P-0198 removes the same claim",
+            "faq:what-does-the-eu-ai-office-do": "needs change — pending P-0198"
+          },
+          "unverified_carryover": [
+            "'scientific panel oversight' (the Panel advises and issues qualified alerts; 'oversight' was not re-checked as a term)"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "entry:aisi-net:desc",
+            "entry:eu-aia:cov:timing",
+            "entry:eu-aia:cov:halt",
+            "entry:eu-aia:cov:acct",
+            "entry:gpai-cop:context",
+            "entry:gpai-cop:cov:acct",
+            "entry:gpai-cop:cov:update",
+            "entry:eu-genai-code:context",
+            "entry:us-ftc:context",
+            "edge:aisi-net|eu-aio",
+            "edge:eu-aia|eu-aio",
+            "edge:gpai-cop|eu-aio",
+            "edge:eu-aio|eu-genai-code",
+            "gap:halt",
+            "faq:which-ai-laws-are-binding-with-penalties",
+            "faq:what-does-the-eu-ai-act-require-for-systemic-ris",
+            "faq:what-does-the-eu-ai-office-do",
+            "faq:what-is-the-difference-between-layer-2-and-layer",
+            "text:layer-4:tooltip",
+            "text:footer-sources"
+          ],
+          "hash": "b3813a852a9e"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "linked": [
+          "P-0198"
+        ],
+        "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "P-0213",
+      "fingerprint": "0335bef26bbd",
+      "targets": [
+        "entry:nist-rmf:desc"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-14T05:07:00Z",
+          "run": "2026-12-14-weekly",
+          "author": "claude",
+          "title": "NIST AI RMF: draft successor SI RMF 2.0 released Dec 9, 2026 (comments until Feb 8, 2027)",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "nist-rmf",
+              "field": "desc",
+              "from": "NIST AI Risk Management Framework (2023, GenAI Profile 2024); being revised under the White House AI Action Plan, with a Critical Infrastructure Profile in development (concept note Apr 2026). De facto global reference.",
+              "to": "NIST AI Risk Management Framework (2023, GenAI Profile 2024). Draft successor SI RMF 2.0 released Dec 9, 2026 in response to the White House AI Action Plan (comments until Feb 8, 2027); a Critical Infrastructure Profile is in development (concept note Apr 2026). De facto global reference."
+            }
+          ],
+          "why": "The desc says the framework is 'being revised'; NIST has now published the revision as a public draft, the Super Intelligence Risk Management Framework 2.0, the first update to the 2023 framework. Readers should know a successor text exists and is open for comment.",
+          "rationale": "NIST's framework page (the map's link, now titled 'SI Risk Management Framework') states the draft SI RMF 2.0 was released on 9 Dec 2026 as the first update to the 2023 AI RMF, responding to the July 2025 AI Action Plan, with comments due before 8 Feb 2027. The draft itself (NIST SP 2400-101 ipd) says it updates AI RMF 1.0 and responds to the Action Plan, and keeps the four core functions, so the context and coverage notes on Govern/Map/Measure/Manage remain accurate.",
+          "evidence": [
+            {
+              "source": "S-0182",
+              "passage": "S-0182#17",
+              "stance": "supports",
+              "supports": "Draft SI RMF 2.0 released 9 Dec 2026; first update; responds to the Action Plan; comments before 8 Feb 2027"
+            },
+            {
+              "source": "S-0451",
+              "passage": "S-0451#1",
+              "stance": "supports",
+              "supports": "The draft updates AI RMF 1.0 (Jan 2023)"
+            },
+            {
+              "source": "S-0451",
+              "passage": "S-0451#2",
+              "stance": "supports",
+              "supports": "Responds to the 2025 White House AI Action Plan"
+            },
+            {
+              "source": "S-0451",
+              "passage": "S-0451#4",
+              "stance": "supports",
+              "supports": "Comment deadline 8 Feb 2027"
+            },
+            {
+              "source": "S-0451",
+              "passage": "S-0451#3",
+              "stance": "supports",
+              "supports": "Four core functions kept (no knock-on to context or cov notes)"
+            }
+          ],
+          "uncertainty": "The draft may change before finalisation; the entry name 'NIST AI RMF' is kept because 1.0 remains the published framework (the rename to SI RMF follows EO 14434 and applies to the draft). The Critical Infrastructure Profile concept-note date (Apr 2026) was not re-checked.",
+          "confidence": "high",
+          "question": null,
+          "knock_on_notes": {
+            "entry:nist-rmf:context": "checked, four functions still accurate (draft Part 2); GPAI Code claim is pending P-0171",
+            "entry:nist-rmf:cov:update": "checked, still accurate (draft keeps the core structure)",
+            "entry:nist-rmf": "link resolves; page now titled 'SI Risk Management Framework'; name kept"
+          },
+          "unverified_carryover": [
+            "GenAI Profile 2024",
+            "Critical Infrastructure Profile concept note Apr 2026",
+            "De facto global reference"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "edge:caisi|nist-rmf",
+            "gap:update"
+          ],
+          "hash": "45b7644b190c"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
         "updated": "2026-12-14"
       }
     }
