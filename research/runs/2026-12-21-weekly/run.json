@@ -192,6 +192,168 @@
           ]
         }
       ]
+    },
+    {
+      "area": "B3 sector and general regulators (uk-ico, us-ftc, au-esafety, co-doi, imda, jp-sectors) since 2026-12-14",
+      "summary": "One significant change: Australia's Online Safety Amendment (Digital Duty of Care) Act 2026 (assented 2 Dec 2026) raised penalties from 3 Dec 2026 and, from 2 Dec 2027, replaces industry codes and standards with a digital duty of care that covers AI-generation services; drafted as an update to au-esafety (esafety-ddoc). ICO and FTC leads could not be opened.",
+      "queries": [
+        "legislation.gov.au Online Safety Act 2021 versions (C2021A00076/latest/versions)",
+        "WebSearch: eSafety Commissioner AI December 2026",
+        "WebSearch: ICO AI automated decision-making code of practice December 2026",
+        "WebSearch: FTC artificial intelligence enforcement action December 2026",
+        "Federal Register API: agency=federal-trade-commission, publication_date>=2026-12-01",
+        "Federal Register API: FTC + 'artificial intelligence' since 2026-07-01",
+        "Federal Register API: term 'Operation AI Comply'"
+      ],
+      "limits": "esafety.gov.au, industry.gov.au, ico.org.uk and ftc.gov refused automated requests (stream reset / 403 / 404); WebSearch snippets were used only as leads.",
+      "candidates": [
+        {
+          "name": "Online Safety Amendment (Digital Duty of Care) Act 2026 (Australia)",
+          "result": "update to existing entry",
+          "reason": "Amends the Act eSafety enforces: higher penalties in force 3 Dec 2026; digital duty of care covering AI-generation services and repeal of codes/standards from 2 Dec 2027. Handled inside au-esafety rather than as a new entry, since the map has no separate Online Safety Act entry.",
+          "proposal": "P-0215",
+          "sources": [
+            "S-0459",
+            "S-0458"
+          ]
+        },
+        {
+          "name": "eSafety transparency report on AI-generated and livestreamed CSAM (15 Dec 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "Reported in search results; esafety.gov.au refused the connection. A transparency report, not a new rule.",
+          "sources": []
+        },
+        {
+          "name": "Acting eSafety Commissioner from 16 Jan 2027",
+          "result": "lead — source inaccessible",
+          "reason": "Leadership change seen only in search snippets; not material to the entry text.",
+          "sources": []
+        },
+        {
+          "name": "ICO final guidance on automated decision-making (reported 9 Dec 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "Reported by a law firm only; ico.org.uk refuses automated clients. Bears on pending P-0193 (statutory AI/ADM code), whose timeline it may update.",
+          "sources": [
+            "S-0247"
+          ]
+        },
+        {
+          "name": "FTC AI enforcement since 14 Dec 2026",
+          "result": "screened out",
+          "reason": "No FTC AI document in the Federal Register since 1 Dec 2026; the July proposed policy statement has not been finalised in the Register.",
+          "sources": [
+            "S-0238"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B3 AI safety institutes and offices; standards (NIST, CAISI/CAISSI)",
+      "summary": "No new institute verified. NIST's SI RMF 2.0 draft is covered by P-0213. CAISSI's draft SP 2400-801 (24 Nov 2026) predates the slice. An Australian AI Safety Institute appears in search results but its source could not be opened.",
+      "queries": [
+        "NIST AI RMF page",
+        "NIST CAISI page (redirects to /caissi)",
+        "Federal Register API: agency=national-institute-of-standards-and-technology, publication_date>=2026-12-14",
+        "WebSearch: AI Safety Institute new established December 2026",
+        "INESIA, NAAIMES, IndiaAI, J-AISI pages"
+      ],
+      "limits": "industry.gov.au refused the connection.",
+      "candidates": [
+        {
+          "name": "NIST SI RMF 2.0 draft (9 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "Already pending as P-0213; page re-checked.",
+          "sources": [
+            "S-0182"
+          ]
+        },
+        {
+          "name": "NIST RFI: Forensic Practices in Deepfake Detection (17 Dec 2026)",
+          "result": "screened out",
+          "reason": "A request for information on forensic deepfake detection; not a frontier-model governance mechanism.",
+          "sources": [
+            "S-0461"
+          ]
+        },
+        {
+          "name": "CAISSI draft NIST SP 2400-801, Practices for Evaluating SI-Driven Uplift (comments to 22 Feb 2027)",
+          "result": "update to existing entry",
+          "reason": "Draft guidance announced 24 Nov 2026, before this slice; belongs to the caisi entry (other group), noted for its owner.",
+          "sources": [
+            "S-0040"
+          ]
+        },
+        {
+          "name": "Australian AI Safety Institute",
+          "result": "lead — source inaccessible",
+          "reason": "Search results say Australia set up an AISI under the Department of Industry, Science and Resources; industry.gov.au refused the connection. If confirmed, it may belong in other-aisis.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B3 independent evaluators and NGOs (METR, Apollo, AVERI, CAIS, FSI)",
+      "summary": "New items since 14 Dec are research outputs (METR posts of 15–19 Dec, Apollo papers of 17 Dec, FSI Dec 2026 papers), not new mechanisms. Apollo's embedded evaluations with OpenAI are covered by pending P-0203.",
+      "queries": [
+        "metr.org home and blog",
+        "apolloresearch.ai home and research",
+        "averi.org home and our work",
+        "safe.ai about, research, FSI release",
+        "frontiersecurityinstitute.org all pages",
+        "WebSearch: Frontier Security Institute CAIS December 2026"
+      ],
+      "limits": "Search returned nothing on FSI's current CAIS status.",
+      "candidates": [
+        {
+          "name": "METR Hawk open-source evaluation platform post (17 Dec 2026)",
+          "result": "screened out",
+          "reason": "Tooling and research, not a governance mechanism.",
+          "sources": [
+            "S-0203"
+          ]
+        },
+        {
+          "name": "Apollo embedded evaluations programme with OpenAI",
+          "result": "update to existing entry",
+          "reason": "Covered by pending P-0203 (OpenAI Preparedness accountability).",
+          "sources": [
+            "S-0208"
+          ]
+        },
+        {
+          "name": "FSI research papers (Dec 2026)",
+          "result": "screened out",
+          "reason": "Research outputs.",
+          "sources": [
+            "S-0222"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B3 compute and export controls (Federal Register API since 2026-12-14)",
+      "summary": "No change to US controls on advanced AI chips or model weights since 14 Dec; the 15 Dec BIS interim final rule covers quantum and semiconductor-manufacturing items.",
+      "queries": [
+        "Federal Register API: agency=industry-and-security-bureau, publication_date>=2026-12-14",
+        "Federal Register API: term 'artificial intelligence', publication_date>=2026-12-14"
+      ],
+      "limits": "Only US Federal Register searched.",
+      "candidates": [
+        {
+          "name": "BIS IFR: Controls on Critical Quantum and Semiconductor Technologies (15 Dec 2026)",
+          "result": "screened out",
+          "reason": "Helium refrigeration, Cryo-ECAD, resonator cavities and backside power delivery: not advanced-AI chips or model weights.",
+          "sources": [
+            "S-0460"
+          ]
+        },
+        {
+          "name": "BIS Combined Space Reform rule (21 Dec 2026)",
+          "result": "screened out",
+          "reason": "Space items, not AI compute.",
+          "sources": []
+        }
+      ]
     }
   ],
   "usage": null

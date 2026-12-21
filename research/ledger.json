@@ -1,5 +1,5 @@
 {
-  "next": 215,
+  "next": 216,
   "proposals": [
     {
       "id": "P-0001",
@@ -16365,7 +16365,7 @@
     },
     {
       "id": "P-0154",
-      "fingerprint": "863b4f29b9f4",
+      "fingerprint": "1e769654fbcc",
       "targets": [
         "entry:fsi:context",
         "entry:fsi:cov:eval"
@@ -16502,6 +16502,149 @@
             "text:layer-4:tooltip"
           ],
           "hash": "f769c83ee13a"
+        },
+        {
+          "v": 2,
+          "created": "2026-12-21T05:11:27Z",
+          "run": "2026-12-21-weekly",
+          "author": "claude",
+          "title": "FSI: Pelter is now Executive Vice President (not COO); evaluation work is test-and-evaluation standards and capability awareness, not independent capability assessments",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "fsi",
+              "field": "context",
+              "from": "Sits between frontier labs and US national-security institutions — the Pentagon, intelligence community, and Congress. Led by Executive Director Ike Harris (former US Navy / SecDef policy advisor), COO Jeremy Pelter (former Acting Commerce Secretary), and research director Aaron Frank (former RAND). Three named focus areas: securing advanced model weights, how national-security operators test and use frontier models, and AI's effect on geopolitical stability. Unlike general third-party evaluators (METR, Apollo, AVERI), FSI's evaluations are scoped to national-security use cases, alongside policy analysis, wargames and model-security work with the labs.",
+              "to": "Sits between frontier labs and US national-security institutions — the Pentagon, intelligence community, and Congress. Led by founder and Executive Director Ike Harris (former US Navy / SecDef policy advisor), Executive Vice President Jeremy Pelter (former Acting Commerce Secretary), and research director Aaron Frank (former RAND). Three named focus areas: securing advanced model weights, how national-security operators test and use frontier models, and AI's effect on geopolitical stability. Unlike general third-party evaluators (METR, Apollo, AVERI), FSI frames its evaluation work as test-and-evaluation standards and capability awareness for specific national-security uses, alongside policy analysis, wargames and model-security work with the labs."
+            },
+            {
+              "op": "set_cov",
+              "entity": "fsi",
+              "cat": "eval",
+              "from": "Offers independent, non-commercial capability assessments scoped to national-security use cases and develops test-and-evaluation criteria for government use of frontier models; standing advisory can include classified-context engagement.",
+              "to": "Develops test-and-evaluation standards for government use of frontier models in specific national-security missions and offers an independent read on emerging lab capabilities (capability awareness); cleared staff can continue work in a classified setting."
+            }
+          ],
+          "why": "Readers are told FSI's evaluations are capability assessments like those of METR, Apollo and AVERI, which FSI no longer offers, and that Pelter is COO, a title FSI no longer uses.",
+          "rationale": "Revision of P-0154 v1, whose removal of Pelter and Frank no longer holds: FSI's team page on 21 Dec lists Jeremy Pelter as Executive Vice President and Aaron B. Frank as Senior Vice President and Director of Research (fsi-team t2, t3), so both stay; only Pelter's title changes (COO was his launch title, cais-fsi c2). The evaluation change still holds: the national-security page lists '02 Test and evaluation standards' and '05 Classified work' and no independent evaluations (fsi-natsec n1–n3); the labs page offers capability awareness, translation, convening and security partnership, not independent evaluation (fsi-labs l1, l2); Our Work describes capability awareness and test & evaluation frameworks (fsi-work w1, w2). Harris is founder and Executive Director (fsi-team t1).",
+          "evidence": [
+            {
+              "source": "S-0226",
+              "passage": "S-0226#11",
+              "stance": "supports",
+              "supports": "Harris is founder and Executive Director"
+            },
+            {
+              "source": "S-0226",
+              "passage": "S-0226#12",
+              "stance": "supports",
+              "supports": "Pelter is Executive Vice President and former Acting Commerce Secretary"
+            },
+            {
+              "source": "S-0226",
+              "passage": "S-0226#13",
+              "stance": "supports",
+              "supports": "Frank is Director of Research and former RAND"
+            },
+            {
+              "source": "S-0226",
+              "passage": "S-0226#14",
+              "stance": "supports",
+              "supports": "no COO listed"
+            },
+            {
+              "source": "S-0221",
+              "passage": "S-0221#13",
+              "stance": "supports",
+              "supports": "COO was Pelter's title at the June 2026 launch"
+            },
+            {
+              "source": "S-0224",
+              "passage": "S-0224#3",
+              "stance": "supports",
+              "supports": "evaluation work is test-and-evaluation standards"
+            },
+            {
+              "source": "S-0224",
+              "passage": "S-0224#4",
+              "stance": "supports",
+              "supports": "classified work by cleared staff"
+            },
+            {
+              "source": "S-0224",
+              "passage": "S-0224#7",
+              "stance": "supports",
+              "supports": "no independent-evaluations item"
+            },
+            {
+              "source": "S-0223",
+              "passage": "S-0223#3",
+              "stance": "supports",
+              "supports": "capability awareness offer"
+            },
+            {
+              "source": "S-0223",
+              "passage": "S-0223#9",
+              "stance": "supports",
+              "supports": "no independent evaluation offer"
+            },
+            {
+              "source": "S-0225",
+              "passage": "S-0225#7",
+              "stance": "supports",
+              "supports": "capability awareness"
+            },
+            {
+              "source": "S-0225",
+              "passage": "S-0225#8",
+              "stance": "supports",
+              "supports": "test & evaluation frameworks for government use"
+            }
+          ],
+          "uncertainty": "The pages show what FSI now offers, not whether it would still run assessments on request. 'Former US Navy / SecDef policy advisor' is kept: the team page says he advised the Under Secretary of Defense for Policy and CAIS's launch release says 'senior advisor to the Secretary of Defense'.",
+          "confidence": "medium",
+          "question": null,
+          "knock_on_notes": {
+            "edge:cais|fsi": "unresolved; FSI's site still does not mention CAIS",
+            "entry:fsi:desc": "unresolved (CAIS affiliation)",
+            "edge:fsi|caisi": "not re-checked in this group"
+          },
+          "unverified_carryover": [
+            "Sits between frontier labs and US national-security institutions — the Pentagon, intelligence community, and Congress.",
+            "Three named focus areas: securing advanced model weights, how national-security operators test and use frontier models, and AI's effect on geopolitical stability. (from CAIS's launch release; FSI now names three programmes: Model Security; Development, Evaluation & Adoption; U.S. Capability for Global AI Governance)",
+            "Unlike general third-party evaluators (METR, Apollo, AVERI)",
+            "(former US Navy / SecDef policy advisor)"
+          ],
+          "conflict_resolution": {
+            "disagreement": "CAIS's 2 Jun 2026 launch announcement names Jeremy Pelter as FSI's COO (and Aaron Frank as Director of Research); FSI's current team page lists Ike Harris as its only leader and names neither.",
+            "basis": "different-date",
+            "evidence": [
+              {
+                "source": "S-0221",
+                "passage": "S-0221#9"
+              },
+              {
+                "source": "S-0226",
+                "passage": "S-0226#3"
+              },
+              {
+                "source": "S-0226",
+                "passage": "S-0226#6"
+              }
+            ],
+            "explanation": "The announcement records the team at launch (June 2026); the team page is FSI's current self-description (Nov 2026). They describe different dates, so the current page governs what the map should say now; the edit drops the named COO and research director rather than asserting that they left."
+          },
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "entry:cais:context",
+            "edge:cais|fsi",
+            "edge:fsi|caisi",
+            "edge:fsi|us-frontier-access-eo",
+            "text:layer-4:tooltip"
+          ],
+          "hash": "242209e722ba"
         }
       ],
       "decision": {
@@ -16514,13 +16657,10 @@
       "decision_log": [],
       "applied": null,
       "research": {
-        "status": "needs-research",
-        "missing": [
-          "FSI's team page on 2026-11-30 again lists Jeremy Pelter (Executive Vice President) and Aaron B. Frank (SVP and Director of Research) (S-0226#8, #9), contradicting this proposal's removal of them from the fsi context",
-          "re-check whether the 'independent evaluation' wording change (cov:eval) still holds on today's ai-labs and national-security pages"
-        ],
-        "updated": "2026-11-30",
-        "note": "2026-11-30 weekly run: evidence weakened; held for revision rather than put to the maintainer."
+        "status": "verified",
+        "missing": [],
+        "updated": "2026-12-21",
+        "note": "2026-12-21 weekly run: revised to v2 from FSI's current team, ai-labs and national-security pages (leaders kept; Pelter's title updated; evaluation wording change still holds); no longer held."
       }
     },
     {
@@ -24390,6 +24530,137 @@
         "linked": [
           "P-0151",
           "P-0150"
+        ],
+        "updated": "2026-12-21"
+      }
+    },
+    {
+      "id": "P-0215",
+      "fingerprint": "cc6126b346a3",
+      "targets": [
+        "entry:au-esafety:context"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-21T05:11:27Z",
+          "run": "2026-12-21-weekly",
+          "author": "claude",
+          "title": "Australia eSafety context: penalties raised to 60,000/6,000 penalty units on 3 Dec 2026; the Digital Duty of Care Act 2026 replaces codes and standards with a duty covering AI-generation services from 2 Dec 2027",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "au-esafety",
+              "field": "context",
+              "from": "Issues binding industry Codes and Standards (including for AI-generated content) under the Online Safety Act 2021. The 2024 Industry Standards mandate proactive safeguards against AI-generated CSAM and pro-terror material from Designated Internet Services. Takedown powers, civil penalties of up to 30,000 penalty units for breaching an industry standard or a direction to comply with a code (500 for most notice breaches), and business-disruption orders. The leading non-EU model for AI-content regulation with binding effect; influences regulatory templates in the Five Eyes and broader Asia-Pacific.",
+              "to": "Issues binding industry Codes and Standards (including for AI-generated content) under the Online Safety Act 2021. The 2024 Industry Standards mandate proactive safeguards against AI-generated CSAM and pro-terror material from Designated Internet Services. Takedown powers, civil penalties of up to 60,000 penalty units for breaching an industry standard or a direction to comply with a code (6,000 for most notice breaches, since 3 Dec 2026), and business-disruption orders. The Online Safety Amendment (Digital Duty of Care) Act 2026 repeals the codes-and-standards provisions from 2 Dec 2027 and from that date imposes a digital duty of care on online services, expressly including services that generate material using AI. The leading non-EU model for AI-content regulation with binding effect; influences regulatory templates in the Five Eyes and broader Asia-Pacific."
+            }
+          ],
+          "why": "The penalty figures are out of date (the maximum for breaching an industry standard doubled and most notice penalties rose twelvefold on 3 Dec 2026), and readers are not told that the codes-and-standards scheme the entry rests on is legislated to end in Dec 2027, replaced by a duty that names AI services.",
+          "rationale": "Compilation No. 5 of the Online Safety Act 2021 (3 Dec 2026, includes Act No. 117, 2026) sets 60,000 penalty units for s 143(2) and s 146(1) and 6,000 for most removal-type notices including s 80 (osa-c05 k1–k5). The amending Act, assented 2 Dec 2026, brought Schedule 1 (with Part 4, increased penalties) into force on 3 Dec 2026 and Schedules 2 and 3 on 2 Dec 2027 (ddoc-act dd1–dd4). Schedule 2 makes 'a service that generates material using artificial intelligence' an online service subject to the digital duty of care, with penalties up to the greater of 300,000 penalty units and 5% of global turnover for bodies corporate (dd5–dd7); Schedule 3 repeals Division 7 of Part 9, the industry codes and standards provisions (dd8, dd9).",
+          "evidence": [
+            {
+              "source": "S-0458",
+              "passage": "S-0458#1",
+              "stance": "supports",
+              "supports": "current compilation includes the 2026 amending Act"
+            },
+            {
+              "source": "S-0458",
+              "passage": "S-0458#2",
+              "stance": "supports",
+              "supports": "60,000 units for direction to comply with a code"
+            },
+            {
+              "source": "S-0458",
+              "passage": "S-0458#3",
+              "stance": "supports",
+              "supports": "60,000 units for breaching an industry standard"
+            },
+            {
+              "source": "S-0458",
+              "passage": "S-0458#5",
+              "stance": "supports",
+              "supports": "6,000 units for most notice breaches"
+            },
+            {
+              "source": "S-0459",
+              "passage": "S-0459#2",
+              "stance": "supports",
+              "supports": "Schedule 1 commenced 3 Dec 2026; Schedules 2 and 3 on 2 Dec 2027"
+            },
+            {
+              "source": "S-0459",
+              "passage": "S-0459#3",
+              "stance": "supports",
+              "supports": "s 143(2) penalty raised to 60,000"
+            },
+            {
+              "source": "S-0459",
+              "passage": "S-0459#4",
+              "stance": "supports",
+              "supports": "s 80 penalty raised to 6,000"
+            },
+            {
+              "source": "S-0459",
+              "passage": "S-0459#5",
+              "stance": "supports",
+              "supports": "AI-generation services are online services"
+            },
+            {
+              "source": "S-0459",
+              "passage": "S-0459#6",
+              "stance": "supports",
+              "supports": "digital duty of care"
+            },
+            {
+              "source": "S-0459",
+              "passage": "S-0459#9",
+              "stance": "supports",
+              "supports": "codes and standards division repealed"
+            }
+          ],
+          "uncertainty": "The Act's transitional treatment of the existing 2024 standards after 2 Dec 2027 was not examined; the sentence on the 2024 standards is kept as accurate until then. 'Most notice breaches' counts the in-force provisions (about twenty at 6,000 units; four end-user-type provisions remain at 500).",
+          "confidence": "high",
+          "question": null,
+          "knock_on_notes": {
+            "entry:au-esafety:desc": "P-0174's wording ('contains no AI-specific provisions') is accurate for the Act in force today, but becomes wrong on 2 Dec 2027 when s 25B(1)(h) commences; the maintainer may want P-0174 to say 'until Dec 2027'",
+            "edge:uk-ofcom|au-esafety": "P-0188 reasoning holds until 2 Dec 2027 for Australia"
+          },
+          "unverified_carryover": [
+            "The 2024 Industry Standards mandate proactive safeguards against AI-generated CSAM and pro-terror material from Designated Internet Services.",
+            "The leading non-EU model for AI-content regulation with binding effect; influences regulatory templates in the Five Eyes and broader Asia-Pacific.",
+            "business-disruption orders"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "edge:uk-ofcom|au-esafety",
+            "edge:au-esafety|other-aisis",
+            "faq:which-ai-laws-are-binding-with-penalties",
+            "text:layer-4:tooltip"
+          ],
+          "hash": "684f5cbd7a96"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "linked": [
+          "P-0174",
+          "P-0188"
         ],
         "updated": "2026-12-21"
       }

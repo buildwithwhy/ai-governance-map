@@ -1,5 +1,5 @@
 {
-  "next": 457,
+  "next": 462,
   "sources": {
     "S-0001": {
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
@@ -3415,6 +3415,12 @@
           "locator": "Whole order (searched)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] Searched the order for 'CAISI' and 'Center for AI Standards': no occurrence; NIST appears only as a consulted body in Sec. 3.",
           "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0038#29",
+          "locator": "Sec. 3(b)",
+          "text": "design a voluntary framework with AI developers through which developers would be able to",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -3543,7 +3549,7 @@
     },
     "S-0040": {
       "url": "https://www.nist.gov/caisi",
-      "title": "NIST: CAISI page (redirects to CAISSI)",
+      "title": "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI)",
       "publisher": "NIST",
       "type": "primary",
       "dates": {},
@@ -3559,6 +3565,18 @@
           "content_type": "text/html; charset=UTF-8",
           "sha256": "4b47839bb4ccda47",
           "bytes": 90139
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:16Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.nist.gov/caissi",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "d47073255fa9b3e5",
+          "bytes": 89417
         }
       ],
       "passages": [
@@ -3567,6 +3585,12 @@
           "locator": "Page title and mission (redirected to nist.gov/caissi)",
           "text": "Center for Advancing Innovation and Standards for Super Intelligence (CAISSI) … will serve as industry's primary point of contact within the U.S. government to facilitate testing and collaborative research",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0040#2",
+          "locator": "News and Updates",
+          "text": "NIST CAISSI is requesting public comment on a draft document, NIST SP 2400-801 Practices for Evaluating SI-Driven Uplift, through February 22, 2027.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -9522,6 +9546,18 @@
           "locator": "§3.3 Capability threshold determinations",
           "text": "Prior to deployment, every covered model undergoes the suite of Scalable Evaluations.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0095#69",
+          "locator": "cover",
+          "text": "Version 2. Last updated: 15th April, 2025",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0095#70",
+          "locator": "whole document (searched 2026-12-21)",
+          "text": "[Observation, not a quotation] The text of Preparedness Framework v2 contains no occurrence of \"Apollo\".",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -12675,6 +12711,24 @@
           "locator": "Loss of control, evidence gaps",
           "text": "it remains difficult to assess the thresholds at which AI models would be sufficiently likely to undermine control to warrant mandatory mitigation.",
           "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0121#36",
+          "locator": "Contributors: Writing Group",
+          "text": "Charlotte Stix, Apollo Research",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0121#37",
+          "locator": "Figure 2.12 caption",
+          "text": "‘Sandbagging QA (No Goal)’ and ‘Lazy Checklist’ are evaluations that test whether models will generate deceptive outputs under certain conditions.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0121#38",
+          "locator": "references",
+          "text": "“Frontier Models Are Capable of In-Context Scheming” (Apollo Research, 2024)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -19398,6 +19452,24 @@
           "locator": "Lead paragraph",
           "text": "On December 9, 2026, NIST released the draft Super Intelligence Risk Management Framework (SI RMF) 2.0, the first update to the 2023 AI RMF. The draft responds to the White House’s July 2025 AI Action Plan and reflects community feedback about their experience using this Framework. NIST is soliciting public comments before February 8, 2027.",
           "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0182#18",
+          "locator": "page body",
+          "text": "On December 9, 2026, NIST released the draft Super Intelligence Risk Management Framework (SI RMF) 2.0, the first update to the 2023 AI RMF.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0182#19",
+          "locator": "page body",
+          "text": "NIST is soliciting public comments before February 8, 2027.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0182#20",
+          "locator": "page body",
+          "text": "A concept note for a Framework Profile on Trustworthy SI in Critical Infrastructure describes a potential guide for critical infrastructure operators",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -20086,6 +20158,12 @@
           "locator": "最新のアウトプット [Latest outputs]",
           "text": "AISI事業実証ワーキンググループ・ビジョンペーパー(第2.0版) [AISI Business Demonstration WG Vision Paper v2.0 (6 Oct 2026)]",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0187#3",
+          "locator": "home",
+          "text": "ＡＩの安全性に関する評価手法や基準の検討・推進を 行うための機関です。 [an organisation for examining and promoting evaluation methods and standards for AI safety.]",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -20207,6 +20285,24 @@
           "locator": "whole page",
           "text": "[Observation, not a quotation] Today's page still describes INESIA's work as national ('capacité souveraine', 'capacité nationale') and does not describe it hosting EU-wide evaluation tooling; the text of the roadmap announcement is unchanged apart from page furniture (111 bytes).",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0188#9",
+          "locator": "para 1",
+          "text": "Sous le pilotage conjoint de la Direction générale des Entreprises (DGE) et du Secrétariat général de la défense et de la sécurité nationale (SGDSN), l’Institut national pour l’évaluation et la sécurité de l’IA (INESIA) a adopté sa feuille de route 2026-2027. [Under the joint steering of the DGE and the SGDSN, INESIA adopted its 2026–2027 roadmap.]",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0188#10",
+          "locator": "para 2",
+          "text": "doter la France d’une capacité souveraine d’évaluation des systèmes d’IA avancés [to give France a sovereign capacity to evaluate advanced AI systems]",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0188#11",
+          "locator": "para 3",
+          "text": "qui associe les compétences de l’ANSSI, de l’Inria, du LNE et du PEReN [which brings together the expertise of ANSSI, Inria, LNE and PEReN]",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -21368,6 +21464,24 @@
           "locator": "Featured research",
           "text": "Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0203#15",
+          "locator": "Partnerships",
+          "text": "We have previously partnered with OpenAI, Anthropic, Google DeepMind, Meta and Amazon to pilot frontier risk assessments.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0203#16",
+          "locator": "Featured work",
+          "text": "Frontier AI Safety Policies Read more Common Elements of Frontier AI Safety Policies",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0203#17",
+          "locator": "Featured work",
+          "text": "Measuring AI Ability to Complete Long Software Tasks",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -21651,6 +21765,18 @@
           "locator": "Summary",
           "text": "In our original report from August 2024, we noted how each policy studied made use of capability thresholds",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0204#36",
+          "locator": "introduction",
+          "text": "This December 2025 version contains references to some developers’ updated frontier AI safety policies.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0204#37",
+          "locator": "components",
+          "text": "Capability Thresholds: Thresholds at which specific AI capabilities would pose severe risk and require new mitigations.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -21736,6 +21862,12 @@
           "locator": "Summary",
           "text": "This exercise is entity-based rather than model-specific, and is designed to be repeated periodically rather than tied to public releases.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0205#3",
+          "locator": "Introduction",
+          "text": "In early February 2026, METR initiated a pilot of an alternative format: an entity-based (not model-specific) assessment of risks from internal use of AI within AI developers, which is designed to be repeated periodically (not tied to public launches). Anthropic, Google, Meta, and OpenAI participated in this pilot.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -21815,6 +21947,12 @@
           "locator": "title and note",
           "text": "Summary of METR's predeployment evaluation of Claude Opus 5.5 … This evaluation was conducted under an unpaid agreement for AI R&D assessment.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0206#2",
+          "locator": "title",
+          "text": "Summary of METR's predeployment evaluation of Claude Opus 5.5",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -21983,6 +22121,18 @@
           "locator": "Monitoring",
           "text": "Apollo Research ran a pilot monitor campaign for auto mode, Anthropic's monitoring system for Claude Code agents",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0208#4",
+          "locator": "hero",
+          "text": "We study how scheming emerges, develop ways to detect it, and evaluate frontier AI inside the companies building it.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0208#5",
+          "locator": "Embedded evaluations",
+          "text": "Our pilot with OpenAI: six evaluators, four months across training, evals and internal deployment, with public reports and meta-transparency on our limits.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -22197,6 +22347,12 @@
           "locator": "Hero",
           "text": "We conduct research and carry out pilot audits in order to inform audit standards, policy requirements, and tooling.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0210#5",
+          "locator": "home",
+          "text": "We conduct research and carry out pilot audits in order to inform audit standards, policy requirements, and tooling.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -22298,6 +22454,12 @@
           "locator": "Footer",
           "text": "is a 501(c)(3) US-based non-profit organization.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0211#6",
+          "locator": "About",
+          "text": "Frontier AI auditing means third-party verification of leading AI developers' safety and security claims, and evaluation of their systems and practices against relevant standards.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -22923,6 +23085,18 @@
           "locator": "Leadership",
           "text": "Dan Hendrycks Executive & Research Director",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0218#6",
+          "locator": "Advocacy",
+          "text": "CAIS advises industry leaders, policymakers, and other labs to bring AI safety research into the real-world.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0218#7",
+          "locator": "Global Statement on AI Risk",
+          "text": "In May 2023, we released a Statement on AI Risk which was signed by >600 AI experts and public figures, including the CEOs of OpenAI, DeepMind and Anthropic.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23000,6 +23174,12 @@
           "locator": "statement",
           "text": "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0219#2",
+          "locator": "Statement",
+          "text": "Mitigating the risk of extinction from AI should be a global priority alongside other societal-scale risks such as pandemics and nuclear war.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23125,6 +23305,18 @@
           "locator": "whole page",
           "text": "[Observation, not a quotation] Searched the CAIS research page for 'MMLU': no matches.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0220#10",
+          "locator": "Humanity's Last Exam",
+          "text": "Humanity's Last Exam Technical Research Capability Benchmark Jan 24, 2025",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0220#11",
+          "locator": "whole page (searched 2026-12-21)",
+          "text": "[Observation, not a quotation] The research listing does not include MMLU (Measuring Massive Multitask Language Understanding).",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23264,6 +23456,30 @@
           "locator": "Release, para 1",
           "text": "today announced the appointment of Devin Kim as its President, as well as the establishment of the Frontier Security Institute (FSI), a new Washington, D.C.-based organization that will serve as the translation layer between frontier AI development and the National Security Enterprise.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0221#12",
+          "locator": "lead paragraph",
+          "text": "today announced the appointment of Devin Kim as its President, as well as the establishment of the Frontier Security Institute (FSI), a new Washington, D.C.-based organization that will serve as the translation layer between frontier AI development and the National Security Enterprise.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0221#13",
+          "locator": "Frontier Security Institute section",
+          "text": "Jeremy Pelter joins FSI as Chief Operating Officer.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0221#14",
+          "locator": "Devin Kim Appointed President",
+          "text": "Kim joins CAIS from xAI, where as an early employee, he led post-training tooling and research infrastructure for Grok models.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0221#15",
+          "locator": "About FSI",
+          "text": "Frontier Security Institute at CAIS, is the translation layer between frontier AI and the National Security Enterprise",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23401,6 +23617,18 @@
           "locator": "Whole page (search)",
           "text": "[Observation, not a quotation] Searched the home page for 'CAIS' and 'Center for AI Safety': neither occurs.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0222#12",
+          "locator": "header",
+          "text": "The Frontier Security Institute is an independent, nonpartisan think tank working between America’s frontier AI companies and the National Security Enterprise.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0222#13",
+          "locator": "What we do",
+          "text": "We work in three areas, each built to support the National Security Enterprise: the Pentagon, the Intelligence Community, federal agencies, Congress, and our allies.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23520,6 +23748,12 @@
           "locator": "Intro",
           "text": "We translate what they’re seeing into terms government can use, and bring both sides to the same table.",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0223#9",
+          "locator": "How we work with the frontier labs (searched 2026-12-21)",
+          "text": "[Observation, not a quotation] The four offers are 01 Capability awareness, 02 Translation, 03 Neutral-ground convening and 04 Security partnership; there is no \"Independent evaluation\" offer and no mention of red-teaming.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23627,6 +23861,12 @@
           "locator": "service list",
           "text": "[Observation, not a quotation] The 10 Oct items '02 Independent evaluations' (capability assessments scoped to national-security use cases) and '05 Standing advisory' are replaced by '02 Test and evaluation standards' and '05 Classified work'.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0224#7",
+          "locator": "service list (searched 2026-12-21)",
+          "text": "[Observation, not a quotation] The five items are 01 Briefings and written analysis, 02 Test and evaluation standards, 03 Wargames and scenario work, 04 Testimony and oversight support, 05 Classified work; no item offers independent evaluations or capability assessments.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23734,6 +23974,24 @@
           "locator": "01 Defend: Model Security",
           "text": "The infrastructure it runs on, the model weights, and the people who build them are all targets that must be protected",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0225#7",
+          "locator": "02 Adopt: Capability awareness",
+          "text": "An independent way to see what is emerging from the labs and to understand what it means for the mission before it is fielded or released.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0225#8",
+          "locator": "02 Adopt: Test & evaluation",
+          "text": "The frameworks that determine whether an AI-enabled system is fit for a specific government use, built to fit the acquisition and testing processes the government already runs.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0225#9",
+          "locator": "01 Defend: Model Security",
+          "text": "With the labs, we develop the technical, legal, and operational means to harden models against exfiltration and insider threats",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -23865,6 +24123,30 @@
           "locator": "Whole page (search)",
           "text": "[Observation, not a quotation] Searched the team page for 'CAIS', 'Center for AI Safety' and 'Hendrycks': none occurs.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0226#11",
+          "locator": "Leadership",
+          "text": "Isaac “Ike” Harris Founder and Executive Director; Chair and President, Board of Directors",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0226#12",
+          "locator": "Leadership: Jeremy Pelter",
+          "text": "Jeremy Pelter Executive Vice President Former Acting U.S. Secretary of Commerce and Deputy Under Secretary of Commerce for Industry and Security. Leads institutional infrastructure, contracting, and interagency coordination.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0226#13",
+          "locator": "Leadership: Aaron B. Frank",
+          "text": "Dr. Aaron B. Frank Senior Vice President and Director of Research Computational social scientist and former RAND senior researcher",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0226#14",
+          "locator": "whole page (searched 2026-12-21)",
+          "text": "[Observation, not a quotation] The Leadership section lists Isaac Harris, board members Anthony Vinci and Chris Stewart, Jeremy Pelter (Executive Vice President), Susan Malandrino (Senior Vice President for Strategy) and Aaron B. Frank (Senior Vice President and Director of Research). No one is titled Chief Operating Officer. The page does not mention the Center for AI Safety or CAIS.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -24999,6 +25281,24 @@
           "locator": "Preemption",
           "text": "State law is impliedly preempted to the extent it conflicts with a Federal regulatory scheme.",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0238#21",
+          "locator": "ACTION",
+          "text": "ACTION: Proposed policy statement; request for comments.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0238#22",
+          "locator": "note 34",
+          "text": "by setting aside the previous Commission’s order against a generative AI company. See Order Reopening and Setting Aside Order at 5, In re Rytr LLC, FTC Docket C–4806 (Dec. 22, 2025)",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0238#23",
+          "locator": "preemption",
+          "text": "Although the FTC Act does not expressly preempt State law, State law is impliedly preempted to the extent it conflicts with a Federal regulatory scheme.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -25891,34 +26191,10 @@
     "S-0247": {
       "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
       "title": "Artificial intelligence | ICO",
-      "publisher": "Information Commission (ICO)",
+      "publisher": "Information Commissioner's Office",
       "type": "primary",
       "dates": {},
       "fetches": [
-        {
-          "date": "2026-11-23",
-          "at": "2026-11-23T04:53:41Z",
-          "run": "2026-11-23-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "1e621275d6510149",
-          "bytes": 40370
-        },
-        {
-          "date": "2026-11-30",
-          "at": "2026-11-30T04:53:52Z",
-          "run": "2026-11-30-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "fce7bfc856da9982",
-          "bytes": 40370
-        },
         {
           "date": "2026-12-07",
           "at": "2026-12-07T04:53:23Z",
@@ -25946,6 +26222,28 @@
         {
           "date": "2026-12-21",
           "at": "2026-12-21T04:53:36Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "site_blocked",
+          "http": 403,
+          "final_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
+          "content_type": "text/html; charset=UTF-8",
+          "note": "website bot challenge (Cloudflare); the environment allowed the connection"
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:12Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "site_blocked",
+          "http": 403,
+          "final_url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
+          "content_type": "text/html; charset=UTF-8",
+          "note": "website bot challenge (Cloudflare); the environment allowed the connection"
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:21Z",
           "run": "2026-12-21-weekly",
           "via": "curl",
           "status": "site_blocked",
@@ -26232,6 +26530,18 @@
           "locator": "s. 157(5)(a)",
           "text": "or 4% of the undertaking's total annual worldwide turnover in the preceding financial year, whichever is higher",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0250#5",
+          "locator": "s 157(2)",
+          "text": "In relation to an infringement of a provision of Part 3 of this Act, the maximum amount of the penalty that may be imposed by a penalty notice is",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0250#6",
+          "locator": "status banner",
+          "text": "Data Protection Act 2018, Section 157 is up to date with all changes known to be in force on or before 18 December 2026.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -26835,6 +27145,12 @@
           "locator": "Category listing",
           "text": "Division of Insurance Partners with ORCAA to Protect Colorado Insurance Consumers",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0257#3",
+          "locator": "listing",
+          "text": "Division of Insurance Partners with ORCAA to Protect Colorado Insurance Consumers",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -27224,6 +27540,18 @@
           "locator": "Model AI Governance Framework for Generative AI",
           "text": "The AI Verify Foundation (AIVF) and IMDA have published the Model AI Governance Framework for Generative AI , expanding on the second edition of the Model AI Governance Framework in 2020 covering Traditional AI.",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0260#23",
+          "locator": "AI Verify",
+          "text": "AI Verify was developed in consultation with companies of different sizes and sectors — including AWS, DBS, Google, Meta, Microsoft, Singapore Airlines",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0260#24",
+          "locator": "page footer",
+          "text": "LAST UPDATED: 06 Nov 2026",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -27392,6 +27720,18 @@
           "locator": "page body",
           "text": "MAS first announced on 13 November 2019 that it had partnered the financial industry to create a framework for responsible use of AI.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0262#3",
+          "locator": "Veritas Initiative",
+          "text": "Veritas is a multi-phased collaborative project with financial industry. The project concluded its third phase on 26 June 2023.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0262#4",
+          "locator": "Phase 1",
+          "text": "MAS first announced on 13 November 2019 that it had partnered the financial industry to create a framework for responsible use of AI.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -27402,7 +27742,8 @@
       "type": "primary",
       "dates": {
         "published": "2026-10-07",
-        "applies_from": "2027-10-07"
+        "applies_from": "2027-10-07",
+        "effective": "2027-10-07"
       },
       "fetches": [
         {
@@ -27484,6 +27825,18 @@
           "locator": "para 3",
           "text": "They apply to all FIs and all forms of AI technologies",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0263#4",
+          "locator": "para 1",
+          "text": "Singapore, 7 October 2026… The Monetary Authority of Singapore (MAS) today issued a set of Guidelines on Artificial Intelligence (AI) Risk Management (\"Guidelines\") to support responsible AI adoption in Singapore’s financial sector.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0263#5",
+          "locator": "para 1",
+          "text": "The Guidelines set out clear supervisory expectations for financial institutions (FIs) to manage risks arising from AI use",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -32635,6 +32988,18 @@
           "locator": "In practice",
           "text": "We remain dependent on the companies we work with to voluntarily engage, provide access, and permit us to publish.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0314#5",
+          "locator": "introduction",
+          "text": "We work with AI companies to conduct evaluations, assessments, and investigations",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0314#6",
+          "locator": "independence",
+          "text": "to date we have chosen not to accept payment or donations from frontier AI companies",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -32726,6 +33091,18 @@
           "locator": "intro",
           "text": "AVERI runs pilot projects with leading AI companies and converts what we learn into auditing standards, policy analysis, and open source tools.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0315#4",
+          "locator": "introduction",
+          "text": "In July and August 2026, AVERI conducted the world’s first double-blind evaluation of a proprietary language model in collaboration with Google DeepMind, OpenMined, and MLCommons.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0315#5",
+          "locator": "introduction",
+          "text": "The pilot tested Gemini 2.5 Flash-Lite",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -34464,7 +34841,8 @@
       "type": "primary",
       "dates": {
         "adopted": "2025-08-20",
-        "effective": "2025-10-15"
+        "effective": "2025-10-15",
+        "in_force": "2025-10-15"
       },
       "fetches": [
         {
@@ -34594,6 +34972,12 @@
           "locator": "Section 1 Authority",
           "text": "This regulation is promulgated and adopted by the Commissioner of Insurance under the authority of §§ 10-1-109 and 10-3-1104.9, C.R.S.",
           "retrieved": "2026-11-23"
+        },
+        {
+          "id": "S-0341#12",
+          "locator": "Section 10 Effective Date",
+          "text": "This amended regulation shall become effective on October 15, 2025.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -34860,6 +35244,18 @@
           "locator": "Page body",
           "text": "AI事業者ガイドライン検討会にて、「AI事業者ガイドライン（第1.2版）」をとりまとめました。[The study group compiled the AI Guidelines for Business (Version 1.2).]",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0344#2",
+          "locator": "page body",
+          "text": "AI事業者ガイドライン検討会にて、「AI事業者ガイドライン（第1.2版）」をとりまとめました。 [The AI Guidelines for Business study group has compiled the AI Guidelines for Business (Version 1.2).]",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0344#3",
+          "locator": "footer",
+          "text": "最終更新日：2026年4月1日 [Last updated: 1 April 2026]",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -38913,7 +39309,7 @@
     },
     "S-0416": {
       "url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
-      "title": "UK GDPR, Article 35",
+      "title": "UK GDPR Article 35",
       "publisher": "legislation.gov.uk",
       "type": "primary",
       "dates": {},
@@ -38941,6 +39337,18 @@
           "content_type": "text/html;charset=utf-8",
           "sha256": "d2acc688e3c041d4",
           "bytes": 54102
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:12Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.legislation.gov.uk/eur/2016/679/article/35",
+          "content_type": "text/html;charset=utf-8",
+          "sha256": "d2acc688e3c041d4",
+          "bytes": 54102
         }
       ],
       "passages": [
@@ -38955,6 +39363,12 @@
           "locator": "Art. 35(1)",
           "text": "Where a type of processing in particular using new technologies, and taking into account the nature, scope, context and purposes of the processing, is likely to result in a high risk to the rights and freedoms of natural persons",
           "retrieved": "2026-11-30"
+        },
+        {
+          "id": "S-0416#3",
+          "locator": "Art 35(1)",
+          "text": "Where a type of processing in particular using new technologies, and taking into account the nature, scope, context and purposes of the processing, is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall, prior to the processing, carry out an assessment of the impact",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -41283,6 +41697,237 @@
           "id": "S-0456#1",
           "locator": "Media list",
           "text": "Press conference - Miami, USA Monday 14 December 2026 Speech, Transcript",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "S-0457": {
+      "url": "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without-reasonable-safeguards",
+      "title": "FTC press release: Rite Aid banned from using AI facial recognition",
+      "publisher": "Federal Trade Commission",
+      "type": "primary",
+      "dates": {},
+      "fetches": [
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:13Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "http_404",
+          "http": 404,
+          "final_url": "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without-reasonable-safeguards",
+          "content_type": "text/html"
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:22Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "http_404",
+          "http": 404,
+          "final_url": "https://www.ftc.gov/news-events/news/press-releases/2023/12/rite-aid-banned-using-ai-facial-recognition-after-ftc-says-retailer-deployed-technology-without-reasonable-safeguards",
+          "content_type": "text/html"
+        }
+      ],
+      "passages": []
+    },
+    "S-0458": {
+      "url": "https://www.legislation.gov.au/C2021A00076/2026-12-03/2026-12-03/text/original/epub/OEBPS/document_1/document_1.html",
+      "title": "Online Safety Act 2021 (Compilation No. 5, 3 December 2026)",
+      "publisher": "Federal Register of Legislation (Australia)",
+      "type": "primary",
+      "dates": {
+        "published": "2026-12-03",
+        "in_force": "2026-12-03"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:13Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.legislation.gov.au/C2021A00076/2026-12-03/2026-12-03/text/original/epub/OEBPS/document_1/document_1.html",
+          "content_type": "text/html",
+          "sha256": "0647088490437ed3",
+          "bytes": 1229571
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0458#1",
+          "locator": "front matter",
+          "text": "Compilation No. 5 Compilation date: 3 December 2026 Includes amendments: Act No. 117, 2026",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0458#2",
+          "locator": "s 143(2)",
+          "text": "A person must comply with a direction under subsection (1). Civil penalty: 60,000 penalty units.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0458#3",
+          "locator": "s 146(1)",
+          "text": "the person must comply with the industry standard. Civil penalty: 60,000 penalty units.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0458#4",
+          "locator": "s 80",
+          "text": "80 Compliance with removal notice",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0458#5",
+          "locator": "whole compilation (searched 2026-12-21)",
+          "text": "[Observation, not a quotation] The in-force compilation contains no occurrence of \"artificial intelligence\", \"generative\" or \"chatbot\"; Part 9 Division 7 (Industry codes and industry standards) remains in force. Civil penalties: 6,000 penalty units for removal, link-deletion, blocking and app-removal notice breaches (e.g. ss 67, 80, 91, 103, 111–129), 500 for ss 50, 53, 57 and 60, 60,000 for ss 143 and 146.",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "S-0459": {
+      "url": "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+      "title": "Online Safety Amendment (Digital Duty of Care) Act 2026 (No. 117, 2026), as made",
+      "publisher": "Federal Register of Legislation (Australia)",
+      "type": "primary",
+      "dates": {
+        "adopted": "2026-12-02",
+        "published": "2026-12-02",
+        "in_force": "2026-12-03",
+        "applies_from": "2027-12-02"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:14Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.legislation.gov.au/C2026A00117/asmade/2026-12-02/text/original/epub/OEBPS/document_1/document_1.html",
+          "content_type": "text/html",
+          "sha256": "575aab03eac42fa5",
+          "bytes": 446349
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0459#1",
+          "locator": "title",
+          "text": "Online Safety Amendment (Digital Duty of Care) Act 2026 No. 117, 2026 An Act to amend the law relating to online safety, and for related purposes [Assented to 2 December 2026]",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#2",
+          "locator": "s 2 commencement table, items 2–3",
+          "text": "2. Schedule 1 The day after this Act receives the Royal Assent. 3 December 2026 3. Schedules 2 and 3 The day after the end of the period of 12 months beginning on the day this Act receives the Royal Assent. 2 December 2027",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#3",
+          "locator": "Sch 1 Pt 4 items 84–85",
+          "text": "84 Subsection 143(2) (penalty) Repeal the penalty, substitute: Civil penalty: 60,000 penalty units.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#4",
+          "locator": "Sch 1 Pt 4 item 75",
+          "text": "75 Section 80 (penalty) Repeal the penalty, substitute: Civil penalty: 6,000 penalty units.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#5",
+          "locator": "Sch 2, new s 25B(1)(h)",
+          "text": "(h) a service that generates material using artificial intelligence and that uses an internet carriage service in the course of doing so;",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#6",
+          "locator": "Sch 2, new s 26C",
+          "text": "A person must not fail to comply with the person’s digital duty of care.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#7",
+          "locator": "Sch 2, new s 26C penalty",
+          "text": "if the person is a body corporate—the greater of: (i) 300,000 penalty units; and (ii) 5% of the global turnover of the body corporate",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#8",
+          "locator": "Sch 3 item 5",
+          "text": "Schedule 3—Repeal of online content scheme industry codes and standards Part 1—Amendment of the Online Safety Act 2021 Online Safety Act 2021 1 Section 40 Repeal the section.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0459#9",
+          "locator": "Sch 3 item 5",
+          "text": "5 Division 7 of Part 9 Repeal the Division.",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "S-0460": {
+      "url": "https://www.federalregister.gov/api/v1/documents/2026-25447.json",
+      "title": "BIS, Implementation of Certain Controls on Critical Quantum and Semiconductor Technologies (interim final rule)",
+      "publisher": "Federal Register",
+      "type": "primary",
+      "dates": {
+        "published": "2026-12-15",
+        "effective": "2026-12-15"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:15Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.federalregister.gov/api/v1/documents/2026-25447.json",
+          "content_type": "application/json; charset=utf-8",
+          "sha256": "5a0a095e651bd47b",
+          "bytes": 5341
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0460#1",
+          "locator": "abstract",
+          "text": "large-scale helium refrigeration systems, cryogenic electronic computer design automation (Cryo-ECAD) software, ultra stable resonator cavities, and backside power delivery (BSPD) software and technology",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "S-0461": {
+      "url": "https://www.federalregister.gov/api/v1/documents/2026-25733.json",
+      "title": "NIST, Forensic Practices in Deepfake Detection (request for information)",
+      "publisher": "Federal Register",
+      "type": "primary",
+      "dates": {
+        "published": "2026-12-17"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:11:15Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.federalregister.gov/api/v1/documents/2026-25733.json",
+          "content_type": "application/json; charset=utf-8",
+          "sha256": "e65e0fce2d259608",
+          "bytes": 4007
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0461#1",
+          "locator": "abstract",
+          "text": "The National Institute of Standards and Technology (NIST) at the Department of Commerce requests information from stakeholders",
           "retrieved": "2026-12-21"
         }
       ]
