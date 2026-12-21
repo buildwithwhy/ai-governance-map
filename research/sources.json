@@ -428,18 +428,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:51Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "188570e40776411b",
-          "bytes": 60928
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:34Z",
           "run": "2026-11-23-weekly",
@@ -486,6 +474,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "ab50d68add2c26d4",
           "bytes": 63383
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:38Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "41c3352b4e61d82c",
+          "bytes": 63409
         }
       ],
       "passages": [
@@ -2291,18 +2291,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:52:31Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "4e977c596a23985f",
-          "bytes": 54927
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:30Z",
           "run": "2026-11-23-weekly",
@@ -2349,6 +2337,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "73d6a388d373ce9c",
           "bytes": 54926
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:35Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://nyassembly.gov/leg/?default_fld=&leg_video=&bn=S08828&term=2025&Summary=Y&Actions=Y&Text=Y",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "9b701545f67db0f6",
+          "bytes": 54925
         }
       ],
       "passages": [
@@ -3144,18 +3144,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:59Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/pdf/2026-11415.pdf",
-          "content_type": "application/pdf",
-          "sha256": "4a25c970947e7234",
-          "bytes": 194548
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:36Z",
           "run": "2026-11-23-weekly",
@@ -3195,6 +3183,18 @@
           "date": "2026-12-14",
           "at": "2026-12-14T04:51:48Z",
           "run": "2026-12-14-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/pdf/2026-11415.pdf",
+          "content_type": "application/pdf",
+          "sha256": "4a25c970947e7234",
+          "bytes": 194548
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:40Z",
+          "run": "2026-12-21-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -3387,18 +3387,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:58Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.federalregister.gov/api/v1/documents/2026-11415.json",
-          "content_type": "application/json; charset=utf-8",
-          "sha256": "adee481e518ba5c6",
-          "bytes": 2844
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:36Z",
           "run": "2026-11-23-weekly",
@@ -3444,6 +3432,18 @@
           "final_url": "https://www.federalregister.gov/api/v1/documents/2026-11415.json",
           "content_type": "application/json; charset=utf-8",
           "sha256": "a725af39f802b0ae",
+          "bytes": 2844
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:40Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.federalregister.gov/api/v1/documents/2026-11415.json",
+          "content_type": "application/json; charset=utf-8",
+          "sha256": "54bd54910014db16",
           "bytes": 2844
         }
       ],
@@ -3806,18 +3806,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:50Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "82f94671f1a253b0",
-          "bytes": 63999
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:31Z",
           "run": "2026-11-23-weekly",
@@ -3864,6 +3852,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "e0f6bd397f00b521",
           "bytes": 63534
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:36Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://digital-strategy.ec.europa.eu/en/policies/enforcement-ai-act",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "8e3f809e67f95805",
+          "bytes": 63552
         }
       ],
       "passages": [
@@ -3957,18 +3957,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:52Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://ec.europa.eu/newsroom/dae/redirection/document/118119",
-          "content_type": "/",
-          "sha256": "d879f9b54c6068aa",
-          "bytes": 1050925
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:32Z",
           "run": "2026-11-23-weekly",
@@ -4008,6 +3996,18 @@
           "date": "2026-12-14",
           "at": "2026-12-14T04:51:44Z",
           "run": "2026-12-14-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://ec.europa.eu/newsroom/dae/redirection/document/118119",
+          "content_type": "/",
+          "sha256": "d879f9b54c6068aa",
+          "bytes": 1050925
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:37Z",
+          "run": "2026-12-21-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -4316,18 +4316,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:57Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "0fc27c462d85a419",
-          "bytes": 66591
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:35Z",
           "run": "2026-11-23-weekly",
@@ -4374,6 +4362,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "1f608778eaf4cf30",
           "bytes": 69062
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:40Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://digital-strategy.ec.europa.eu/en/policies/code-practice-ai-generated-content",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "31f5d835a2a94c14",
+          "bytes": 69080
         }
       ],
       "passages": [
@@ -4575,18 +4575,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:59Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202605/P020260511309265804880.pdf",
-          "content_type": "application/pdf",
-          "sha256": "be569073f90700e1",
-          "bytes": 566088
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:36Z",
           "run": "2026-11-23-weekly",
@@ -4633,6 +4621,18 @@
           "content_type": "application/pdf",
           "sha256": "be569073f90700e1",
           "bytes": 566088
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:41Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202605/P020260511309265804880.pdf",
+          "content_type": "application/pdf",
+          "sha256": "be569073f90700e1",
+          "bytes": 566088
         }
       ],
       "passages": [
@@ -4665,18 +4665,6 @@
         "published": "2025-05-13"
       },
       "fetches": [
-        {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:52:08Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202505/P020250513550316685290.pdf",
-          "content_type": "application/pdf",
-          "sha256": "d21df610ee4cc775",
-          "bytes": 537609
-        },
         {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:48Z",
@@ -4724,6 +4712,18 @@
           "content_type": "application/pdf",
           "sha256": "d21df610ee4cc775",
           "bytes": 537609
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:50Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "http://www.npc.gov.cn/npc/c2/c30834/202505/P020250513550316685290.pdf",
+          "content_type": "application/pdf",
+          "sha256": "d21df610ee4cc775",
+          "bytes": 537609
         }
       ],
       "passages": [
@@ -4751,18 +4751,6 @@
         "published": "2026-05"
       },
       "fetches": [
-        {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:52:16Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.gov.cn/zhengce/content/202605/content_7068345.htm",
-          "content_type": "text/html",
-          "sha256": "65d04b38730337d3",
-          "bytes": 51825
-        },
         {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:54Z",
@@ -4803,6 +4791,18 @@
           "date": "2026-12-14",
           "at": "2026-12-14T04:52:02Z",
           "run": "2026-12-14-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.gov.cn/zhengce/content/202605/content_7068345.htm",
+          "content_type": "text/html",
+          "sha256": "65d04b38730337d3",
+          "bytes": 51825
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:57Z",
+          "run": "2026-12-21-weekly",
           "via": "curl",
           "status": "ok",
           "http": 200,
@@ -8559,18 +8559,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:54Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "94fe5dcbd4c46445",
-          "bytes": 62721
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:34Z",
           "run": "2026-11-23-weekly",
@@ -8617,6 +8605,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "d7bcbb120daf62f6",
           "bytes": 62336
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:39Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/questions-and-answers-code-practice-general-purpose-ai",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "7e65fa703b0c43bd",
+          "bytes": 62358
         }
       ],
       "passages": [
@@ -8684,18 +8684,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:57Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/signing-general-purpose-ai-code-practice",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "06d678ed6c5bccb3",
-          "bytes": 57485
-        },
-        {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:35Z",
           "run": "2026-11-23-weekly",
@@ -8742,6 +8730,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "72f043933a3c41e4",
           "bytes": 57092
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:39Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/signing-general-purpose-ai-code-practice",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "e56eec68e3001703",
+          "bytes": 57110
         }
       ],
       "passages": [
@@ -8766,18 +8766,6 @@
       "type": "primary",
       "dates": {},
       "fetches": [
-        {
-          "date": "2026-11-16",
-          "at": "2026-11-16T04:51:56Z",
-          "run": "2026-11-16-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
-          "content_type": "text/html; charset=UTF-8",
-          "sha256": "3088809f32ef03d1",
-          "bytes": 84383
-        },
         {
           "date": "2026-11-23",
           "at": "2026-11-23T04:51:35Z",
@@ -8825,6 +8813,18 @@
           "content_type": "text/html; charset=utf-8",
           "sha256": "ee01a48b031cefa0",
           "bytes": 84002
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T04:51:40Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/general-purpose-ai-models-ai-act-questions-answers",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "924a68e3059a182c",
+          "bytes": 84020
         }
       ],
       "passages": [
