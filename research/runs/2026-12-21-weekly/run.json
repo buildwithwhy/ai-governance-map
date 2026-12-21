@@ -8,6 +8,191 @@
     "entries": [],
     "note": null
   },
-  "discovery": [],
+  "discovery": [
+    {
+      "area": "B1 national (US federal, EU, UK, China, Korea, Japan, Singapore, Australia), since 2026-12-14",
+      "summary": "No new national instrument found. White House presidential actions since 9 Dec contain no AI order; GPAI Code page unchanged since 7 Dec; no CAC, MSIT or UK frontier-AI instrument found by search; Australia still has no bill for its announced frontier AI standards.",
+      "queries": [
+        "AI executive order December 2026 White House artificial intelligence",
+        "EU AI Act December 2026 Commission guidelines general-purpose AI AI Office news",
+        "China Cyberspace Administration artificial intelligence regulation December 2026 measures released",
+        "Korea MSIT AI Basic Act enforcement December 2026 notice high-impact AI guidelines",
+        "UK AI bill frontier December 2026 DSIT announcement",
+        "Australia AI safety regulator frontier AI bill introduced December 2026"
+      ],
+      "limits": "Japan and Singapore were not searched separately this run. Federal Register API term query returned no results (possible query issue), so the White House actions list was used instead. China and Korea checks rest on search results only (no new primary lead). aph.gov.au bills register refused (403).",
+      "candidates": [
+        {
+          "name": "US: new AI presidential action since 9 Dec 2026",
+          "result": "screened out",
+          "reason": "Presidential actions list (latest 15 Dec) shows no AI order.",
+          "sources": [
+            "S-0016"
+          ]
+        },
+        {
+          "name": "EU GPAI Code: signatory changes",
+          "result": "screened out",
+          "reason": "Code page still last updated 7 Dec 2026; no new signatory or revised Code.",
+          "sources": [
+            "S-0003"
+          ]
+        },
+        {
+          "name": "Australia: frontier AI standards legislation (PM remarks 14 Dec 2026 that it will be legislated in 2027)",
+          "result": "lead — source inaccessible",
+          "reason": "Only press reports of the Miami press-conference remarks; PM media list shows the transcript exists but no bill or exposure draft; bills register refused. Re-check in 2027.",
+          "sources": [
+            "S-0456"
+          ]
+        },
+        {
+          "name": "China: new CAC AI measures (Dec 2026)",
+          "result": "screened out",
+          "reason": "Search found nothing after the Apr 2026 anthropomorphic-AI measures and TC260 Framework 3.0 (P-0197).",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B2 US states (Colorado, New York, California, Texas, others), since 2026-12-14",
+      "summary": "Colorado AG filed the final ADMT and Chatbot Safety Rules on 9 Dec 2026; xAI dismissed its suit against Colorado on 18 Dec 2026 (proposed). NY RAISE registration page refused this run.",
+      "queries": [
+        "Colorado attorney general automated decision-making technology rules SB 26-189 rulemaking December 2026",
+        "New York RAISE Act frontier developer registration January 1 2027 DFS"
+      ],
+      "limits": "dfs.ny.gov served a Cloudflare challenge (403) this run; no other-state frontier statutes searched beyond the RAISE query.",
+      "candidates": [
+        {
+          "name": "Colorado ADMT & Chatbot Safety Act Rules (4 CCR 904-6): adopted 19 Nov, AG opinion and SoS filing 9 Dec 2026",
+          "result": "update to existing entry",
+          "reason": "Rules become final 20 days after publication in the Colorado Register (exact date not shown). The map does not describe the rules, so nothing is wrong; consider a co-aia timing note once the effective date is published. Note the 27 Apr court order tied any xAI PI motion to final rulemaking.",
+          "sources": [
+            "S-0164"
+          ]
+        },
+        {
+          "name": "X.AI LLC v. Weiser: xAI notice of dismissal without prejudice (18 Dec 2026)",
+          "result": "proposed",
+          "reason": "Makes 'xAI suing Colorado' outdated and completes the preemption EO's litigation story.",
+          "proposal": "P-0214",
+          "sources": [
+            "S-0455",
+            "S-0163"
+          ]
+        },
+        {
+          "name": "NY RAISE registrations due 1 Jan 2027",
+          "result": "lead — source inaccessible",
+          "reason": "DFS Frontier Developers page refused (Cloudflare); no registration list expected before 1 Jan 2027 (P-0043 revisit).",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B3 multilateral and industry bodies, since 2026-12-14",
+      "summary": "No new AISR publication (home page still lists the Feb 2026 report newest); FMF committee convening Accord signatories already in P-0195/P-0187; CoE ratifications not checkable (coe.int blocked) and the OJ still shows not in force; Geneva 2027 summit already on the map.",
+      "queries": [
+        "International AI Safety Report key update December 2026",
+        "Council of Europe Framework Convention artificial intelligence ratification December 2026",
+        "Frontier Model Forum December 2026",
+        "AI summit 2027 host announcement December 2026 AI Impact Summit successor"
+      ],
+      "limits": "coe.int blocked; OECD, UN Panel, WAICO, PAI, NAAIMES and Paris Declaration not searched separately this run (PAI pages re-fetched for the item check showed no new frontier mechanism).",
+      "candidates": [
+        {
+          "name": "International AI Safety Report: new key update",
+          "result": "screened out",
+          "reason": "Home page lists the 3 Feb 2026 Report as newest.",
+          "sources": [
+            "S-0118"
+          ]
+        },
+        {
+          "name": "FMF technical committee for White House Accord signatories",
+          "result": "update to existing entry",
+          "reason": "Already in pending P-0195 (and P-0187 for the Accord).",
+          "sources": [
+            "S-0360"
+          ]
+        },
+        {
+          "name": "CoE AI Convention ratifications",
+          "result": "lead — source inaccessible",
+          "reason": "Treaty Office chart behind Cloudflare; OJ L 2026/1081 still says not yet in force. P-0161 v2 stands.",
+          "sources": [
+            "S-0140"
+          ]
+        },
+        {
+          "name": "Geneva AI Summit 2027 (21–22 Jun 2027)",
+          "result": "screened out",
+          "reason": "Already described in ai-summits.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B4 labs (Anthropic, OpenAI, Google DeepMind, Meta, xAI/SpaceXSI), since 2026-12-14",
+      "summary": "No new framework version at any lab. Anthropic posted excerpts of an internal adversarial review (2 Dec); Dec 10 Risk Report updates already in P-0211. xAI dropped its Colorado suit (proposed).",
+      "queries": [
+        "OpenAI Preparedness Framework update December 2026",
+        "Google DeepMind Frontier Safety Framework new version December 2026",
+        "xAI SpaceX risk management framework update December 2026"
+      ],
+      "limits": "openai.com and x.ai pages not fetched this run; OpenAI checked via the unchanged v2 PDF and search only.",
+      "candidates": [
+        {
+          "name": "Anthropic: AST adversarial review excerpts of the Aug 2026 Risk Report (2 Dec 2026)",
+          "result": "screened out",
+          "reason": "Publication of internal review excerpts; no change to the RSP, thresholds or governance bodies. RSP still v3.4.",
+          "sources": [
+            "S-0005"
+          ]
+        },
+        {
+          "name": "Anthropic Dec 10 Risk Report updates",
+          "result": "update to existing entry",
+          "reason": "Already in pending P-0211.",
+          "sources": [
+            "S-0005"
+          ]
+        },
+        {
+          "name": "Google DeepMind FSF newer version",
+          "result": "screened out",
+          "reason": "Frontier-safety page still lists v3.1 (17 Apr 2026) as newest.",
+          "sources": [
+            "S-0302"
+          ]
+        },
+        {
+          "name": "OpenAI Preparedness Framework rewrite",
+          "result": "screened out",
+          "reason": "No new version found; v2 PDF unchanged; Aug/Nov 2026 changes in P-0204/P-0203.",
+          "sources": [
+            "S-0095"
+          ]
+        },
+        {
+          "name": "Meta framework v2.1",
+          "result": "update to existing entry",
+          "reason": "Already in pending P-0149.",
+          "sources": [
+            "S-0107"
+          ]
+        },
+        {
+          "name": "xAI/SpaceXSI: Colorado suit dismissed",
+          "result": "proposed",
+          "reason": "xai-rmf desc says 'xAI suing Colorado'.",
+          "proposal": "P-0214",
+          "sources": [
+            "S-0455"
+          ]
+        }
+      ]
+    }
+  ],
   "usage": null
 }

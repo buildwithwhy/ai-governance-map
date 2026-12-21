@@ -1,5 +1,5 @@
 {
-  "next": 455,
+  "next": 457,
   "sources": {
     "S-0001": {
       "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
@@ -662,6 +662,18 @@
           "locator": "Signatories list (searched)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] Today's list names 22 providers (AI Studio Delta to WRITER), the same set as on 6 Nov apart from shortened names (Mistral, Reflection); Meta does not appear and the page gives no reason for any absence.",
           "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0003#30",
+          "locator": "Footer",
+          "text": "Last update 7 December 2026",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0003#31",
+          "locator": "Signatories of the code of practice",
+          "text": "Signatories of the code of practice Some signatories may not appear immediately",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -1005,6 +1017,18 @@
           "locator": "Version list (searched)",
           "text": "[Observation, not a quotation] [Observation, not a quotation] The newest version listed is still 3.4 (effective July 8, 2026); nine versions from 1.0 to 3.4 are listed. Entries added since the 2026-11-06 check: 2 Dec 2026 (excerpts of the Alignment Stress-Testing Team's review of the Aug 2026 Risk Report) and 10 Dec 2026 (two updates to the Aug 2026 Risk Report: Alignment Risk Update and AI R&D Risk Update). No new RSP version, LTBT or governance change is logged.",
           "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0005#38",
+          "locator": "Updates, December 2, 2026",
+          "text": "We’ve published excerpts from our Alignment Stress-Testing Team’s (AST) adversarial review of the August 2026 Risk Report",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0005#39",
+          "locator": "Page header",
+          "text": "Last updated Dec 10, 2026",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -1722,8 +1746,8 @@
     },
     "S-0016": {
       "url": "https://www.whitehouse.gov/presidential-actions/",
-      "title": null,
-      "publisher": null,
+      "title": "Presidential Actions",
+      "publisher": "The White House",
       "type": "primary",
       "dates": {},
       "fetches": [
@@ -1746,9 +1770,28 @@
           "content_type": "text/html; charset=UTF-8",
           "sha256": "9e8f3d7650853901",
           "bytes": 263904
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:10:05Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.whitehouse.gov/presidential-actions/",
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "4c055dcd1a2a0388",
+          "bytes": 294374
         }
       ],
-      "passages": []
+      "passages": [
+        {
+          "id": "S-0016#1",
+          "locator": "Latest actions list",
+          "text": "Establishing the National Compact to Defeat Violent Crime",
+          "retrieved": "2026-12-21"
+        }
+      ]
     },
     "S-0017": {
       "url": "https://www.lewissilkin.com/insights/2026/07/27/the-digital-omnibus-on-ai-enters-into-force-today-102nedo",
@@ -12094,6 +12137,12 @@
           "locator": "Annual Report listing, 3 February 2026",
           "text": "The second International AI Safety Report, published in February 2026, is the next iteration of the comprehensive review",
           "retrieved": "2026-11-09"
+        },
+        {
+          "id": "S-0118#5",
+          "locator": "Publications list (newest first)",
+          "text": "3 February 2026 — Annual Report International AI Safety Report 2026",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -17427,6 +17476,18 @@
           "locator": "ECF No. 24",
           "text": "xAI shall submit a motion for preliminary injunction and, if necessary, file an amended complaint, within 28 days after final adoption of rulemaking implementing SB24-205 or any legislation that may replace or amend SB24-205.",
           "retrieved": "2026-10-10"
+        },
+        {
+          "id": "S-0163#3",
+          "locator": "Docket entry 31 (18 Dec 2026)",
+          "text": "NOTICE OF DISMISSAL WITHOUT PREJUDICE by Plaintiff X. AI LLC",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0163#4",
+          "locator": "Docket entry 30 (10 Dec 2026)",
+          "text": "this action is randomly reassigned to Chief Judge Regina M. Rodriguez",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -17556,6 +17617,24 @@
           "locator": "Rulemaking",
           "text": "On November 19, 2026, the Department adopted the ADMT & Chatbot Safety Act Rules (docx). As the final step in the rulemaking process, the Department has requested a formal opinion on the adopted rules from the Attorney General",
           "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0164#11",
+          "locator": "Rulemaking",
+          "text": "On November 19, 2026, the Department adopted the ADMT & Chatbot Safety Act Rules",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0164#12",
+          "locator": "Rulemaking",
+          "text": "the rules will become final twenty days after publication",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0164#13",
+          "locator": "Rulemaking",
+          "text": "On December 9, 2026, the Department received an Attorney General Rule Opinion and filed the final ADMT and Chatbot Safety Rules with the Secretary of State.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -25120,6 +25199,12 @@
           "locator": "Sec. 8(a)",
           "text": "a legislative recommendation establishing a uniform Federal policy framework for AI that preempts State AI laws that conflict with the policy set forth in this order",
           "retrieved": "2026-12-07"
+        },
+        {
+          "id": "S-0239#22",
+          "locator": "Whole text (searched, 2026-12-21)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] Searched the order for 'California', 'New York', 'SB 53', 'RAISE' and 'frontier': none occurs; Colorado's law is the only state law named (Sec. 1).",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -29228,6 +29313,12 @@
           "locator": "Whole release (searched)",
           "text": "[Observation, not a quotation] Searched the release for 'Executive Order' and '14179': neither occurs. The release attributes the change to the President's direction and gives no executive order as its basis.",
           "retrieved": "2026-11-06"
+        },
+        {
+          "id": "S-0279#3",
+          "locator": "Whole release (searched, 2026-12-21)",
+          "text": "[Observation, not a quotation] [Observation, not a quotation] Searched the release for 'Executive Order' and '14179': neither occurs; the change is attributed to the President's direction.",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -30569,18 +30660,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T04:54:26Z",
-          "run": "2026-11-23-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288781&chrClsCd=010202&urlMode=lsInfoP&efYd=20260820&ancYnChk=0",
-          "content_type": "text/html;charset=UTF-8",
-          "sha256": "f487438bba961969",
-          "bytes": 187529
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T04:54:52Z",
           "run": "2026-11-30-weekly",
@@ -30615,6 +30694,18 @@
           "via": "curl",
           "status": "error",
           "error": "curl: (35) Recv failure: Connection reset by peer"
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:09:41Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.law.go.kr/LSW/lsInfoR.do?lsiSeq=288781&chrClsCd=010202&urlMode=lsInfoP&efYd=20260820&ancYnChk=0",
+          "content_type": "text/html;charset=UTF-8",
+          "sha256": "132fc9e9232cb2d7",
+          "bytes": 188232
         }
       ],
       "passages": [
@@ -31378,6 +31469,12 @@
           "locator": "Model evaluations and safeguards",
           "text": "Gemini 4 Argon View Frontier Safety Framework report Gemini 3.7 Flash View Frontier Safety Framework report Gemini 3 Pro",
           "retrieved": "2026-12-14"
+        },
+        {
+          "id": "S-0302#8",
+          "locator": "Frontier Safety Framework versions",
+          "text": "Version 3.1 (17 Apr 2026) Read now Version 3.0 (22 Sep 2025)",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -35732,6 +35829,18 @@
           "content_type": "text/html; charset=UTF-8",
           "sha256": "d8d408d3099d8835",
           "bytes": 59794
+        },
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:10:03Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.frontiermodelforum.org/updates/",
+          "content_type": "text/html; charset=UTF-8",
+          "sha256": "9974cbeda6e10143",
+          "bytes": 53784
         }
       ],
       "passages": [
@@ -35758,6 +35867,12 @@
           "locator": "Latest update, quote from Anthropic",
           "text": "Anthropic is pleased to support the work of the FMF to develop a practical, evidence-based framework to manage jailbreak risk.",
           "retrieved": "2026-11-16"
+        },
+        {
+          "id": "S-0360#5",
+          "locator": "Latest update (top of page)",
+          "text": "has established a Committee to convene the signatories of the White House Accord on Super Intelligence and Joint Commitment on Frontier Responsibilities",
+          "retrieved": "2026-12-21"
         }
       ]
     },
@@ -41097,6 +41212,78 @@
           "locator": "Latest item",
           "text": "Frontier Model Forum Establishes Technical Committee to Advance White House Voluntary Commitments",
           "retrieved": "2026-12-14"
+        }
+      ]
+    },
+    "S-0455": {
+      "url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.31.0.pdf",
+      "title": "X.AI LLC v. Weiser, No. 1:26-cv-01515-RMR-CYC (D. Colo.), ECF No. 31: Notice of Dismissal Without Prejudice (RECAP copy)",
+      "publisher": "US District Court for the District of Colorado (filing by X.AI LLC), via CourtListener RECAP",
+      "type": "primary",
+      "dates": {
+        "published": "2026-12-18"
+      },
+      "fetches": [
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:10:03Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.31.0.pdf",
+          "content_type": "application/pdf",
+          "sha256": "0e2497da20752ee8",
+          "bytes": 111874
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0455#1",
+          "locator": "p. 1, caption",
+          "text": "X.AI LLC, Plaintiff, and UNITED STATES OF AMERICA, Plaintiff-Intervenor, v. PHIL WEISER, COLORADO ATTORNEY GENERAL, Defendant.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0455#2",
+          "locator": "p. 1, body",
+          "text": "Pursuant to Federal Rule of Civil Procedure 41(a)(1)(A)(i), Plaintiff X.AI LLC hereby notifies the Court and parties that it dismisses the above-captioned action without prejudice.",
+          "retrieved": "2026-12-21"
+        },
+        {
+          "id": "S-0455#3",
+          "locator": "p. 2, signature block",
+          "text": "Dated: December 18, 2026",
+          "retrieved": "2026-12-21"
+        }
+      ]
+    },
+    "S-0456": {
+      "url": "https://www.pm.gov.au/media",
+      "title": "Prime Minister of Australia: Media",
+      "publisher": "Prime Minister of Australia",
+      "type": "primary",
+      "dates": {},
+      "fetches": [
+        {
+          "date": "2026-12-21",
+          "at": "2026-12-21T05:10:04Z",
+          "run": "2026-12-21-weekly",
+          "via": "curl",
+          "status": "ok",
+          "http": 200,
+          "final_url": "https://www.pm.gov.au/media",
+          "content_type": "text/html; charset=utf-8",
+          "sha256": "62e2ca034fe0c2ce",
+          "bytes": 37573
+        }
+      ],
+      "passages": [
+        {
+          "id": "S-0456#1",
+          "locator": "Media list",
+          "text": "Press conference - Miami, USA Monday 14 December 2026 Speech, Transcript",
+          "retrieved": "2026-12-21"
         }
       ]
     }

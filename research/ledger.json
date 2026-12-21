@@ -1,5 +1,5 @@
 {
-  "next": 214,
+  "next": 215,
   "proposals": [
     {
       "id": "P-0001",
@@ -24258,6 +24258,140 @@
         "status": "verified",
         "missing": [],
         "updated": "2026-12-14"
+      }
+    },
+    {
+      "id": "P-0214",
+      "fingerprint": "0253af1294f3",
+      "targets": [
+        "entry:us-preempt:desc",
+        "entry:xai-rmf:desc",
+        "entry:xai-rmf:cov:acct"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-21T05:10:44Z",
+          "run": "2026-12-21-weekly",
+          "author": "claude",
+          "title": "xAI voluntarily dismissed its suit against Colorado on Dec 18, 2026: update the preemption EO desc and the xAI entry",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "us-preempt",
+              "field": "desc",
+              "from": "EO 14365 (Dec 11 2025). DOJ AI Litigation Task Force (set up Jan 9, 2026) to challenge state AI laws. DOJ moved to intervene in xAI v. Colorado on Apr 24, 2026, on equal-protection grounds.",
+              "to": "EO 14365 (Dec 11 2025). DOJ AI Litigation Task Force (set up Jan 9, 2026) to challenge state AI laws. DOJ moved to intervene in xAI v. Colorado on Apr 24, 2026, on equal-protection grounds; xAI dismissed its suit without prejudice on Dec 18, 2026."
+            },
+            {
+              "op": "set_field",
+              "entity": "xai-rmf",
+              "field": "desc",
+              "from": "Draft Feb 2025; final Risk Management Framework Aug 2025, renamed Frontier AI Framework Dec 2025; current edition effective 30 Jun 2026. Thinner than peers. xAI suing Colorado over AI Act.",
+              "to": "Draft Feb 2025; final Risk Management Framework Aug 2025, renamed Frontier AI Framework Dec 2025; current edition effective 30 Jun 2026. Thinner than peers. xAI sued Colorado over its AI Act (Apr 2026) and dismissed the suit without prejudice on Dec 18, 2026."
+            },
+            {
+              "op": "set_cov",
+              "entity": "xai-rmf",
+              "cat": "acct",
+              "from": "Limited external accountability; internal review processes. xAI's litigation against Colorado SB 24-205 makes it the most visible lab opponent of state-level AI regulation.",
+              "to": "Limited external accountability; internal review processes. xAI's suit against Colorado SB 24-205 (dismissed without prejudice Dec 18, 2026) made it the most visible lab opponent of state-level AI regulation."
+            }
+          ],
+          "why": "The map describes xAI as currently 'suing Colorado'; xAI ended that suit on Dec 18, 2026, so the present-tense claim is now wrong and the preemption entry's litigation story stops before its end.",
+          "rationale": "xAI's own filing (ECF No. 31, 18 Dec 2026) dismisses the action without prejudice under FRCP 41(a)(1)(A)(i) (xai-notice#p2, #p3); the docket shows the entry (xai-docket#d31). The DOJ release still dates the intervention to 24 Apr 2026 (doj-xai). Wording says only what the notice says: xAI dismissed its suit; it does not claim the whole case, including the United States' intervenor claims, is closed.",
+          "evidence": [
+            {
+              "source": "S-0455",
+              "passage": "S-0455#2",
+              "stance": "supports",
+              "supports": "xAI dismisses the action without prejudice"
+            },
+            {
+              "source": "S-0455",
+              "passage": "S-0455#3",
+              "stance": "supports",
+              "supports": "Dated 18 Dec 2026"
+            },
+            {
+              "source": "S-0455",
+              "passage": "S-0455#1",
+              "stance": "supports",
+              "supports": "United States is Plaintiff-Intervenor in the case"
+            },
+            {
+              "source": "S-0163",
+              "passage": "S-0163#3",
+              "stance": "supports",
+              "supports": "Docket entry 31: notice of dismissal by xAI"
+            }
+          ],
+          "uncertainty": "The notice is filed by xAI only; the caption still lists the United States as Plaintiff-Intervenor (xai-notice#p1) and the docket shows no closing order yet, so whether the intervenor's claims continue is not shown. 'Without prejudice' allows a refiled suit, e.g. after Colorado's ADMT rules take effect (the 27 Apr order tied a PI motion to final rulemaking, xai-docket). P-0151 options also rewrite xai-rmf desc: whichever is applied second needs its 'from' rebased.",
+          "confidence": "high",
+          "question": null,
+          "knock_on_notes": {
+            "edge:us-preempt|co-aia": "checked, still accurate (historical: DOJ intervened 24 Apr 2026)",
+            "entry:co-aia:context": "checked, still accurate (past tense: xAI litigation, DOJ intervention, April 27 court stay)",
+            "text:layer-3:tooltip": "checked, still accurate ('DOJ intervened in xAI's suit')",
+            "entry:us-preempt:context": "checked, no mention of the suit"
+          },
+          "unverified_carryover": [
+            "Thinner than peers.",
+            "Limited external accountability; internal review processes.",
+            "made it the most visible lab opponent of state-level AI regulation"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "entry:us-frontier-access-eo:context",
+            "entry:us-frontier-act:context",
+            "entry:co-aia:context",
+            "entry:co-aia:cov:mit",
+            "entry:ny-raise:context",
+            "entry:us-ftc:context",
+            "edge:us-eo14179|us-preempt",
+            "edge:us-action|us-preempt",
+            "edge:us-preempt|ca-sb53",
+            "edge:us-preempt|co-aia",
+            "edge:us-preempt|ny-raise",
+            "edge:us-ftc|us-preempt",
+            "edge:us-frontier-act|us-preempt",
+            "gap:acct",
+            "faq:which-ai-laws-are-binding-with-penalties",
+            "text:layer-3:tooltip",
+            "text:footer-sources",
+            "entry:ca-sb53:cov:thresh",
+            "entry:gpai-cop:desc",
+            "entry:caisi:context",
+            "entry:caisi:cov:eval",
+            "entry:cais:context",
+            "edge:seoul-commit|xai-rmf",
+            "edge:gpai-cop|xai-rmf",
+            "faq:which-ai-labs-have-published-frontier-safety-fra"
+          ],
+          "hash": "d72ce8ea7adc"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "linked": [
+          "P-0151",
+          "P-0150"
+        ],
+        "updated": "2026-12-21"
       }
     }
   ]
