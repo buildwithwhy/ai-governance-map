@@ -98,14 +98,6 @@
       "fetches": [
         {
           "date": "2026-11-30",
-          "at": "2026-11-30T05:20:58Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-30 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
-          "date": "2026-11-30",
           "at": "2026-11-30T05:27:09Z",
           "run": "2026-11-30-weekly",
           "via": "browser",
@@ -142,6 +134,16 @@
           "status": "ok",
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "e1c4090f8fdfd7aa",
+          "bytes": 1585853
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:49Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "df8876ea2127f9f7",
           "bytes": 1585853
         }
       ],
@@ -3606,16 +3608,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:20:58Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
-          "sha256": "d265d3739ba432a8",
-          "bytes": 365419
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:01:30Z",
           "run": "2026-12-07-weekly",
@@ -3654,6 +3646,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "f6b5ff72e94e3b95",
           "bytes": 365420
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "d63f327e8d35fbb1",
+          "bytes": 365418
         }
       ],
       "passages": [
@@ -4989,16 +4991,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:07Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "b5de6036f150c5d7",
-          "bytes": 74030
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:58Z",
           "run": "2026-11-30-weekly",
@@ -5037,6 +5029,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "b5de6036f150c5d7",
           "bytes": 74030
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "e2cef807acb9c2b1",
+          "bytes": 74095
         }
       ],
       "passages": [
@@ -5186,14 +5188,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:07Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-23 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:58Z",
           "run": "2026-11-30-weekly",
@@ -5230,6 +5224,16 @@
           "via": "browser",
           "status": "ok",
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
+          "sha256": "cb7831cb0a6e0070",
+          "bytes": 33970
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
           "sha256": "cb7831cb0a6e0070",
           "bytes": 33970
         }
@@ -9576,16 +9580,6 @@
       "fetches": [
         {
           "date": "2026-11-30",
-          "at": "2026-11-30T05:03:31Z",
-          "run": "2026-11-30-weekly",
-          "via": "curl -sSL -A 'Mozilla/5.0', 2026-11-30 (plain HTML served; openai.com intermittently serves a Cloudflare challenge to repeat fetches)",
-          "status": "ok",
-          "note": "copy saved by a research subagent",
-          "sha256": "e44f737264a458f9",
-          "bytes": 334126
-        },
-        {
-          "date": "2026-11-30",
           "at": "2026-11-30T05:20:59Z",
           "run": "2026-11-30-weekly",
           "via": "browser",
@@ -9623,6 +9617,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "251ce6e6b0867b0a",
           "bytes": 308357
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "d2620ed8dae8dd3c",
+          "bytes": 314165
         }
       ],
       "passages": [
@@ -9662,14 +9666,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:08Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-23 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:59Z",
           "run": "2026-11-30-weekly",
@@ -9700,6 +9696,14 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "error",
+          "note": "not retrieved on 2026-12-28 (bot challenge, HTTP 5xx/403, or TLS chain)"
         }
       ],
       "passages": [
@@ -10060,14 +10064,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:08Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-23 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:59Z",
           "run": "2026-11-30-weekly",
@@ -10098,6 +10094,14 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "error",
+          "note": "not retrieved on 2026-12-28 (bot challenge, HTTP 5xx/403, or TLS chain)"
         }
       ],
       "passages": [
@@ -11347,16 +11351,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:08Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "e1248ea2fb030b9c",
-          "bytes": 164343
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:59Z",
           "run": "2026-11-30-weekly",
@@ -11395,6 +11389,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "4103f0fa6f28bb73",
           "bytes": 438513
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "d5d18c1913a9e548",
+          "bytes": 209397
         }
       ],
       "passages": [
@@ -14247,16 +14251,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:20:59Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
-          "sha256": "13a13414a3f57754",
-          "bytes": 81612
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:01:27Z",
           "run": "2026-12-07-weekly",
@@ -14294,6 +14288,16 @@
           "status": "ok",
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "e855db8351aa292d",
+          "bytes": 82135
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "70e71e7e3fb4f0cb",
           "bytes": 82135
         }
       ],
@@ -14489,16 +14493,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:20:59Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
-          "sha256": "d5fd041d10fee16d",
-          "bytes": 82195
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:01:27Z",
           "run": "2026-12-07-weekly",
@@ -14535,6 +14529,16 @@
           "via": "browser",
           "status": "ok",
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
+          "sha256": "a532899fb8813bf4",
+          "bytes": 82195
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
           "sha256": "a532899fb8813bf4",
           "bytes": 82195
         }
@@ -14874,14 +14878,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:07Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-23 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:59Z",
           "run": "2026-11-30-weekly",
@@ -14918,6 +14914,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "c1c5688457714c3c",
           "bytes": 187190
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "92be05895ab62f88",
+          "bytes": 185825
         }
       ],
       "passages": [
@@ -16215,14 +16221,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:20:58Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-30 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:01:30Z",
           "run": "2026-12-07-weekly",
@@ -16259,6 +16257,16 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "c1c745741321ecc0",
+          "bytes": 133449
         }
       ],
       "passages": [
@@ -16906,16 +16914,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:27:10Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30 (second pass after the first pass stopped early)",
-          "sha256": "74d5e025fb82fb19",
-          "bytes": 123412
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:02:04Z",
           "run": "2026-12-07-weekly",
@@ -16956,6 +16954,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "60085241eedaf9e3",
           "bytes": 125913
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "e2399ebedd75d171",
+          "bytes": 126406
         }
       ],
       "passages": [
@@ -17361,16 +17369,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:27:10Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30 (second pass after the first pass stopped early)",
-          "sha256": "ab96d663b4555793",
-          "bytes": 116288
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:02:05Z",
           "run": "2026-12-07-weekly",
@@ -17411,6 +17409,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "54273ba713bec95c",
           "bytes": 120320
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "695f5830ad676112",
+          "bytes": 120813
         }
       ],
       "passages": [
@@ -18151,16 +18159,6 @@
       "fetches": [
         {
           "date": "2026-12-07",
-          "at": "2026-12-07T05:02:07Z",
-          "run": "2026-12-07-weekly",
-          "via": "curl with --cacert completing the chain with the Sectigo intermediate fetched from the certificate's AIA URL (ilga.gov omits its intermediate certificate)",
-          "status": "ok",
-          "note": "copy saved by a research subagent",
-          "sha256": "f10cd7d854d5a6e1",
-          "bytes": 219503
-        },
-        {
-          "date": "2026-12-07",
           "at": "2026-12-07T05:02:36Z",
           "run": "2026-12-07-weekly",
           "via": "browser",
@@ -18192,6 +18190,14 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "error",
+          "note": "not retrieved on 2026-12-28 (bot challenge, HTTP 5xx/403, or TLS chain)"
         }
       ],
       "passages": [
@@ -19625,16 +19631,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:20:58Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
-          "sha256": "6e3ae89c0a70788f",
-          "bytes": 53313
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:02:36Z",
           "run": "2026-12-07-weekly",
@@ -19671,6 +19667,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "957eb8bba836a89d",
           "bytes": 53312
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "214008279cf9dcb9",
+          "bytes": 53314
         }
       ],
       "passages": [
@@ -19736,16 +19742,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:20:58Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-30",
-          "sha256": "331850e103205a41",
-          "bytes": 1318739
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:01:28Z",
           "run": "2026-12-07-weekly",
@@ -19784,6 +19780,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "22e8d674bb0dd446",
           "bytes": 1318740
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "c0ef1c4de83acde6",
+          "bytes": 1318739
         }
       ],
       "passages": [
@@ -27077,16 +27083,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:09Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "d216c3add5bab56e",
-          "bytes": 195551
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:27:10Z",
           "run": "2026-11-30-weekly",
@@ -27125,6 +27121,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "824a381fd0e7c2e1",
           "bytes": 196007
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "529c4a8fe88dc493",
+          "bytes": 196005
         }
       ],
       "passages": [
@@ -27352,16 +27358,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:09Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "a72a5999305525ca",
-          "bytes": 436299
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:27:11Z",
           "run": "2026-11-30-weekly",
@@ -27400,6 +27396,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "d87993ee1833ebe1",
           "bytes": 457873
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "26f8da24d916ca0e",
+          "bytes": 461811
         }
       ],
       "passages": [
@@ -29602,16 +29608,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:09Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "d1ae649b1e70270d",
-          "bytes": 90450
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:27:11Z",
           "run": "2026-11-30-weekly",
@@ -29646,6 +29642,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "14d2490d22e8b4fd",
           "bytes": 89322
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "d5b9f0c99acc242e",
+          "bytes": 89958
         }
       ],
       "passages": [
@@ -30464,18 +30470,6 @@
       "fetches": [
         {
           "date": "2026-11-30",
-          "at": "2026-11-30T05:07:24Z",
-          "run": "2026-11-30-weekly",
-          "via": "curl",
-          "status": "ok",
-          "http": 200,
-          "final_url": "https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm",
-          "content_type": "text/html; charset=utf-8",
-          "sha256": "7fae988c064dde72",
-          "bytes": 29431
-        },
-        {
-          "date": "2026-11-30",
           "at": "2026-11-30T05:20:58Z",
           "run": "2026-11-30-weekly",
           "via": "browser",
@@ -30512,6 +30506,16 @@
           "status": "ok",
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "0999eb60c0371e9d",
+          "bytes": 32572
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "088007596f7b4ab2",
           "bytes": 32572
         }
       ],
@@ -30843,14 +30847,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:07Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-23 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:58Z",
           "run": "2026-11-30-weekly",
@@ -30883,6 +30879,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "ae8e960028b150fb",
           "bytes": 145894
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "6e3ce96ca6d7ce5b",
+          "bytes": 147475
         }
       ],
       "passages": [
@@ -33291,14 +33297,6 @@
       "fetches": [
         {
           "date": "2026-11-30",
-          "at": "2026-11-30T05:20:59Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-30 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
-          "date": "2026-11-30",
           "at": "2026-11-30T05:27:10Z",
           "run": "2026-11-30-weekly",
           "via": "browser",
@@ -33336,6 +33334,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "52c5789764733f08",
           "bytes": 305330
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "562fa40dd0c738fb",
+          "bytes": 308478
         }
       ],
       "passages": [
@@ -33366,16 +33374,6 @@
       "type": "primary",
       "dates": {},
       "fetches": [
-        {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:08Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "272bb55d4e68b1f9",
-          "bytes": 275738
-        },
         {
           "date": "2026-11-30",
           "at": "2026-11-30T05:27:10Z",
@@ -33413,6 +33411,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "c98ab854e35b6676",
           "bytes": 272075
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "fa12491824f92b70",
+          "bytes": 274954
         }
       ],
       "passages": [
@@ -34988,16 +34996,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:09Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "3f5505f40a8a885f",
-          "bytes": 339449
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:27:10Z",
           "run": "2026-11-30-weekly",
@@ -35034,6 +35032,16 @@
           "via": "browser",
           "status": "ok",
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
+          "sha256": "3f5505f40a8a885f",
+          "bytes": 339449
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
           "sha256": "3f5505f40a8a885f",
           "bytes": 339449
         }
@@ -35184,16 +35192,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:09Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "787c80a714809802",
-          "bytes": 43602
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:27:11Z",
           "run": "2026-11-30-weekly",
@@ -35232,6 +35230,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "2631fef23260dd12",
           "bytes": 43602
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "b93bca314723a153",
+          "bytes": 43604
         }
       ],
       "passages": [
@@ -35481,16 +35489,6 @@
       "fetches": [
         {
           "date": "2026-12-07",
-          "at": "2026-12-07T05:02:08Z",
-          "run": "2026-12-07-weekly",
-          "via": "curl with --cacert completing the chain with the Sectigo intermediate from the certificate's AIA URL",
-          "status": "ok",
-          "note": "copy saved by a research subagent",
-          "sha256": "d6e6e67a52bf4589",
-          "bytes": 181339
-        },
-        {
-          "date": "2026-12-07",
           "at": "2026-12-07T05:02:38Z",
           "run": "2026-12-07-weekly",
           "via": "browser",
@@ -35522,6 +35520,14 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "error",
+          "note": "not retrieved on 2026-12-28 (bot challenge, HTTP 5xx/403, or TLS chain)"
         }
       ],
       "passages": [
@@ -36439,14 +36445,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-30",
-          "at": "2026-11-30T05:27:10Z",
-          "run": "2026-11-30-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-30, second pass (bot challenge, HTTP 5xx/403, or empty response)"
-        },
-        {
           "date": "2026-12-07",
           "at": "2026-12-07T05:02:07Z",
           "run": "2026-12-07-weekly",
@@ -36479,6 +36477,14 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "error",
+          "note": "not retrieved on 2026-12-28 (bot challenge, HTTP 5xx/403, or TLS chain)"
         }
       ],
       "passages": [
@@ -37996,16 +38002,6 @@
       },
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:07Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "ok",
-          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-11-23",
-          "sha256": "46fbd09ec2d68374",
-          "bytes": 1113918
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:20:59Z",
           "run": "2026-11-30-weekly",
@@ -38044,6 +38040,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "4a6398675de1e002",
           "bytes": 1147122
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:50Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "9a8a0308c6e6f969",
+          "bytes": 1147120
         }
       ],
       "passages": [
@@ -38152,14 +38158,6 @@
       "dates": {},
       "fetches": [
         {
-          "date": "2026-11-23",
-          "at": "2026-11-23T05:04:08Z",
-          "run": "2026-11-23-weekly",
-          "via": "browser",
-          "status": "error",
-          "note": "not retrieved on 2026-11-23 (bot challenge, HTTP 5xx/403, or TLS chain)"
-        },
-        {
           "date": "2026-11-30",
           "at": "2026-11-30T05:27:10Z",
           "run": "2026-11-30-weekly",
@@ -38190,6 +38188,14 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "error",
+          "note": "not retrieved on 2026-12-28 (bot challenge, HTTP 5xx/403, or TLS chain)"
         }
       ],
       "passages": [
@@ -41302,6 +41308,14 @@
           "via": "browser",
           "status": "error",
           "note": "not retrieved on 2026-12-21 (bot challenge, HTTP 5xx/403, or TLS chain)"
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "error",
+          "note": "not retrieved on 2026-12-28 (bot challenge, HTTP 5xx/403, or TLS chain)"
         }
       ],
       "passages": [
@@ -41526,6 +41540,16 @@
           "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-21",
           "sha256": "5243be39222271f0",
           "bytes": 879503
+        },
+        {
+          "date": "2026-12-28",
+          "at": "2026-12-28T04:59:51Z",
+          "run": "2026-12-28-weekly",
+          "via": "browser",
+          "status": "ok",
+          "note": "headless Chromium (Playwright) via session proxy, weekly re-fetch 2026-12-28",
+          "sha256": "04be2bc7ba38f972",
+          "bytes": 879502
         }
       ],
       "passages": [
