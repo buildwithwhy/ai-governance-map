@@ -1,0 +1,367 @@
+{
+  "id": "2026-12-21-weekly",
+  "label": "Weekly audit 2026-12-21",
+  "partial": true,
+  "started_at": "2026-12-21T04:51:19Z",
+  "finished_at": "2026-12-21T05:12:12Z",
+  "scope": {
+    "entries": [],
+    "note": null
+  },
+  "discovery": [
+    {
+      "area": "B1 national (US federal, EU, UK, China, Korea, Japan, Singapore, Australia), since 2026-12-14",
+      "summary": "No new national instrument found. White House presidential actions since 9 Dec contain no AI order; GPAI Code page unchanged since 7 Dec; no CAC, MSIT or UK frontier-AI instrument found by search; Australia still has no bill for its announced frontier AI standards.",
+      "queries": [
+        "AI executive order December 2026 White House artificial intelligence",
+        "EU AI Act December 2026 Commission guidelines general-purpose AI AI Office news",
+        "China Cyberspace Administration artificial intelligence regulation December 2026 measures released",
+        "Korea MSIT AI Basic Act enforcement December 2026 notice high-impact AI guidelines",
+        "UK AI bill frontier December 2026 DSIT announcement",
+        "Australia AI safety regulator frontier AI bill introduced December 2026"
+      ],
+      "limits": "Japan and Singapore were not searched separately this run. Federal Register API term query returned no results (possible query issue), so the White House actions list was used instead. China and Korea checks rest on search results only (no new primary lead). aph.gov.au bills register refused (403).",
+      "candidates": [
+        {
+          "name": "US: new AI presidential action since 9 Dec 2026",
+          "result": "screened out",
+          "reason": "Presidential actions list (latest 15 Dec) shows no AI order.",
+          "sources": [
+            "S-0016"
+          ]
+        },
+        {
+          "name": "EU GPAI Code: signatory changes",
+          "result": "screened out",
+          "reason": "Code page still last updated 7 Dec 2026; no new signatory or revised Code.",
+          "sources": [
+            "S-0003"
+          ]
+        },
+        {
+          "name": "Australia: frontier AI standards legislation (PM remarks 14 Dec 2026 that it will be legislated in 2027)",
+          "result": "lead — source inaccessible",
+          "reason": "Only press reports of the Miami press-conference remarks; PM media list shows the transcript exists but no bill or exposure draft; bills register refused. Re-check in 2027.",
+          "sources": [
+            "S-0456"
+          ]
+        },
+        {
+          "name": "China: new CAC AI measures (Dec 2026)",
+          "result": "screened out",
+          "reason": "Search found nothing after the Apr 2026 anthropomorphic-AI measures and TC260 Framework 3.0 (P-0197).",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B2 US states (Colorado, New York, California, Texas, others), since 2026-12-14",
+      "summary": "Colorado AG filed the final ADMT and Chatbot Safety Rules on 9 Dec 2026; xAI dismissed its suit against Colorado on 18 Dec 2026 (proposed). NY RAISE registration page refused this run.",
+      "queries": [
+        "Colorado attorney general automated decision-making technology rules SB 26-189 rulemaking December 2026",
+        "New York RAISE Act frontier developer registration January 1 2027 DFS"
+      ],
+      "limits": "dfs.ny.gov served a Cloudflare challenge (403) this run; no other-state frontier statutes searched beyond the RAISE query.",
+      "candidates": [
+        {
+          "name": "Colorado ADMT & Chatbot Safety Act Rules (4 CCR 904-6): adopted 19 Nov, AG opinion and SoS filing 9 Dec 2026",
+          "result": "update to existing entry",
+          "reason": "Rules become final 20 days after publication in the Colorado Register (exact date not shown). The map does not describe the rules, so nothing is wrong; consider a co-aia timing note once the effective date is published. Note the 27 Apr court order tied any xAI PI motion to final rulemaking.",
+          "sources": [
+            "S-0164"
+          ]
+        },
+        {
+          "name": "X.AI LLC v. Weiser: xAI notice of dismissal without prejudice (18 Dec 2026)",
+          "result": "proposed",
+          "reason": "Makes 'xAI suing Colorado' outdated and completes the preemption EO's litigation story.",
+          "proposal": "P-0214",
+          "sources": [
+            "S-0455",
+            "S-0163"
+          ]
+        },
+        {
+          "name": "NY RAISE registrations due 1 Jan 2027",
+          "result": "lead — source inaccessible",
+          "reason": "DFS Frontier Developers page refused (Cloudflare); no registration list expected before 1 Jan 2027 (P-0043 revisit).",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B3 multilateral and industry bodies, since 2026-12-14",
+      "summary": "No new AISR publication (home page still lists the Feb 2026 report newest); FMF committee convening Accord signatories already in P-0195/P-0187; CoE ratifications not checkable (coe.int blocked) and the OJ still shows not in force; Geneva 2027 summit already on the map.",
+      "queries": [
+        "International AI Safety Report key update December 2026",
+        "Council of Europe Framework Convention artificial intelligence ratification December 2026",
+        "Frontier Model Forum December 2026",
+        "AI summit 2027 host announcement December 2026 AI Impact Summit successor"
+      ],
+      "limits": "coe.int blocked; OECD, UN Panel, WAICO, PAI, NAAIMES and Paris Declaration not searched separately this run (PAI pages re-fetched for the item check showed no new frontier mechanism).",
+      "candidates": [
+        {
+          "name": "International AI Safety Report: new key update",
+          "result": "screened out",
+          "reason": "Home page lists the 3 Feb 2026 Report as newest.",
+          "sources": [
+            "S-0118"
+          ]
+        },
+        {
+          "name": "FMF technical committee for White House Accord signatories",
+          "result": "update to existing entry",
+          "reason": "Already in pending P-0195 (and P-0187 for the Accord).",
+          "sources": [
+            "S-0360"
+          ]
+        },
+        {
+          "name": "CoE AI Convention ratifications",
+          "result": "lead — source inaccessible",
+          "reason": "Treaty Office chart behind Cloudflare; OJ L 2026/1081 still says not yet in force. P-0161 v2 stands.",
+          "sources": [
+            "S-0140"
+          ]
+        },
+        {
+          "name": "Geneva AI Summit 2027 (21–22 Jun 2027)",
+          "result": "screened out",
+          "reason": "Already described in ai-summits.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B4 labs (Anthropic, OpenAI, Google DeepMind, Meta, xAI/SpaceXSI), since 2026-12-14",
+      "summary": "No new framework version at any lab. Anthropic posted excerpts of an internal adversarial review (2 Dec); Dec 10 Risk Report updates already in P-0211. xAI dropped its Colorado suit (proposed).",
+      "queries": [
+        "OpenAI Preparedness Framework update December 2026",
+        "Google DeepMind Frontier Safety Framework new version December 2026",
+        "xAI SpaceX risk management framework update December 2026"
+      ],
+      "limits": "openai.com and x.ai pages not fetched this run; OpenAI checked via the unchanged v2 PDF and search only.",
+      "candidates": [
+        {
+          "name": "Anthropic: AST adversarial review excerpts of the Aug 2026 Risk Report (2 Dec 2026)",
+          "result": "screened out",
+          "reason": "Publication of internal review excerpts; no change to the RSP, thresholds or governance bodies. RSP still v3.4.",
+          "sources": [
+            "S-0005"
+          ]
+        },
+        {
+          "name": "Anthropic Dec 10 Risk Report updates",
+          "result": "update to existing entry",
+          "reason": "Already in pending P-0211.",
+          "sources": [
+            "S-0005"
+          ]
+        },
+        {
+          "name": "Google DeepMind FSF newer version",
+          "result": "screened out",
+          "reason": "Frontier-safety page still lists v3.1 (17 Apr 2026) as newest.",
+          "sources": [
+            "S-0302"
+          ]
+        },
+        {
+          "name": "OpenAI Preparedness Framework rewrite",
+          "result": "screened out",
+          "reason": "No new version found; v2 PDF unchanged; Aug/Nov 2026 changes in P-0204/P-0203.",
+          "sources": [
+            "S-0095"
+          ]
+        },
+        {
+          "name": "Meta framework v2.1",
+          "result": "update to existing entry",
+          "reason": "Already in pending P-0149.",
+          "sources": [
+            "S-0107"
+          ]
+        },
+        {
+          "name": "xAI/SpaceXSI: Colorado suit dismissed",
+          "result": "proposed",
+          "reason": "xai-rmf desc says 'xAI suing Colorado'.",
+          "proposal": "P-0214",
+          "sources": [
+            "S-0455"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B3 sector and general regulators (uk-ico, us-ftc, au-esafety, co-doi, imda, jp-sectors) since 2026-12-14",
+      "summary": "One significant change: Australia's Online Safety Amendment (Digital Duty of Care) Act 2026 (assented 2 Dec 2026) raised penalties from 3 Dec 2026 and, from 2 Dec 2027, replaces industry codes and standards with a digital duty of care that covers AI-generation services; drafted as an update to au-esafety (esafety-ddoc). ICO and FTC leads could not be opened.",
+      "queries": [
+        "legislation.gov.au Online Safety Act 2021 versions (C2021A00076/latest/versions)",
+        "WebSearch: eSafety Commissioner AI December 2026",
+        "WebSearch: ICO AI automated decision-making code of practice December 2026",
+        "WebSearch: FTC artificial intelligence enforcement action December 2026",
+        "Federal Register API: agency=federal-trade-commission, publication_date>=2026-12-01",
+        "Federal Register API: FTC + 'artificial intelligence' since 2026-07-01",
+        "Federal Register API: term 'Operation AI Comply'"
+      ],
+      "limits": "esafety.gov.au, industry.gov.au, ico.org.uk and ftc.gov refused automated requests (stream reset / 403 / 404); WebSearch snippets were used only as leads.",
+      "candidates": [
+        {
+          "name": "Online Safety Amendment (Digital Duty of Care) Act 2026 (Australia)",
+          "result": "update to existing entry",
+          "reason": "Amends the Act eSafety enforces: higher penalties in force 3 Dec 2026; digital duty of care covering AI-generation services and repeal of codes/standards from 2 Dec 2027. Handled inside au-esafety rather than as a new entry, since the map has no separate Online Safety Act entry.",
+          "proposal": "P-0215",
+          "sources": [
+            "S-0459",
+            "S-0458"
+          ]
+        },
+        {
+          "name": "eSafety transparency report on AI-generated and livestreamed CSAM (15 Dec 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "Reported in search results; esafety.gov.au refused the connection. A transparency report, not a new rule.",
+          "sources": []
+        },
+        {
+          "name": "Acting eSafety Commissioner from 16 Jan 2027",
+          "result": "lead — source inaccessible",
+          "reason": "Leadership change seen only in search snippets; not material to the entry text.",
+          "sources": []
+        },
+        {
+          "name": "ICO final guidance on automated decision-making (reported 9 Dec 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "Reported by a law firm only; ico.org.uk refuses automated clients. Bears on pending P-0193 (statutory AI/ADM code), whose timeline it may update.",
+          "sources": [
+            "S-0247"
+          ]
+        },
+        {
+          "name": "FTC AI enforcement since 14 Dec 2026",
+          "result": "screened out",
+          "reason": "No FTC AI document in the Federal Register since 1 Dec 2026; the July proposed policy statement has not been finalised in the Register.",
+          "sources": [
+            "S-0238"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B3 AI safety institutes and offices; standards (NIST, CAISI/CAISSI)",
+      "summary": "No new institute verified. NIST's SI RMF 2.0 draft is covered by P-0213. CAISSI's draft SP 2400-801 (24 Nov 2026) predates the slice. An Australian AI Safety Institute appears in search results but its source could not be opened.",
+      "queries": [
+        "NIST AI RMF page",
+        "NIST CAISI page (redirects to /caissi)",
+        "Federal Register API: agency=national-institute-of-standards-and-technology, publication_date>=2026-12-14",
+        "WebSearch: AI Safety Institute new established December 2026",
+        "INESIA, NAAIMES, IndiaAI, J-AISI pages"
+      ],
+      "limits": "industry.gov.au refused the connection.",
+      "candidates": [
+        {
+          "name": "NIST SI RMF 2.0 draft (9 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "Already pending as P-0213; page re-checked.",
+          "sources": [
+            "S-0182"
+          ]
+        },
+        {
+          "name": "NIST RFI: Forensic Practices in Deepfake Detection (17 Dec 2026)",
+          "result": "screened out",
+          "reason": "A request for information on forensic deepfake detection; not a frontier-model governance mechanism.",
+          "sources": [
+            "S-0461"
+          ]
+        },
+        {
+          "name": "CAISSI draft NIST SP 2400-801, Practices for Evaluating SI-Driven Uplift (comments to 22 Feb 2027)",
+          "result": "update to existing entry",
+          "reason": "Draft guidance announced 24 Nov 2026, before this slice; belongs to the caisi entry (other group), noted for its owner.",
+          "sources": [
+            "S-0040"
+          ]
+        },
+        {
+          "name": "Australian AI Safety Institute",
+          "result": "lead — source inaccessible",
+          "reason": "Search results say Australia set up an AISI under the Department of Industry, Science and Resources; industry.gov.au refused the connection. If confirmed, it may belong in other-aisis.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B3 independent evaluators and NGOs (METR, Apollo, AVERI, CAIS, FSI)",
+      "summary": "New items since 14 Dec are research outputs (METR posts of 15–19 Dec, Apollo papers of 17 Dec, FSI Dec 2026 papers), not new mechanisms. Apollo's embedded evaluations with OpenAI are covered by pending P-0203.",
+      "queries": [
+        "metr.org home and blog",
+        "apolloresearch.ai home and research",
+        "averi.org home and our work",
+        "safe.ai about, research, FSI release",
+        "frontiersecurityinstitute.org all pages",
+        "WebSearch: Frontier Security Institute CAIS December 2026"
+      ],
+      "limits": "Search returned nothing on FSI's current CAIS status.",
+      "candidates": [
+        {
+          "name": "METR Hawk open-source evaluation platform post (17 Dec 2026)",
+          "result": "screened out",
+          "reason": "Tooling and research, not a governance mechanism.",
+          "sources": [
+            "S-0203"
+          ]
+        },
+        {
+          "name": "Apollo embedded evaluations programme with OpenAI",
+          "result": "update to existing entry",
+          "reason": "Covered by pending P-0203 (OpenAI Preparedness accountability).",
+          "sources": [
+            "S-0208"
+          ]
+        },
+        {
+          "name": "FSI research papers (Dec 2026)",
+          "result": "screened out",
+          "reason": "Research outputs.",
+          "sources": [
+            "S-0222"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B3 compute and export controls (Federal Register API since 2026-12-14)",
+      "summary": "No change to US controls on advanced AI chips or model weights since 14 Dec; the 15 Dec BIS interim final rule covers quantum and semiconductor-manufacturing items.",
+      "queries": [
+        "Federal Register API: agency=industry-and-security-bureau, publication_date>=2026-12-14",
+        "Federal Register API: term 'artificial intelligence', publication_date>=2026-12-14"
+      ],
+      "limits": "Only US Federal Register searched.",
+      "candidates": [
+        {
+          "name": "BIS IFR: Controls on Critical Quantum and Semiconductor Technologies (15 Dec 2026)",
+          "result": "screened out",
+          "reason": "Helium refrigeration, Cryo-ECAD, resonator cavities and backside power delivery: not advanced-AI chips or model weights.",
+          "sources": [
+            "S-0460"
+          ]
+        },
+        {
+          "name": "BIS Combined Space Reform rule (21 Dec 2026)",
+          "result": "screened out",
+          "reason": "Space items, not AI compute.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "usage": "about $19",
+  "highlights": [
+    "Coverage: 75 items checked, 69 against outside sources (34 no change, 13 changed — most already covered by pending proposals — 17 unresolved comparative claims, 5 inaccessible) and 6 internally. Rolling set: the 26 items still resting on 10 Oct (again unresolved or inaccessible) and 43 from the 6 Nov cohort (FSI, CAIS, METR, Apollo, AVERI, other AISIs, ICO, FTC, eSafety, IMDA, Japan sectors, NIST, Colorado DOI, AISR, summits, Seoul, preemption EO). 274 sources re-fetched (256 retrieved): no new material change in recorded evidence; Meta's v2 PDF, missing last week, is back, so that outage was temporary.",
+    "New: xAI filed a notice of voluntary dismissal of its suit against Colorado on 18 Dec 2026 (P-0214; the United States remains as plaintiff-intervenor). Australia's Online Safety Amendment (Digital Duty of Care) Act 2026 (assent 2 Dec) raised penalties from 3 Dec and, from 2 Dec 2027, replaces codes and standards with a digital duty of care that expressly covers AI-generated material (P-0215, linked to P-0174 and P-0188).",
+    "P-0154 (FSI) is back for your decision as v2: FSI's pages now keep all three leaders (Pelter's title updated) and the evaluation-wording change still holds. Two pairs of proposals edit the same text, so whichever you accept second will be re-drafted: P-0151 and P-0214 (xAI desc); P-0172 option (a) and P-0212 (EU AI Office accountability note).",
+    "Awaiting your decision in total: 67 proposals (44 corrections, 1 new entry, 22 questions with drafted options and a recommendation); none held. No answers have been saved on the page since 6 Nov, so nothing has been applied for eight runs.",
+    "Discovery since 14 Dec: Colorado's AG filed its final ADMT and Chatbot Safety Rules on 9 Dec (final 20 days after publication); no new framework versions, federal AI actions, AI-chip control changes or CoE ratifications; Australia's AI Standards bill still unpublished. Nothing was applied, so the map's content date stays 11 Oct 2026."
+  ]
+}

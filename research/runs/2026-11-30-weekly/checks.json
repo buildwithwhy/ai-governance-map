@@ -1,0 +1,1032 @@
+{
+  "entry:aisi-net:cov:eval": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0125",
+      "S-0124",
+      "S-0123"
+    ],
+    "proposals": [],
+    "note": "Re-read today: the Network was set up to build internationally recognised approaches to measuring and evaluating advanced AI (best practice A.1; GOV.UK), its first best-practice guidance was developed from members' work (A.1; AISI blog), and members will align on further best practices (AISI blog). That supports a shared evaluation methodology. The counterfactual second sentence is the note's rationale and is not separately checkable; the guidance covers automated evaluations only (pending P-0157 covers that for the elicitation note).",
+    "missing": null,
+    "hash": "e0e8e36df0b5"
+  },
+  "entry:aisi-net:cov:acct": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0123",
+      "S-0128",
+      "S-0127"
+    ],
+    "proposals": [],
+    "note": "Knowledge exchange on evaluation (GOV.UK para. 5), the EU AI Office's joint situational awareness and incident communication channels through NAAIMES (EC page), and the Seoul intent to share information about models and monitor safety incidents (para. 2.4) support an information-sharing channel. No source gives the Network an enforcement role.",
+    "missing": null,
+    "hash": "794cdf301c8b"
+  },
+  "edge:aisi-net|uk-aisi": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0123"
+    ],
+    "proposals": [],
+    "note": "GOV.UK: established Nov 2024 bringing together the UK among ten members; the UK is now Network Coordinator.",
+    "missing": null,
+    "hash": "182d0d435f5b"
+  },
+  "edge:aisi-net|caisi": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0126"
+    ],
+    "proposals": [],
+    "note": "NIST: the Network was founded by CAISI in Nov 2024, and CAISI's participation in the Network advances US technical practices.",
+    "missing": null,
+    "hash": "8cddfde18927"
+  },
+  "entry:coe-ai": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [
+      "S-0320"
+    ],
+    "proposals": [],
+    "note": "The treaty database (unchanged since 6 Nov) still shows no entry-into-force date and only two ratifications, so status 'proposed' and pow 3 stay consistent (ratification count in the desc is covered by pending P-0161). The map link on coe.int returned a Cloudflare 'Sorry, you have been blocked' page (HTTP 403) to curl; I did not try to get past it.",
+    "missing": "A retrieval of https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence to confirm the link still serves the Convention page.",
+    "hash": "e768293f8c6c"
+  },
+  "entry:coe-ai:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0140",
+      "S-0320"
+    ],
+    "proposals": [],
+    "note": "Convention text (OJ L 2026/1081): Art. 3(1)(a) full application to public authorities and (b) a softer duty to 'address risks and impacts' for private actors; Art. 16 risk identification, assessment, prevention and mitigation; Art. 14 remedies; Art. 26 independent oversight mechanisms; Art. 23 periodic consultation of the Parties. Treaty database: two ratifications (EU, Bosnia and Herzegovina) in two years and not in force, which fits 'ratification has slowed to a crawl' (a characterisation). The coverage set (acct, mit, update) still fits.",
+    "missing": null,
+    "hash": "404315679482"
+  },
+  "entry:coe-ai:cov:mit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0140",
+      "S-0320"
+    ],
+    "proposals": [],
+    "note": "Convention text (OJ L 2026/1081): Art. 3(1)(a) full application to public authorities and (b) a softer duty to 'address risks and impacts' for private actors; Art. 16 risk identification, assessment, prevention and mitigation; Art. 14 remedies; Art. 26 independent oversight mechanisms; Art. 23 periodic consultation of the Parties. Treaty database: two ratifications (EU, Bosnia and Herzegovina) in two years and not in force, which fits 'ratification has slowed to a crawl' (a characterisation). The coverage set (acct, mit, update) still fits.",
+    "missing": null,
+    "hash": "c4e971d90f7c"
+  },
+  "entry:coe-ai:cov:acct": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0140",
+      "S-0320"
+    ],
+    "proposals": [],
+    "note": "Convention text (OJ L 2026/1081): Art. 3(1)(a) full application to public authorities and (b) a softer duty to 'address risks and impacts' for private actors; Art. 16 risk identification, assessment, prevention and mitigation; Art. 14 remedies; Art. 26 independent oversight mechanisms; Art. 23 periodic consultation of the Parties. Treaty database: two ratifications (EU, Bosnia and Herzegovina) in two years and not in force, which fits 'ratification has slowed to a crawl' (a characterisation). The coverage set (acct, mit, update) still fits.",
+    "missing": null,
+    "hash": "dc81072ea9b3"
+  },
+  "entry:coe-ai:cov:update": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0140",
+      "S-0320"
+    ],
+    "proposals": [],
+    "note": "Convention text (OJ L 2026/1081): Art. 3(1)(a) full application to public authorities and (b) a softer duty to 'address risks and impacts' for private actors; Art. 16 risk identification, assessment, prevention and mitigation; Art. 14 remedies; Art. 26 independent oversight mechanisms; Art. 23 periodic consultation of the Parties. Treaty database: two ratifications (EU, Bosnia and Herzegovina) in two years and not in force, which fits 'ratification has slowed to a crawl' (a characterisation). The coverage set (acct, mit, update) still fits.",
+    "missing": null,
+    "hash": "1e6665fa2dde"
+  },
+  "edge:coe-ai|eu-aia": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0141"
+    ],
+    "proposals": [],
+    "note": "Council Decision (EU) 2026/1080 Art. 3: the Convention is implemented in the Union exclusively through Regulation (EU) 2024/1689.",
+    "missing": null,
+    "hash": "eefe6dae0f84"
+  },
+  "entry:unesco": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0142"
+    ],
+    "proposals": [],
+    "note": "The map link served the Recommendation page in this run's own 04:53 GMT re-fetch (copy saved); my later curl fetches got a bot challenge, which I did not try to pass. The page confirms adoption by 193 Member States in Nov 2021 (status active; a Recommendation, pow 1). Principle 5 (oversight, impact assessment, audit) and the areas of policy action support the acct and mit assignments. The acct note's monitoring claim is covered by pending P-0159.",
+    "missing": null,
+    "hash": "65494de7aeba"
+  },
+  "entry:unesco:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0142"
+    ],
+    "proposals": [],
+    "note": "The map link served the Recommendation page in this run's own 04:53 GMT re-fetch (copy saved); my later curl fetches got a bot challenge, which I did not try to pass. The page confirms adoption by 193 Member States in Nov 2021 (status active; a Recommendation, pow 1). Principle 5 (oversight, impact assessment, audit) and the areas of policy action support the acct and mit assignments. The acct note's monitoring claim is covered by pending P-0159.",
+    "missing": null,
+    "hash": "f2c1e9b2c10d"
+  },
+  "entry:hiroshima:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0137",
+      "S-0071",
+      "S-0074"
+    ],
+    "proposals": [],
+    "note": "Facts re-checked: Code actions 1 (identify, evaluate, mitigate risks across the lifecycle), 4 (incident sharing) and 7 (content authentication); reporting framework launched 7 Feb 2025; v2.0 launched 28 May 2026 at a Tech7 event on the margins of the G7 Digital and Tech Ministerial, SME focus, contributes to monitoring the Code; organisations invited to update reports annually; 50 organisations pledged; v2.0 responses from 31 companies published 2 Oct 2026. 'Uniquely structured' and the comparisons with Seoul and the GPAI Code are analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "3f95f5d2f102"
+  },
+  "entry:hiroshima:cov:eval": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0137",
+      "S-0071",
+      "S-0074"
+    ],
+    "proposals": [],
+    "note": "Facts re-checked: Code actions 1 (identify, evaluate, mitigate risks across the lifecycle), 4 (incident sharing) and 7 (content authentication); reporting framework launched 7 Feb 2025; v2.0 launched 28 May 2026 at a Tech7 event on the margins of the G7 Digital and Tech Ministerial, SME focus, contributes to monitoring the Code; organisations invited to update reports annually; 50 organisations pledged; v2.0 responses from 31 companies published 2 Oct 2026. 'Uniquely structured' and the comparisons with Seoul and the GPAI Code are analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "08916179ab8f"
+  },
+  "entry:hiroshima:cov:acct": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0137",
+      "S-0071",
+      "S-0074"
+    ],
+    "proposals": [],
+    "note": "Facts re-checked: Code actions 1 (identify, evaluate, mitigate risks across the lifecycle), 4 (incident sharing) and 7 (content authentication); reporting framework launched 7 Feb 2025; v2.0 launched 28 May 2026 at a Tech7 event on the margins of the G7 Digital and Tech Ministerial, SME focus, contributes to monitoring the Code; organisations invited to update reports annually; 50 organisations pledged; v2.0 responses from 31 companies published 2 Oct 2026. 'Uniquely structured' and the comparisons with Seoul and the GPAI Code are analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "e4477f8b3df0"
+  },
+  "edge:oecd|hiroshima": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0137"
+    ],
+    "proposals": [],
+    "note": "The Code is elaborated 'to build on the existing OECD AI Principles'.",
+    "missing": null,
+    "hash": "c9356409b3ea"
+  },
+  "entry:gpai-cop:cov:elicit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0044",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Facts re-checked in the Safety and Security chapter: state-of-the-art elicitation minimising under-elicitation and sandbagging (Appendix 3.2), red-teaming among example methods (Measure 3.2), independent external evaluations unless two exceptions apply (Appendix 3.5). The Commission's Code page now shows 'Last update 25 November 2026' (was 7 Oct); its signatory list (22 providers, xAI Safety and Security only, no Meta) and chapter links are unchanged. 'Among the strongest…' is a comparison.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "6005596bffc7"
+  },
+  "entry:pai:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0084",
+      "S-0085",
+      "S-0086"
+    ],
+    "proposals": [],
+    "note": "Facts re-checked: academic, civil society, industry and media membership; synthetic media framework; Guidance for Safe Foundation Model Deployment; the 2026 report on 13 organisations; labour and economy programme; journalism items. 'Most influential as a multistakeholder venue…' is analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "1e021166c52f"
+  },
+  "entry:prep": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0096",
+      "S-0095"
+    ],
+    "proposals": [],
+    "note": "The link served the 15 Apr 2025 v2 announcement by plain download today. v2 §3.2 covers new frontier models, frontier-advancing agentic systems, significant changes in deployment conditions and unexpectedly capable updates, and §3.3 requires Scalable Evaluations before deployment, supporting the timing note; all nine coverage categories still apply. No newer framework version found (discovery). OpenAI's Nov 2026 stage gates and embedded assessments sit outside the framework and are covered by pending P-0203 and P-0204.",
+    "missing": null,
+    "hash": "fd99d88a9840"
+  },
+  "entry:prep:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0096",
+      "S-0095"
+    ],
+    "proposals": [],
+    "note": "The link served the 15 Apr 2025 v2 announcement by plain download today. v2 §3.2 covers new frontier models, frontier-advancing agentic systems, significant changes in deployment conditions and unexpectedly capable updates, and §3.3 requires Scalable Evaluations before deployment, supporting the timing note; all nine coverage categories still apply. No newer framework version found (discovery). OpenAI's Nov 2026 stage gates and embedded assessments sit outside the framework and are covered by pending P-0203 and P-0204.",
+    "missing": null,
+    "hash": "0495c7c8cd4d"
+  },
+  "entry:prep:cov:timing": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0096",
+      "S-0095"
+    ],
+    "proposals": [],
+    "note": "The link served the 15 Apr 2025 v2 announcement by plain download today. v2 §3.2 covers new frontier models, frontier-advancing agentic systems, significant changes in deployment conditions and unexpectedly capable updates, and §3.3 requires Scalable Evaluations before deployment, supporting the timing note; all nine coverage categories still apply. No newer framework version found (discovery). OpenAI's Nov 2026 stage gates and embedded assessments sit outside the framework and are covered by pending P-0203 and P-0204.",
+    "missing": null,
+    "hash": "7300a0d890f2"
+  },
+  "entry:prep:cov:thresh": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0095"
+    ],
+    "proposals": [],
+    "note": "OpenAI facts verified: three Tracked Categories (§1), High and Critical thresholds, 'low' and 'medium' removed in v2. The contrast with Anthropic's ASLs is a comparison.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "980b5347f0e8"
+  },
+  "entry:fsf": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0103",
+      "S-0302",
+      "S-0102"
+    ],
+    "proposals": [],
+    "note": "Link is the Sep 2025 post, updated 17 Apr 2026 for v3.1; GDM's Frontier Safety page still lists v3.1 (17 Apr 2026) as newest. v3.1 §2.1.2 misuse mitigations (safety post-training, monitoring, account moderation, jailbreak detection, user verification; refusal rate as a residual-risk factor) and ML R&D/misalignment mitigations (limiting affordances, monitoring and escalation, auditing, alignment training) are applied to models reaching a T/CCL, which supports the mit note; all nine categories still apply. Gemini 4 Argon context is covered by pending P-0189.",
+    "missing": null,
+    "hash": "a09bce6c6aab"
+  },
+  "entry:fsf:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0103",
+      "S-0302",
+      "S-0102"
+    ],
+    "proposals": [],
+    "note": "Link is the Sep 2025 post, updated 17 Apr 2026 for v3.1; GDM's Frontier Safety page still lists v3.1 (17 Apr 2026) as newest. v3.1 §2.1.2 misuse mitigations (safety post-training, monitoring, account moderation, jailbreak detection, user verification; refusal rate as a residual-risk factor) and ML R&D/misalignment mitigations (limiting affordances, monitoring and escalation, auditing, alignment training) are applied to models reaching a T/CCL, which supports the mit note; all nine categories still apply. Gemini 4 Argon context is covered by pending P-0189.",
+    "missing": null,
+    "hash": "0495c7c8cd4d"
+  },
+  "entry:fsf:cov:mit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0103",
+      "S-0302",
+      "S-0102"
+    ],
+    "proposals": [],
+    "note": "Link is the Sep 2025 post, updated 17 Apr 2026 for v3.1; GDM's Frontier Safety page still lists v3.1 (17 Apr 2026) as newest. v3.1 §2.1.2 misuse mitigations (safety post-training, monitoring, account moderation, jailbreak detection, user verification; refusal rate as a residual-risk factor) and ML R&D/misalignment mitigations (limiting affordances, monitoring and escalation, auditing, alignment training) are applied to models reaching a T/CCL, which supports the mit note; all nine categories still apply. Gemini 4 Argon context is covered by pending P-0189.",
+    "missing": null,
+    "hash": "c1cff29dd6f6"
+  },
+  "entry:meta-faif": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0305"
+    ],
+    "proposals": [
+      "P-0149"
+    ],
+    "note": "v2.1 (2 Oct 2026, Meta Superintelligence Scaling Framework) supersedes the v2 PDF the map names and links; pending P-0149 covers name, link and version history.",
+    "missing": null,
+    "hash": "43f9e2664f37"
+  },
+  "entry:meta-faif:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0305",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Compared with v2.1 (the comparison missing on 6 Nov): same three domains and thresholds; Table 1 Critical 'Develop With Mitigations' and High 'Deploy With Mitigations', both requiring mitigations validated to moderate-or-lower, and development only if catastrophic risks are within acceptable levels; change log records the v2 'Stop' to 'Develop with Mitigations' change; preparedness report per closed or open release with elicitation, methodology and evaluator-access details; same triggers plus preliminary assessments before controlled deployments; mitigations before deployment (high) or further development (critical); external experts in threat modelling. Elicitation: v2.1 drops v2's 'maximum elicitation in mind' sentence but keeps an upper-bound elicitation strategy and accounting for scaffolding and tooling, so the note's substance holds. The GPAI Code sentence rests on Meta's absence from today's signatory list (page gives no reason). All nine categories still apply.",
+    "missing": null,
+    "hash": "725307a767a7"
+  },
+  "entry:meta-faif:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0305",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Compared with v2.1 (the comparison missing on 6 Nov): same three domains and thresholds; Table 1 Critical 'Develop With Mitigations' and High 'Deploy With Mitigations', both requiring mitigations validated to moderate-or-lower, and development only if catastrophic risks are within acceptable levels; change log records the v2 'Stop' to 'Develop with Mitigations' change; preparedness report per closed or open release with elicitation, methodology and evaluator-access details; same triggers plus preliminary assessments before controlled deployments; mitigations before deployment (high) or further development (critical); external experts in threat modelling. Elicitation: v2.1 drops v2's 'maximum elicitation in mind' sentence but keeps an upper-bound elicitation strategy and accounting for scaffolding and tooling, so the note's substance holds. The GPAI Code sentence rests on Meta's absence from today's signatory list (page gives no reason). All nine categories still apply.",
+    "missing": null,
+    "hash": "0495c7c8cd4d"
+  },
+  "entry:meta-faif:cov:eval": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0305",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Compared with v2.1 (the comparison missing on 6 Nov): same three domains and thresholds; Table 1 Critical 'Develop With Mitigations' and High 'Deploy With Mitigations', both requiring mitigations validated to moderate-or-lower, and development only if catastrophic risks are within acceptable levels; change log records the v2 'Stop' to 'Develop with Mitigations' change; preparedness report per closed or open release with elicitation, methodology and evaluator-access details; same triggers plus preliminary assessments before controlled deployments; mitigations before deployment (high) or further development (critical); external experts in threat modelling. Elicitation: v2.1 drops v2's 'maximum elicitation in mind' sentence but keeps an upper-bound elicitation strategy and accounting for scaffolding and tooling, so the note's substance holds. The GPAI Code sentence rests on Meta's absence from today's signatory list (page gives no reason). All nine categories still apply.",
+    "missing": null,
+    "hash": "516c09510f8d"
+  },
+  "entry:meta-faif:cov:elicit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0305",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Compared with v2.1 (the comparison missing on 6 Nov): same three domains and thresholds; Table 1 Critical 'Develop With Mitigations' and High 'Deploy With Mitigations', both requiring mitigations validated to moderate-or-lower, and development only if catastrophic risks are within acceptable levels; change log records the v2 'Stop' to 'Develop with Mitigations' change; preparedness report per closed or open release with elicitation, methodology and evaluator-access details; same triggers plus preliminary assessments before controlled deployments; mitigations before deployment (high) or further development (critical); external experts in threat modelling. Elicitation: v2.1 drops v2's 'maximum elicitation in mind' sentence but keeps an upper-bound elicitation strategy and accounting for scaffolding and tooling, so the note's substance holds. The GPAI Code sentence rests on Meta's absence from today's signatory list (page gives no reason). All nine categories still apply.",
+    "missing": null,
+    "hash": "945fa730dd7d"
+  },
+  "entry:meta-faif:cov:timing": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0305",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Compared with v2.1 (the comparison missing on 6 Nov): same three domains and thresholds; Table 1 Critical 'Develop With Mitigations' and High 'Deploy With Mitigations', both requiring mitigations validated to moderate-or-lower, and development only if catastrophic risks are within acceptable levels; change log records the v2 'Stop' to 'Develop with Mitigations' change; preparedness report per closed or open release with elicitation, methodology and evaluator-access details; same triggers plus preliminary assessments before controlled deployments; mitigations before deployment (high) or further development (critical); external experts in threat modelling. Elicitation: v2.1 drops v2's 'maximum elicitation in mind' sentence but keeps an upper-bound elicitation strategy and accounting for scaffolding and tooling, so the note's substance holds. The GPAI Code sentence rests on Meta's absence from today's signatory list (page gives no reason). All nine categories still apply.",
+    "missing": null,
+    "hash": "1cb6ca154044"
+  },
+  "entry:meta-faif:cov:mit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0305",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Compared with v2.1 (the comparison missing on 6 Nov): same three domains and thresholds; Table 1 Critical 'Develop With Mitigations' and High 'Deploy With Mitigations', both requiring mitigations validated to moderate-or-lower, and development only if catastrophic risks are within acceptable levels; change log records the v2 'Stop' to 'Develop with Mitigations' change; preparedness report per closed or open release with elicitation, methodology and evaluator-access details; same triggers plus preliminary assessments before controlled deployments; mitigations before deployment (high) or further development (critical); external experts in threat modelling. Elicitation: v2.1 drops v2's 'maximum elicitation in mind' sentence but keeps an upper-bound elicitation strategy and accounting for scaffolding and tooling, so the note's substance holds. The GPAI Code sentence rests on Meta's absence from today's signatory list (page gives no reason). All nine categories still apply.",
+    "missing": null,
+    "hash": "3111180668c5"
+  },
+  "entry:meta-faif:cov:halt": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0305",
+      "S-0003"
+    ],
+    "proposals": [],
+    "note": "Compared with v2.1 (the comparison missing on 6 Nov): same three domains and thresholds; Table 1 Critical 'Develop With Mitigations' and High 'Deploy With Mitigations', both requiring mitigations validated to moderate-or-lower, and development only if catastrophic risks are within acceptable levels; change log records the v2 'Stop' to 'Develop with Mitigations' change; preparedness report per closed or open release with elicitation, methodology and evaluator-access details; same triggers plus preliminary assessments before controlled deployments; mitigations before deployment (high) or further development (critical); external experts in threat modelling. Elicitation: v2.1 drops v2's 'maximum elicitation in mind' sentence but keeps an upper-bound elicitation strategy and accounting for scaffolding and tooling, so the note's substance holds. The GPAI Code sentence rests on Meta's absence from today's signatory list (page gives no reason). All nine categories still apply.",
+    "missing": null,
+    "hash": "87d78c15bebc"
+  },
+  "entry:meta-faif:cov:thresh": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0305"
+    ],
+    "proposals": [],
+    "note": "Meta facts verified against v2.1 (critical, high, moderate or lower; 'substantially contribute' standard; chemical and biological, cyber, loss of control). 'Coarser than Anthropic's ASLs or OpenAI's matrix' is a comparison.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "64d8ebe470d5"
+  },
+  "entry:xai-rmf:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0307"
+    ],
+    "proposals": [],
+    "note": "The 30 Jun 2026 edition (re-hosted copy; the old PDF URL now returns 404, but the map links x.ai/safety) still covers all nine categories: domains and acceptance criteria (§2.3), evaluations incl. red-teaming (§2), yearly assessment plus triggers (§2), Security Goal (§2.4), acceptance before proceeding and temporary shutdown (§2.3, §3), governance (§4), periodic review (§1). Pending P-0150/P-0151 cover security and the SpaceX naming.",
+    "missing": null,
+    "hash": "0495c7c8cd4d"
+  },
+  "entry:eu-aia:cov:timing": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0434"
+    ],
+    "proposals": [],
+    "note": "Factual core re-checked in the OJ text: post-market monitoring is a high-risk provider duty (Art 72(1)); exclusive Commission/AI Office supervision of GPAI (Art 88(1)); pre-market registration (Art 49(1)). 'The first regulation to formally split the lifecycle this way' is comparative.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "99e7c3721f44"
+  },
+  "entry:eu-aia:cov:mit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0434"
+    ],
+    "proposals": [],
+    "note": "Factual core re-checked: prohibited practices (Art 5(1)); FRIA (Art 27(1)); registration (Art 49(1)); copyright policy (Art 53(1)(c)); machine-readable marking (Art 50(2)); systemic-risk duties (Art 55). Application dates as amended by the Omnibus not re-checked here. 'The most comprehensive deployment-mitigation regime in any binding instrument' is comparative.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "ac8028526a61"
+  },
+  "entry:cn-genai:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0290"
+    ],
+    "proposals": [],
+    "note": "Measures re-checked: Art. 17 assessment and algorithm filing limited to services with public-opinion or mobilisation capacity; Art. 7 lawful data; Art. 20 measures against non-compliant offshore services. Enforcement cases not re-fetched (verified 23 Nov). The closing judgement on industrial policy versus fines is analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "a390342495cb"
+  },
+  "entry:kr-ai:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0426",
+      "S-0427"
+    ],
+    "proposals": [],
+    "note": "Factual core re-checked: Art. 32 high-compute duties (Decree Art. 24: all criteria required), Art. 34 risk management measures, results to MSIT (Art. 32(2)), fine cap KRW 30M (Art. 43). 'Deliberately low … mirroring Japan … contrasting with the EU' is comparative.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "e46b2ed960c7"
+  },
+  "entry:kr-ai:cov:eval": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0426",
+      "S-0427"
+    ],
+    "proposals": [
+      "P-0209"
+    ],
+    "note": "Arts. 32 and 34 and the Decree name safety, trustworthiness and explanation; 'fairness' is not an evaluation dimension in them. Raised as a question; the closing comparison with the EU stays unverified carryover.",
+    "missing": null,
+    "hash": "4ed113b4c0e4"
+  },
+  "entry:ca-sb53:cov:thresh": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0150"
+    ],
+    "proposals": [],
+    "note": "Two tiers re-verified in the chaptered text (§22757.11(i)–(j); transparency report §22757.12(c) and incident reporting §22757.13(c) on frontier developers). The statute names no developers.",
+    "missing": "An official list or filings showing which developers meet both thresholds (Cal OES or AG publish none); Anthropic's own SB 53 framework confirms only Anthropic.",
+    "hash": "ec2f4b19f72b"
+  },
+  "entry:uk-aisi": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0193",
+      "S-0195",
+      "S-0196",
+      "S-0194"
+    ],
+    "proposals": [],
+    "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
+    "missing": null,
+    "hash": "60e9c68357e5"
+  },
+  "entry:uk-aisi:desc": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0193",
+      "S-0195",
+      "S-0196",
+      "S-0194"
+    ],
+    "proposals": [],
+    "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
+    "missing": null,
+    "hash": "5e4ca85e44f8"
+  },
+  "entry:uk-aisi:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0193",
+      "S-0195",
+      "S-0196",
+      "S-0194"
+    ],
+    "proposals": [],
+    "note": "Link live; AISI is a research organisation within DSIT (pow 2 advisory, active). Renamed 14 Feb 2025; Trends Report covers more than 30 frontier systems. Coverage set fits: pre-release testing (eval, timing), jailbreak red-teaming and sandbagging work (elicit). The rename's stated focus is handled by pending P-0192 (context).",
+    "missing": null,
+    "hash": "3631c26630b2"
+  },
+  "entry:other-aisis": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0123"
+    ],
+    "proposals": [],
+    "note": "Link live: the GOV.UK Network release lists Australia, Canada, EU, France, Japan, Kenya, Korea, Singapore, UK and US; jur mu fits the multi-country entry; pow 2 and active consistent.",
+    "missing": null,
+    "hash": "d2f4709cb60c"
+  },
+  "entry:other-aisis:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "changed",
+    "scope": "external",
+    "sources": [
+      "S-0123"
+    ],
+    "proposals": [
+      "P-0173"
+    ],
+    "note": "The 'timing' assignment rests on pre-deployment arrangements no inspected source documents; pending P-0173 raises removing the timing note, which would change this coverage set. elicit and eval not contradicted.",
+    "missing": null,
+    "hash": "3631c26630b2"
+  },
+  "entry:averi": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0210",
+      "S-0214",
+      "S-0212"
+    ],
+    "proposals": [],
+    "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
+    "missing": null,
+    "hash": "0d60b8384fb3"
+  },
+  "entry:averi:desc": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0210",
+      "S-0214",
+      "S-0212"
+    ],
+    "proposals": [],
+    "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
+    "missing": null,
+    "hash": "98d4bbcbd51e"
+  },
+  "entry:averi:cov": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0210",
+      "S-0214",
+      "S-0212"
+    ],
+    "proposals": [],
+    "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
+    "missing": null,
+    "hash": "cd02e5419308"
+  },
+  "edge:averi|metr": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0210",
+      "S-0214",
+      "S-0212"
+    ],
+    "proposals": [],
+    "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
+    "missing": null,
+    "hash": "edbee1b15bb3"
+  },
+  "edge:averi|apollo": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0210",
+      "S-0214",
+      "S-0212"
+    ],
+    "proposals": [],
+    "note": "Link live; 501(c)(3) non-profit (pow 1, jur co); launch report dated 15 Jan 2026 by Miles Brundage, Executive Director and formerly OpenAI policy research lead; report lists growing the audit-provider ecosystem as a key challenge (auditing-capacity bottleneck); pilot audits support acct/eval. Apollo Research and METR are among the launch report's author affiliations, consistent with 'builds on'. Framing questions are in pending P-0167.",
+    "missing": null,
+    "hash": "f1b4f03e21bb"
+  },
+  "entry:fsi:desc": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0221",
+      "S-0222",
+      "S-0226"
+    ],
+    "proposals": [],
+    "note": "Confirmed: CAIS established FSI on 2 Jun 2026 as a Washington, DC-based translation layer to the National Security Enterprise. Still not confirmed: the current CAIS affiliation. FSI's site calls itself 'an independent, nonpartisan think tank' and never mentions CAIS. Also noted 30 Nov: the team page again lists Jeremy Pelter (Executive Vice President) and Aaron B. Frank (SVP and Director of Research), which bears on pending P-0154's premise that they were dropped (titles differ from the map's 'COO' and 'research director').",
+    "missing": "A current statement from CAIS or FSI (or a corporate/IRS filing) on whether FSI remains a CAIS affiliate or has been spun out.",
+    "hash": "09f31026ad9c"
+  },
+  "edge:cais|fsi": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0221",
+      "S-0222",
+      "S-0226"
+    ],
+    "proposals": [],
+    "note": "Confirmed: CAIS established FSI on 2 Jun 2026 as a Washington, DC-based translation layer to the National Security Enterprise. Still not confirmed: the current CAIS affiliation. FSI's site calls itself 'an independent, nonpartisan think tank' and never mentions CAIS. Also noted 30 Nov: the team page again lists Jeremy Pelter (Executive Vice President) and Aaron B. Frank (SVP and Director of Research), which bears on pending P-0154's premise that they were dropped (titles differ from the map's 'COO' and 'research director').",
+    "missing": "A current statement from CAIS or FSI (or a corporate/IRS filing) on whether FSI remains a CAIS affiliate or has been spun out.",
+    "hash": "86a04259e223"
+  },
+  "edge:fsi|us-frontier-access-eo": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0038",
+      "S-0222"
+    ],
+    "proposals": [],
+    "note": "EO 14409 §3(b) directs design of a voluntary framework with AI developers; FSI describes translation between labs and government. Neither links the two; 'bears on' is analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "8e39ed4885a0"
+  },
+  "edge:metr|rsp": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0112"
+    ],
+    "proposals": [],
+    "note": "Opus 5.5 system card (22 Sep 2026) §2.3.6: pre-deployment capability testing with METR on AI R&D automation.",
+    "missing": null,
+    "hash": "1ecdc328c50f"
+  },
+  "edge:uk-aisi|rsp": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0113"
+    ],
+    "proposals": [],
+    "note": "Opus 5 system card §3.3.6 and §6.4.8: UK AISI given an earlier/pre-release snapshot for cyber and misalignment testing.",
+    "missing": null,
+    "hash": "5de8d07556b8"
+  },
+  "edge:eu-aio|eu-genai-code": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0045"
+    ],
+    "proposals": [],
+    "note": "Commission page: the code was drawn up by independent experts in a multi-stakeholder process facilitated by the AI Office.",
+    "missing": null,
+    "hash": "010edbd5f003"
+  },
+  "gap:elicit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0434",
+      "S-0044"
+    ],
+    "proposals": [],
+    "note": "Checked: the AI Act reaches elicitation only via adversarial-testing language (Art 55(1)(a)); the non-binding GPAI Code requires at least state-of-the-art elicitation (Appendix 3.2). 'If those organisations stopped, no binding regulation would compensate' is analytic.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "590f5e9ae810"
+  },
+  "entry:uk-ofcom:cov:mit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "external",
+    "sources": [
+      "S-0435",
+      "S-0243",
+      "S-0244"
+    ],
+    "proposals": [],
+    "note": "Now verified from the GOV.UK official-documents copy of the Protection of Children Code (u2u) as laid before Parliament: age-assurance measures (PCU B1, highly effective age assurance) and following the codes counts as compliance (para 1.5). Illegal-content codes recommend swift takedown (ICU C2.2) and CSAM hash matching (ICU C9), with no AI-specific measure; NCII hash-matching measure (EM para 4.4). Whether later amendments changed PCU B1 was not checked.",
+    "missing": null,
+    "hash": "be5ad8cefb92"
+  },
+  "entry:uk-ico": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [
+      "S-0250"
+    ],
+    "proposals": [],
+    "note": "pow 4 supported by DPA 2018 s.157 fines. ico.org.uk refuses automated clients; the UK Government Web Archive copy was also refused (HTTP 405), so the link was not re-fetched.",
+    "missing": "A successful fetch of https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/ to confirm the link is live and on topic",
+    "hash": "0627001c794f"
+  },
+  "entry:uk-ico:cov:eval": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [
+      "S-0416"
+    ],
+    "proposals": [],
+    "note": "DPIA duty for high-risk processing using new technologies confirmed (UK GDPR Art 35(1)). The AI Auditing Framework clause depends on ico.org.uk.",
+    "missing": "ICO Guidance on AI and data protection / AI auditing framework pages on ico.org.uk",
+    "hash": "3c7f4f52b029"
+  },
+  "entry:us-ftc:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [
+      "S-0238",
+      "S-0239",
+      "S-0436",
+      "S-0437"
+    ],
+    "proposals": [],
+    "note": "Verified: Rytr order set aside; EO 14365 s.7; implied preemption in the proposed statement; DoNotPay (Sept 2024) and Rytr (Oct 2024) AI-claims cases; Rite Aid banned from using AI facial recognition (FTC press release of 19 Dec 2023, cited in the Federal Register). Not verified: the 'Operation AI Comply' name and its five cases, and the five-year length of the Rite Aid ban; the map's '(2024)' for Rite Aid may refer to the order's entry, while the announcement was Dec 2023.",
+    "missing": "FTC press releases or the Rite Aid stipulated order (ftc.gov refuses automated clients) for Operation AI Comply (Sept 2024, five cases) and the five-year Rite Aid ban and its date",
+    "hash": "90de9186581a"
+  },
+  "entry:us-ftc:cov:mit": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [
+      "S-0238",
+      "S-0239",
+      "S-0436",
+      "S-0437"
+    ],
+    "proposals": [],
+    "note": "Verified: Rytr order set aside; EO 14365 s.7; implied preemption in the proposed statement; DoNotPay (Sept 2024) and Rytr (Oct 2024) AI-claims cases; Rite Aid banned from using AI facial recognition (FTC press release of 19 Dec 2023, cited in the Federal Register). Not verified: the 'Operation AI Comply' name and its five cases, and the five-year length of the Rite Aid ban; the map's '(2024)' for Rite Aid may refer to the order's entry, while the announcement was Dec 2023.",
+    "missing": "FTC press releases or the Rite Aid stipulated order (ftc.gov refuses automated clients) for Operation AI Comply (Sept 2024, five cases) and the five-year Rite Aid ban and its date",
+    "hash": "a0bedb421f5f"
+  },
+  "entry:au-esafety:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0254"
+    ],
+    "proposals": [],
+    "note": "Facts re-checked in Compilation No. 4: 30,000 penalty units for breaching an industry standard (s 146) or a direction to comply with a code (s 143); 500 for removal-notice breaches (s 80). 'Leading non-EU model' and Five Eyes/Asia-Pacific influence cannot be checked.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "a5adafeac6d4"
+  },
+  "entry:imda:context": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [],
+    "proposals": [],
+    "note": "Not re-attempted: mas.gov.sg refuses automated clients and no other official copy of the MAS Guidelines on AI Risk Management or the Veritas page was found. IMDA facts were confirmed on 23 Nov.",
+    "missing": "MAS media release on the Guidelines on AI Risk Management and the Veritas page (mas.gov.sg refuses automated clients)",
+    "hash": "67406ae3719e"
+  },
+  "entry:imda:cov:acct": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [],
+    "proposals": [],
+    "note": "Not re-attempted: mas.gov.sg refuses automated clients and no other official copy of the MAS Guidelines on AI Risk Management or the Veritas page was found. IMDA facts were confirmed on 23 Nov.",
+    "missing": "MAS media release on the Guidelines on AI Risk Management and the Veritas page (mas.gov.sg refuses automated clients)",
+    "hash": "223b99426f93"
+  },
+  "entry:jp-sectors": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "inaccessible",
+    "scope": "external",
+    "sources": [],
+    "proposals": [],
+    "note": "Not re-attempted: meti.go.jp refuses automated clients; the link can only be confirmed on the METI site.",
+    "missing": "A successful fetch of https://www.meti.go.jp/shingikai/mono_info_service/ai_shakai_jisso/20260331_report.html (meti.go.jp refuses automated clients)",
+    "hash": "defd57422696"
+  },
+  "entry:nist-rmf:desc": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "unresolved",
+    "scope": "external",
+    "sources": [
+      "S-0182"
+    ],
+    "proposals": [],
+    "note": "Facts re-confirmed: RMF released 26 Jan 2023, GenAI Profile 26 Jul 2024, revision under the AI Action Plan, Critical Infrastructure concept note 7 Apr 2026. 'De facto global reference' cannot be checked.",
+    "missing": "comparative/analytic claim; not verifiable from sources",
+    "hash": "32abcbeaa68f"
+  },
+  "derived:counts": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "internal",
+    "sources": [
+      "S-0354"
+    ],
+    "proposals": [],
+    "note": "check.js: counts match the data, generated files equal a fresh build, content-date sites agree (2026-10-11); labels match RUBRIC §3–§5. Internal consistency only.",
+    "missing": null,
+    "hash": "882d135ce758"
+  },
+  "derived:dates": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "internal",
+    "sources": [
+      "S-0354"
+    ],
+    "proposals": [],
+    "note": "check.js: counts match the data, generated files equal a fresh build, content-date sites agree (2026-10-11); labels match RUBRIC §3–§5. Internal consistency only.",
+    "missing": null,
+    "hash": "41e6480537ae"
+  },
+  "derived:generated": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "internal",
+    "sources": [
+      "S-0354"
+    ],
+    "proposals": [],
+    "note": "check.js: counts match the data, generated files equal a fresh build, content-date sites agree (2026-10-11); labels match RUBRIC §3–§5. Internal consistency only.",
+    "missing": null,
+    "hash": "6bd36e09fa00"
+  },
+  "label:jur": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "internal",
+    "sources": [
+      "S-0354"
+    ],
+    "proposals": [],
+    "note": "check.js: counts match the data, generated files equal a fresh build, content-date sites agree (2026-10-11); labels match RUBRIC §3–§5. Internal consistency only.",
+    "missing": null,
+    "hash": "14b7ec831d3f"
+  },
+  "label:pow": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "internal",
+    "sources": [
+      "S-0354"
+    ],
+    "proposals": [],
+    "note": "check.js: counts match the data, generated files equal a fresh build, content-date sites agree (2026-10-11); labels match RUBRIC §3–§5. Internal consistency only.",
+    "missing": null,
+    "hash": "4ca978ec46c4"
+  },
+  "label:status": {
+    "run": "2026-11-30-weekly",
+    "date": "2026-11-30",
+    "outcome": "no_change",
+    "scope": "internal",
+    "sources": [
+      "S-0354"
+    ],
+    "proposals": [],
+    "note": "check.js: counts match the data, generated files equal a fresh build, content-date sites agree (2026-10-11); labels match RUBRIC §3–§5. Internal consistency only.",
+    "missing": null,
+    "hash": "3c867cd6f90c"
+  }
+}

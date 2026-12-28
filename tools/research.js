@@ -120,7 +120,7 @@ function fetchSource(url, o) {
   const raw = path.join(F.cache, `${key}.raw`);
   const fetch = { date: L.today(), at: now(), run: o.run || null, via: 'curl', status: 'error' };
   try {
-    const out = execFileSync('curl', ['-sS', '-L', '--max-time', '45', '-A', 'Mozilla/5.0 (research; ai-governance-map)',
+    const out = execFileSync('curl', ['-sS', '-L', '--compressed', '--max-time', '45', '-A', 'Mozilla/5.0 (research; ai-governance-map)',
       '-o', raw, '-w', '%{http_code}\t%{url_effective}\t%{content_type}', url], { stdio: ['ignore', 'pipe', 'pipe'] }).toString();
     const [code, finalUrl, ctype] = out.split('\t');
     fetch.http = Number(code); fetch.final_url = finalUrl; fetch.content_type = ctype;
@@ -130,6 +130,10 @@ function fetchSource(url, o) {
     // A website's own bot challenge (e.g. Cloudflare) is not an environment denial; record it as such.
     if (fetch.status !== 'ok' && fs.existsSync(raw) && /Just a moment\.\.\.|cf-chl|challenge-platform/.test(fs.readFileSync(raw, 'utf8').slice(0, 20000))) {
       fetch.status = 'site_blocked'; fetch.note = 'website bot challenge (Cloudflare); the environment allowed the connection';
+    }
+    // Some sites serve their verification interstitial with HTTP 200; a short page that is only that is not the source.
+    if (fetch.status === 'ok' && fs.statSync(raw).size < 30000 && /Please wait while your request is being verified|<title>\s*(Just a moment\.\.\.|One moment, please\.\.\.)\s*<\/title>/i.test(fs.readFileSync(raw, 'utf8'))) {
+      fetch.status = 'site_blocked'; fetch.note = 'website bot verification page served with HTTP 200; the environment allowed the connection';
     }
   } catch (e) {
     const err = String(e.stderr || e.message);
@@ -610,9 +614,9 @@ function report(id) {
   o.push('## 2. Attempted checks that did not verify', '');
   if (!unresolved.length) o.push('_None._', '');
   const groups = {};
-  for (const i of unresolved) { const k = `${per[i].outcome}|${per[i].note}|${per[i].sources.join(',')}`; (groups[k] = groups[k] || []).push(i); }
+  for (const i of unresolved) { const k = JSON.stringify([per[i].outcome, per[i].note, per[i].sources.join(',')]); (groups[k] = groups[k] || []).push(i); }
   for (const [k, items] of Object.entries(groups)) {
-    const [outcome, note, srcs] = k.split('|');
+    const [outcome, note, srcs] = JSON.parse(k); // notes can contain '|' (connection ids)
     const r = per[items[0]];
     o.push(`- **${OUTCOMES[outcome]}** — ${items.length} item(s): ${items.map(i => `\`${i}\``).join(', ')}`, `  ${note}`);
     if (r.missing) o.push(`  **Still missing:** ${r.missing}`);
@@ -637,9 +641,9 @@ function report(id) {
   const succ = (scope) => runIds.filter(i => ok(per[i]) && (per[i].scope === 'internal') === (scope === 'internal'));
   const listChecks = ids => {
     const byNote = {};
-    for (const i of ids) { const k = `${per[i].outcome}|${per[i].note}|${per[i].sources.join(',')}`; (byNote[k] = byNote[k] || []).push(i); }
+    for (const i of ids) { const k = JSON.stringify([per[i].outcome, per[i].note, per[i].sources.join(',')]); (byNote[k] = byNote[k] || []).push(i); }
     for (const [k, items] of Object.entries(byNote)) {
-      const [outcome, note, srcs] = k.split('|');
+      const [outcome, note, srcs] = JSON.parse(k); // notes can contain '|' (connection ids)
       o.push(`- ${items.map(i => `\`${i}\``).join(', ')} — _${OUTCOMES[outcome]}_`, `  ${note} — sources: ${list(srcs).map(s => `${s} <${db.sources[s].url}>`).join('; ')}`);
     }
     if (!ids.length) o.push('_None._');

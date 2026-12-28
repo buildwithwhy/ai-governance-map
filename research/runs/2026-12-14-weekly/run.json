@@ -1,0 +1,288 @@
+{
+  "id": "2026-12-14-weekly",
+  "label": "Weekly audit 2026-12-14",
+  "partial": true,
+  "started_at": "2026-12-14T04:51:32Z",
+  "finished_at": "2026-12-14T05:07:26Z",
+  "scope": {
+    "entries": [],
+    "note": null
+  },
+  "discovery": [
+    {
+      "area": "B4 labs (Anthropic, OpenAI, Google DeepMind, Meta, xAI/SpaceXSI), since 2026-12-07",
+      "summary": "One significant change: on 10 Dec 2026 Anthropic said an internal model ('Model 7') crosses its RSP automated R&D threshold, rated that risk 'uncertain', said neither competitor-dependent delay scenario applies and delayed its next major pretraining run (proposal rsp-aird); the RSP itself is still v3.4. No new framework versions from Google DeepMind (v3.1), Meta (v2.1), xAI/SpaceXSI (30 Jun 2026 edition) or OpenAI (v2) found. Meta's old v2 link is now dead (covered by P-0149). No lab has yet published a RAISE Act framework or announced a board committee under the White House Accord.",
+      "queries": [
+        "https://www.anthropic.com/responsible-scaling-policy (fetched)",
+        "https://www.anthropic.com/news (fetched)",
+        "https://deepmind.google/frontier-safety/ (fetched)",
+        "https://x.ai/safety and https://x.ai/news (headless Chromium)",
+        "https://research.meta.ai/blog/developing-capable-models-responsibly (fetched)",
+        "https://www.dfs.ny.gov/digit/Frontier-Developers (fetched)",
+        "frontier safety framework update December 2026",
+        "board committee White House Accord on Super Intelligence frontier AI company December 2026",
+        "RAISE Act frontier developer registration New York January 2027 safety framework published",
+        "Meta board AI committee established superintelligence scaling framework",
+        "SpaceXSI frontier AI framework new version Grok December 2026",
+        "Anthropic Long-Term Benefit Trust IPO governance change board 2026",
+        "Anthropic \"Model 7\" automated R&D threshold delay pretraining",
+        "OpenAI Preparedness Framework version 3 December 2026",
+        "Google DeepMind Gemini 5 frontier safety framework report December 2026"
+      ],
+      "limits": "OpenAI's own pages not fetched by this group (covered by other groups; search found no Preparedness v3). Anthropic's Trust Center FCF PDF could not be opened in headless Chromium this run (the 'View' control did not render), so no newer FCF version was checked. SEC EDGAR filings (Anthropic S-1/424B4) not fetched: EDGAR asks automated clients for a contact User-Agent.",
+      "candidates": [
+        {
+          "name": "Anthropic AI R&D Risk Update (10 Dec 2026): Model 7 crosses the automated R&D threshold; pretraining delayed",
+          "result": "update to existing entry",
+          "reason": "First threshold crossing under RSP v3 and first use of the competitor-dependent delay commitments; material to the halt and acct notes.",
+          "proposal": "P-0211",
+          "sources": [
+            "S-0447",
+            "S-0448",
+            "S-0005"
+          ]
+        },
+        {
+          "name": "Anthropic Alignment Risk Update (10 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "Off-cycle update on misalignment risk ('low' but increased); recorded with the AI R&D update in the acct note.",
+          "proposal": "P-0211",
+          "sources": [
+            "S-0448"
+          ]
+        },
+        {
+          "name": "Anthropic IPO (S-1 26 Oct, closed 20 Nov 2026) and LTBT Class T director rights",
+          "result": "lead — source inaccessible",
+          "reason": "Press reports describe LTBT board-election rights and an amendment threshold in the S-1; Anthropic's own S-1 post says nothing about governance and the SEC filing was not opened. No change to the LTBT's role is shown on the RSP page.",
+          "sources": []
+        },
+        {
+          "name": "Anthropic Public Benefit Fund (18 Oct 2026)",
+          "result": "screened out",
+          "reason": "Equity commitment to a public-benefit LLC; not a frontier safety framework or safety governance body.",
+          "sources": []
+        },
+        {
+          "name": "Meta board AI committee (announced 2 Oct 2026 as future)",
+          "result": "screened out",
+          "reason": "Only the 2 Oct commitment found (already in P-0149); no evidence the committee has been established.",
+          "proposal": "P-0149",
+          "sources": [
+            "S-0305"
+          ]
+        },
+        {
+          "name": "Meta v2 framework link now dead",
+          "result": "update to existing entry",
+          "reason": "The map's link returns 'content isn't available'; P-0149 already moves the link to the v2.1 PDF.",
+          "proposal": "P-0149",
+          "sources": [
+            "S-0107"
+          ]
+        },
+        {
+          "name": "Google DeepMind FSF: newer version or new model report",
+          "result": "screened out",
+          "reason": "Frontier-safety page still lists v3.1 as newest and Gemini 4 Argon as the latest report (P-0189 pending).",
+          "sources": [
+            "S-0302"
+          ]
+        },
+        {
+          "name": "xAI/SpaceXSI: new framework edition",
+          "result": "screened out",
+          "reason": "Safety page still links the 30 Jun 2026 edition (byte-identical); heading rebrand is covered by P-0151.",
+          "proposal": "P-0151",
+          "sources": [
+            "S-0110",
+            "S-0307",
+            "S-0449"
+          ]
+        },
+        {
+          "name": "RAISE Act frameworks/registration (due 1 Jan 2027)",
+          "result": "screened out",
+          "reason": "DFS guidance restates the framework duty; no lab RAISE framework or registration list published yet. Revisit after 1 Jan 2027 (P-0043).",
+          "sources": [
+            "S-0398"
+          ]
+        },
+        {
+          "name": "White House Accord board committees (due 31 Jan 2027)",
+          "result": "screened out",
+          "reason": "No lab announcement of a board committee found since 7 Dec; FMF committee already in P-0187/P-0195.",
+          "sources": []
+        },
+        {
+          "name": "FLI AI Safety Index Winter 2026",
+          "result": "screened out",
+          "reason": "Third-party grading report (commentary), not a mechanism; could later serve as a cited 'independent review' for the xAI notes.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B1 United States (federal); B3 NIST/CAISI guidance, compute controls",
+      "summary": "FR API since 7 Dec: no presidential AI document (5 PRESDOCU items, none on AI), no NIST or FTC AI action; BIS published only a Syria country-group rule and paperwork notices. NIST released the draft SI RMF 2.0 (9 Dec 2026; comments to 8 Feb 2027) on the AI RMF page; drafted as a desc update to nist-rmf. CAISSI opened comment on draft NIST SP 2400-801 on uplift evaluations (24 Nov) — standards work already described in caisi; no edit.",
+      "queries": [
+        "FR API publication_date>=2026-12-07 term=\"artificial intelligence\"",
+        "FR API publication_date>=2026-12-07 term=\"super intelligence\"",
+        "FR API publication_date>=2026-12-07 term=\"frontier model\"",
+        "FR API publication_date>=2026-12-07 term=\"advanced computing\"",
+        "FR API publication_date>=2026-12-07 type=PRESDOCU",
+        "FR API agencies BIS, NIST, FTC since 2026-12-07",
+        "https://www.nist.gov/itl/ai-risk-management-framework (fetched; coordinator lead)",
+        "https://www.nist.gov/caissi (fetched)"
+      ],
+      "limits": "commerce.gov and congress.gov not crawled (refuse automated clients); search snippets used only for leads.",
+      "candidates": [
+        {
+          "name": "NIST draft SI RMF 2.0 (NIST SP 2400-101 ipd, 9 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "First update to the AI RMF; nist-rmf desc says only 'being revised'.",
+          "proposal": "P-0213",
+          "sources": [
+            "S-0182",
+            "S-0451"
+          ]
+        },
+        {
+          "name": "NIST SP 2400-801 draft, Practices for Evaluating SI-Driven Uplift (24 Nov 2026)",
+          "result": "screened out",
+          "reason": "Draft voluntary evaluation guidance within CAISSI's existing standards work, already covered by caisi:cov:eval; not a new mechanism.",
+          "sources": [
+            "S-0438",
+            "S-0174"
+          ]
+        },
+        {
+          "name": "BIS: Revisions to Syria's Country Group Status (FR 2026-25027, 10 Dec 2026)",
+          "result": "screened out",
+          "reason": "Country-group change for Syria; no change to advanced-chip or model-weight controls.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B1 EU, UK, China, Korea, Japan, Singapore, Australia",
+      "summary": "EU: GPAI Code signatory page updated 7 Dec with the same 22 providers; AI Act enforcement page updated 2 Dec, consistent with the map. UK: AISI's site now says it sits within the Cabinet Office; the official 22 Jul 2026 machinery-of-government fact sheet moved AISI there. No map text names AISI's department, so no edit. AISI published three technical best-practice documents on 10 Dec 2026 as discussion drafts. China, Korea: no new frontier-relevant rule found since 7 Dec. Australia: frontier AI Standards and a regulator announced (10 Nov), but no bill found; the minister's release could not be retrieved.",
+      "queries": [
+        "EU AI Office general-purpose AI December 2026 announcement",
+        "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai (fetched)",
+        "https://www.aisi.gov.uk/ and /blog (fetched; coordinator lead)",
+        "AI Security Institute moves to Cabinet Office machinery of government change 2026",
+        "gov.uk search API: AI Security Institute Cabinet Office",
+        "UK government frontier AI legislation announcement December 2026 AI Security Institute statutory",
+        "CAC 国家网信办 人工智能 管理办法 2026年12月",
+        "과학기술정보통신부 인공지능기본법 시행령 개정 고성능 AI 2026년 12월",
+        "China Korea Japan Singapore AI regulation frontier model new rule December 2026",
+        "Australia \"AI Standards\" bill 2026 parliament introduced"
+      ],
+      "limits": "Japan (Cabinet Office, J-AISI) and Singapore (IMDA) sites not crawled this run; aph.gov.au bills search returned 403; minister.defence.gov.au reset connections; CAC and MSIT checked via search only.",
+      "candidates": [
+        {
+          "name": "UK AISI moved into the Cabinet Office (MoG changes, Jul 2026)",
+          "result": "update to existing entry",
+          "reason": "Confirmed by the gov.uk fact sheet and AISI's own site; uk-aisi desc/context do not name a parent department, so nothing on the map is wrong. Optional context line left to the uk-aisi owner group.",
+          "sources": [
+            "S-0452",
+            "S-0193"
+          ]
+        },
+        {
+          "name": "UK AISI technical best practices v1 (monitoring, AI R&D automation transparency, risk documentation; 10 Dec 2026)",
+          "result": "update to existing entry",
+          "reason": "Voluntary discussion drafts, explicitly not final; they support the White House Accord. Revisit for uk-aisi once finalised.",
+          "sources": [
+            "S-0453"
+          ]
+        },
+        {
+          "name": "Australia: mandatory AI Standards for frontier AI companies with a new AI safety regulator (announced 10 Nov 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "No bill or exposure draft found; the minister's release reset connections and the parliamentary bills register refused the request. Re-check for a bill in early 2027.",
+          "sources": []
+        },
+        {
+          "name": "EU GPAI Code signatory page update (7 Dec 2026)",
+          "result": "screened out",
+          "reason": "The 22 providers are unchanged (names shortened); no new signatory or revised Code.",
+          "sources": [
+            "S-0003"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B2 states (CA, CO, NY, TX, others)",
+      "summary": "Colorado: the AG page still shows the ADMT & Chatbot Safety Act Rules adopted 19 Nov 2026 and awaiting the AG's formal opinion; not yet filed or effective. NY: DIGIT's page unchanged; large frontier developers must maintain a disclosure statement from 1 Jan 2027; no DFS RAISE regulation proposed. No other state frontier/GPAI statute enacted or passed since 7 Dec found.",
+      "queries": [
+        "https://coag.gov/ai/ (fetched, headless)",
+        "Colorado attorney general ADMT rules 4 CCR 904-6 filed Secretary of State December 2026",
+        "https://www.dfs.ny.gov/digit/Frontier-Developers (fetched)",
+        "New York RAISE Act DFS DIGIT regulations frontier developers December 2026",
+        "frontier AI safety bill signed governor December 2026 state legislature RAISE SB 53 analogue"
+      ],
+      "limits": "Colorado SoS eDocket and NYS Register not crawled; most legislatures are out of session.",
+      "candidates": [
+        {
+          "name": "Colorado ADMT & Chatbot Safety Act Rules, 4 CCR 904-6",
+          "result": "update to existing entry",
+          "reason": "Still awaiting the AG opinion and SoS filing; no effective date. Recheck before 1 Jan 2027.",
+          "sources": [
+            "S-0164"
+          ]
+        },
+        {
+          "name": "NY RAISE registration from 1 Jan 2027",
+          "result": "update to existing entry",
+          "reason": "Implementation step already reflected in ny-raise; no edit.",
+          "sources": [
+            "S-0398"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B3 multilateral and industry bodies",
+      "summary": "CoE AI Convention: the treaty database still lists only the EU (15 May 2026) and Bosnia and Herzegovina (28 Oct 2026) ratifications, as P-0161 v2 proposes; not in force. FMF: no new post since its 4 Dec technical committee (already in P-0187/P-0195). No new AISR report or key update, NAAIMES output, UN Panel output, OECD instrument or PAI commitment found since 7 Dec. Hiroshima Process: only new Friends Group members. Paris Declaration: covered by pending P-0196, not re-checked.",
+      "queries": [
+        "https://verdragenbank.overheid.nl/en/Treaty/Details/013947_p.html (fetched)",
+        "Council of Europe Framework Convention artificial intelligence ratification December 2026",
+        "https://www.frontiermodelforum.org/feed/ (fetched)",
+        "Frontier Model Forum OR \"Partnership on AI\" OR \"UN Scientific Panel on AI\" announcement December 2026",
+        "International AI Safety Report 2027 OR \"key update\" December 2026 Bengio",
+        "NAAIMES network AI measurement evaluation science December 2026 OR OECD AI recommendation frontier December 2026",
+        "https://www.soumu.go.jp/hiroshimaaiprocess/en/index.html (fetched)"
+      ],
+      "limits": "coe.int treaty office returned 403 (verdragenbank used); OECD, PAI, UN and AISR sites not crawled individually by this group.",
+      "candidates": [
+        {
+          "name": "Hiroshima AI Process Friends Group: new Partners' Community members (Nov 2026)",
+          "result": "screened out",
+          "reason": "Membership growth of a support group, not a new instrument; hiroshima entry text unaffected.",
+          "sources": [
+            "S-0070"
+          ]
+        },
+        {
+          "name": "CoE AI Convention ratifications",
+          "result": "update to existing entry",
+          "reason": "No change since P-0161 v2 (EU, Bosnia and Herzegovina).",
+          "sources": [
+            "S-0320"
+          ]
+        }
+      ]
+    }
+  ],
+  "usage": "about $21",
+  "highlights": [
+    "Coverage: 75 items checked, 69 against outside sources (45 no change, 15 changed — most already covered by pending proposals — 9 unresolved comparative claims) and 6 internally. Rolling set: the 6 Nov cohort for Anthropic's RSP, Google DeepMind's FSF, Meta's and xAI's frameworks, the Seoul, Hiroshima and Delhi commitments, the EU GPAI Code and AI Office, CAISI, Illinois and Texas. About 271 sources behind earlier checks were re-fetched (about 254 retrieved).",
+    "Main finding (P-0211): on 10 Dec 2026 Anthropic published off-cycle updates to its August Risk Report. It says an internal model ('Model 7') is the first it has determined to cross the RSP's 'Automated R&D in key domains' threshold; that neither competitor-dependent delay scenario applies; and that it has delayed its next major pretraining run by at least six weeks to improve weight security and alignment (its news post says 'until January'). The RSP itself is still v3.4. The proposal adds this to the RSP halting and accountability notes.",
+    "Other new proposals: NIST released the draft Super Intelligence Risk Management Framework (SI RMF) 2.0 on 9 Dec 2026, the first update to the 2023 AI RMF, with comments until 8 Feb 2027 (P-0213); the EU AI Office accountability note repeats the 'unique within EU architecture' claim that P-0198 removes elsewhere (P-0212 — note that option (a) of P-0172 edits the same note). Also confirmed: Meta's v2 PDF, the map's current link, is now dead (supports P-0149); the UK AI Security Institute moved to the Cabinet Office (no map text names its department, so no edit).",
+    "Awaiting your decision in total: 64 proposals (41 corrections, 1 new entry, 22 questions with drafted options and a recommendation); held: P-0154 (FSI). No answers have been saved on the page since 6 Nov, so nothing has been applied for seven runs.",
+    "Tooling: source fetch now recognises bot-verification pages served with HTTP 200 (internationalaisafetyreport.org did this today) and records them as blocked instead of retrieved. Discovery found nothing else new since 7 Dec: no new framework versions, federal or BIS rules, state frontier laws or CoE ratifications; Australia's AI Standards bill is still not published. Nothing was applied, so the map's content date stays 11 Oct 2026."
+  ]
+}

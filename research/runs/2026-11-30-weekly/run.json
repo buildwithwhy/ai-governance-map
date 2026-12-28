@@ -1,0 +1,251 @@
+{
+  "id": "2026-11-30-weekly",
+  "label": "Weekly audit 2026-11-30",
+  "partial": true,
+  "started_at": "2026-11-30T04:51:16Z",
+  "finished_at": "2026-11-30T05:29:32Z",
+  "scope": {
+    "entries": [],
+    "note": null
+  },
+  "discovery": [
+    {
+      "area": "B3 multilateral bodies and processes; B3 industry bodies; B4 labs (discovery since 2026-11-23)",
+      "summary": "No new qualifying mechanism found. Primary pages checked: CoE treaty database (no change since 6 Nov), GDM Frontier Safety page (v3.1 newest), OpenAI Preparedness page (v2 newest), Meta v2.1 (no board committee yet announced as established), xAI 30 Jun 2026 edition (old URL 404, re-hosted copy), EU GPAI Code page (last update 25 Nov 2026; signatories unchanged), Élysée Paris Call (Iceland now among governments; civil-society list longer; still open), UN Scientific Panel (22 Nov capacity-building brief), AISI blog (research posts only), International AI Safety Report site (no new key update), OECD HAIP reports page (Q4 2026 submissions continue).",
+      "queries": [
+        "International Network for Advanced AI Measurement Evaluation and Science November 2026",
+        "OpenAI Preparedness Framework version 3 November 2026",
+        "Google DeepMind Frontier Safety Framework update November 2026",
+        "Meta board AI committee established superintelligence scaling framework November 2026",
+        "Council of Europe Framework Convention artificial intelligence ratification November 2026",
+        "OECD AI new recommendation or Hiroshima reporting framework November 2026",
+        "Frontier Model Forum announcement November 2026",
+        "International AI Safety Report key update November 2026",
+        "UN Independent International Scientific Panel on AI first report 2026 Global Dialogue AI Governance",
+        "World AI Cooperation Organization agreement ratification entry into force",
+        "xAI SpaceX frontier AI framework update 2026"
+      ],
+      "limits": "coe.int (Cloudflare block), x.ai (403 to curl) and frontiermodelforum.org/news (404) not read; UNESCO served a bot challenge after the run's own fetch; WAICO status taken only from search leads (P-0208 pending); headless browsing was not used.",
+      "candidates": [
+        {
+          "name": "Paris Declaration on AI Safety and Security: new endorsements (Iceland; longer civil-society list)",
+          "result": "update to existing entry",
+          "reason": "Pending P-0196 already raises the entry and gives no counts; the Élysée list now adds Iceland among governments and remains open. No new proposal.",
+          "proposal": "P-0196",
+          "sources": [
+            "S-0433"
+          ]
+        },
+        {
+          "name": "EU GPAI Code page update (25 Nov 2026)",
+          "result": "screened out",
+          "reason": "Signatory list and xAI sentence unchanged; no new signatory or chapter.",
+          "sources": [
+            "S-0003"
+          ]
+        },
+        {
+          "name": "GDM Frontier Safety Framework new version",
+          "result": "screened out",
+          "reason": "Frontier Safety page lists v3.1 (17 Apr 2026) as newest.",
+          "sources": [
+            "S-0302"
+          ]
+        },
+        {
+          "name": "OpenAI Preparedness Framework v3",
+          "result": "screened out",
+          "reason": "No new version found; announcement page still v2. Nov 2026 governance changes covered by P-0203/P-0204.",
+          "sources": [
+            "S-0096"
+          ]
+        },
+        {
+          "name": "Meta board AI committee",
+          "result": "screened out",
+          "reason": "Only the Oct 2026 commitment (in P-0149); v2.1 preface says the work is underway; nothing shows it established.",
+          "sources": [
+            "S-0305"
+          ]
+        },
+        {
+          "name": "xAI framework URL change",
+          "result": "screened out",
+          "reason": "Same 30 Jun 2026 edition re-hosted; the map links x.ai/safety, not the PDF. No new edition found.",
+          "sources": [
+            "S-0307"
+          ]
+        },
+        {
+          "name": "CoE AI Convention new ratifications",
+          "result": "screened out",
+          "reason": "Treaty database unchanged since 6 Nov (EU and Bosnia and Herzegovina; covered by P-0161).",
+          "sources": [
+            "S-0320"
+          ]
+        },
+        {
+          "name": "UN Scientific Panel thematic brief on AI capacity-building (22 Nov 2026)",
+          "result": "screened out",
+          "reason": "A research output of an existing entry; not a new mechanism.",
+          "sources": [
+            "S-0145"
+          ]
+        },
+        {
+          "name": "NAAIMES new guidance or convening",
+          "result": "screened out",
+          "reason": "No new Network publication since the Jul 2026 guidance; recent AISI blog posts are institute research.",
+          "sources": [
+            "S-0124"
+          ]
+        },
+        {
+          "name": "PAI assurance-ecosystem map and agent failure-detection framework",
+          "result": "screened out",
+          "reason": "Research and recommendations, not cross-firm commitments.",
+          "sources": [
+            "S-0085"
+          ]
+        },
+        {
+          "name": "World AI Cooperation Organization",
+          "result": "lead — source inaccessible",
+          "reason": "Search leads show no entry into force; already raised as P-0208 (recommend wait). Treaty status not re-read from an official source this run.",
+          "proposal": "P-0208",
+          "sources": []
+        },
+        {
+          "name": "International AI Safety Report new key update",
+          "result": "screened out",
+          "reason": "Report site shows the Feb 2026 report as latest.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B1 national: Australia",
+      "summary": "Checked for a bill or exposure draft for the 'Australian AI Standards' legislation announced 10 Nov 2026. The PM's release says further details will come 'in due course'; no bill or exposure draft found. aph.gov.au bills list returned HTTP 403.",
+      "queries": [
+        "Australian AI Standards bill exposure draft November 2026",
+        "pm.gov.au release 10 Nov 2026",
+        "aph.gov.au Bills before Parliament (403)"
+      ],
+      "limits": "APH and ParlInfo not accessible; consultation pages of DISR not searched individually.",
+      "candidates": [
+        {
+          "name": "Australian AI Standards legislation (frontier AI safety protections, new regulator)",
+          "result": "screened out",
+          "reason": "Announcement of intent only; no bill, exposure draft or consultation text yet (RUBRIC §1). Recheck next run.",
+          "sources": [
+            "S-0430"
+          ]
+        }
+      ]
+    },
+    {
+      "area": "B1 national: US federal, EU, UK, China, Korea, Japan, Singapore",
+      "summary": "FR API since 23 Nov: no new presidential AI document, FTC AI action or NIST rule; ITA notice on the American SI Exports Program (On-Demand Consortia) under EO 14320. Searches for new EU AI Office guidance, UK AI measures, CAC rules, MSIT notices, J-AISI and IMDA announcements found nothing new since 23 Nov that could be opened as a primary source.",
+      "queries": [
+        "FR API publication_date>=2026-11-23 term=\"artificial intelligence\"",
+        "FR API publication_date>=2026-11-23 term=\"super intelligence\"",
+        "FR API publication_date>=2026-11-23 type=PRESDOCU",
+        "EU AI Office guidelines general-purpose AI November 2026",
+        "China Cyberspace Administration artificial intelligence rules November 2026",
+        "Korea MSIT AI Basic Act notice high-impact AI November 2026",
+        "Japan AI Safety Institute OR Singapore IMDA AI announcement late November 2026",
+        "AI Security Institute announcement November 2026"
+      ],
+      "limits": "Search snippets only for non-US jurisdictions; cac.gov.cn, msit.go.kr and EC newsroom not crawled; mofa.go.jp refused (403).",
+      "candidates": [
+        {
+          "name": "American SI Exports Program: On-Demand Consortia (ITA, 27 Nov 2026)",
+          "result": "screened out",
+          "reason": "Export-promotion programme under EO 14320; does not govern development, evaluation or deployment safety.",
+          "sources": []
+        },
+        {
+          "name": "Japan-ASEAN AI safety and security partnership (17 Nov 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "MOFA PDF returned HTTP 403; secondary snippet only.",
+          "sources": []
+        },
+        {
+          "name": "CAC filing system for internet information services using new technologies (9 Nov 2026)",
+          "result": "lead — source inaccessible",
+          "reason": "Primary CAC notice not located; snippet suggests a general new-technology filing system rather than an AI-specific measure.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "area": "B2 states",
+      "summary": "No new frontier/GPAI statute enacted or passed since 23 Nov found; most recent is Illinois (Jul 2026), already handled (P-0180).",
+      "queries": [
+        "state frontier AI safety bill signed November 2026"
+      ],
+      "limits": "Legislatures mostly out of session; snippet-level search only.",
+      "candidates": []
+    },
+    {
+      "area": "B3 institutes, evaluators, compute and NIST/CAISI",
+      "summary": "NIST CAISSI published an initial public draft, NIST SP 2400-801 Practices for Evaluating SI-Driven Uplift (24 Nov 2026; comments to 22 Feb 2027). BIS added seven Malaysia/Singapore/Thailand entities for advanced-computing diversion risk (25 Nov). Apollo published its embedded-evaluation pilot with OpenAI (16 Nov) and METR an assessment of AI R&D acceleration at Anthropic (Oct 2026); both are covered by pending lab proposals. Nothing new from AVERI, CAIS or FSI beyond FSI's team-page change (noted on fsi:desc).",
+      "queries": [
+        "CAISI NIST guidance frontier AI November 2026",
+        "nist.gov/caisi news",
+        "FR API agencies=industry-and-security-bureau publication_date>=2026-11-23",
+        "FR API agencies=national-institute-of-standards-and-technology publication_date>=2026-11-23",
+        "METR OR Apollo Research OR AVERI new report November 2026",
+        "metr.org home",
+        "apolloresearch.ai/blog",
+        "averi.org/updates",
+        "frontiersecurityinstitute.org"
+      ],
+      "limits": "Other B1 jurisdictions' export controls not searched; CAIS blog not re-crawled.",
+      "candidates": [
+        {
+          "name": "NIST SP 2400-801 (initial public draft) Practices for Evaluating SI-Driven Uplift",
+          "result": "update to existing entry",
+          "reason": "Draft voluntary CAISI evaluation guidance; could be mentioned in the caisi entry (outside this group's items). Not drafted: draft for comment, and caisi wording belongs to another group.",
+          "sources": [
+            "S-0438"
+          ]
+        },
+        {
+          "name": "BIS Entity List additions for advanced-computing diversion (25 Nov 2026)",
+          "result": "screened out",
+          "reason": "Routine enforcement of existing controls; no change to the bis entry's described regime.",
+          "sources": [
+            "S-0439"
+          ]
+        },
+        {
+          "name": "Apollo embedded-evaluation pilot with OpenAI (16 Nov 2026)",
+          "result": "update to existing entry",
+          "reason": "Covered by pending P-0203 (OpenAI embedded independent assessments).",
+          "proposal": "P-0203",
+          "sources": [
+            "S-0440"
+          ]
+        },
+        {
+          "name": "METR independent assessment of AI R&D acceleration at Anthropic (Oct 2026)",
+          "result": "update to existing entry",
+          "reason": "Related to pending P-0190 (embedded METR evaluator at Anthropic).",
+          "proposal": "P-0190",
+          "sources": [
+            "S-0203"
+          ]
+        }
+      ]
+    }
+  ],
+  "usage": "about $19",
+  "highlights": [
+    "Coverage: 74 items checked, 68 against outside sources (39 no change, 3 changed, 18 unresolved — mostly comparative wording — 8 inaccessible) and 6 internally. This week's set was the last 68 items still resting on their 10 Oct verification, which completes the first eight-week rotation: every item that can be verified has now been re-verified since 1 Nov. 26 items still rest on 10 Oct because every re-check since has ended unresolved (a comparative claim) or inaccessible (ico.org.uk, ftc.gov, meti.go.jp, mas.gov.sg, coe.int); 68 items have never been verified for the same reasons. 273 sources behind earlier checks were re-fetched (253 retrieved): no material change — the EU GPAI Code page was updated on 25 Nov with the same 22 signatories (Meta still absent), and a NIST listing and Apollo's home page rotated content.",
+    "P-0154 (FSI) is now held as 'needs research': FSI's team page again lists Jeremy Pelter and Aaron Frank, whom the proposal removes, so it is not put to you this week. New question P-0209: the Korea evaluation note names 'fairness', but the Act's duties (Arts. 32 and 34) and the Decree name safety, trustworthiness and explanation (recommended: reword). The Meta coverage notes were compared against v2.1 for the first time and hold (the rename itself is P-0149).",
+    "Awaiting your decision in total: 59 proposals (37 corrections, 1 new entry, 21 questions with drafted options and a recommendation); held: P-0154 and P-0187 (White House Accord, no official text). No answers have been saved on the page since 6 Nov, so nothing has been applied for five runs; the oldest pending proposals date from 6 Nov.",
+    "Discovery since 23 Nov: NIST CAISSI published draft SP 2400-801 on evaluating SI-driven uplift (24 Nov, comments to 22 Feb 2027), logged as an update to the CAISI entry; Australia's AI Standards legislation still has no bill or exposure draft; BIS Entity List additions (25 Nov) screened out as routine; the Paris Call's endorsement list grew (Iceland added; P-0196 gives no counts). No new framework versions, no new state frontier law.",
+    "Nothing was applied, so the map's content date stays 11 Oct 2026. Process note: the first headless-browser pass stopped early and its recording step logged 16 unattempted sources as failures; those records were removed and the second pass's real outcomes kept."
+  ]
+}
