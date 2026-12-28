@@ -1,5 +1,5 @@
 {
-  "next": 216,
+  "next": 219,
   "proposals": [
     {
       "id": "P-0001",
@@ -17251,7 +17251,7 @@
     },
     {
       "id": "P-0161",
-      "fingerprint": "b3ab1851dcf4",
+      "fingerprint": "d6b4ce3b6610",
       "targets": [
         "entry:coe-ai:desc"
       ],
@@ -17418,6 +17418,81 @@
             "gap:update"
           ],
           "hash": "7fbe6b36233e"
+        },
+        {
+          "v": 3,
+          "created": "2026-12-28T05:09:35Z",
+          "run": "2026-12-28-weekly",
+          "author": "claude",
+          "title": "CoE AI Convention: ratified by the EU (deposited May 2026), Bosnia and Herzegovina (Oct 2026) and Albania (Dec 2026); not in force",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "coe-ai",
+              "field": "desc",
+              "from": "First binding international AI treaty (opened for signature Sept 2024). Signatories include EU, UK, US, Japan; only the EU has ratified (approved Apr 2026). Not yet in force: needs five ratifications incl. three CoE member states.",
+              "to": "First binding international AI treaty (opened for signature Sept 2024). Signatories include EU, UK, US, Japan; ratified by the EU (approved Apr 2026, deposited May 2026), Bosnia and Herzegovina (Oct 2026) and Albania (Dec 2026). Not yet in force: needs five ratifications incl. three CoE member states."
+            }
+          ],
+          "why": "The entry says only the EU has ratified. The treaty database now records three ratifications, two of them by Council of Europe member states (Bosnia and Herzegovina, Albania), so the treaty is two ratifications (one by a member state) from entry into force.",
+          "rationale": "The Netherlands treaty database (a mirror of the depositary record) lists Albania with signature 15-06-2026 and ratification 11-12-2026 (R), logged in its modifications list on 15-12-2026, after v2 was drafted. Bosnia and Herzegovina (28-10-2026) and the EU (15-05-2026) rows are unchanged, and no row has an entry-into-force date. v3 adds Albania to v2's wording; nothing else changes.",
+          "evidence": [
+            {
+              "source": "S-0320",
+              "passage": "S-0320#12",
+              "stance": "supports",
+              "supports": "Albania ratified 11 Dec 2026"
+            },
+            {
+              "source": "S-0359",
+              "passage": "S-0359#3",
+              "stance": "supports",
+              "supports": "Albania ratification logged 15 Dec 2026"
+            },
+            {
+              "source": "S-0320",
+              "passage": "S-0320#4",
+              "stance": "supports",
+              "supports": "Bosnia and Herzegovina ratified 28 Oct 2026"
+            },
+            {
+              "source": "S-0320",
+              "passage": "S-0320#1",
+              "stance": "supports",
+              "supports": "EU ratification (approval) deposited 15 May 2026"
+            },
+            {
+              "source": "S-0320",
+              "passage": "S-0320#13",
+              "stance": "supports",
+              "supports": "Only three ratifications; no entry-into-force date"
+            },
+            {
+              "source": "S-0320",
+              "passage": "S-0320#14",
+              "stance": "supports",
+              "supports": "UK and US are signatories"
+            }
+          ],
+          "uncertainty": "Single official source (a national mirror of the depositary record); coe.int returned HTTP 403 to automated access today, so the deposit was not confirmed on the Treaty Office page. 'Approved Apr 2026' is carried over unverified (EUR-Lex not re-read for the Council decision).",
+          "confidence": "medium",
+          "question": null,
+          "knock_on_notes": {
+            "entry:coe-ai:context": "'ratification has stalled in most parliaments' is analytic and still broadly fits (3 of 21 signatories); not changed"
+          },
+          "unverified_carryover": [
+            "approved Apr 2026",
+            "needs five ratifications incl. three CoE member states (Art. 30(3), not re-read this run)"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "edge:coe-ai|eu-aia",
+            "gap:update"
+          ],
+          "hash": "6f1b5c418123"
         }
       ],
       "decision": {
@@ -17432,7 +17507,7 @@
       "research": {
         "status": "verified",
         "missing": [],
-        "updated": "2026-11-09"
+        "updated": "2026-12-28"
       }
     },
     {
@@ -24663,6 +24738,443 @@
           "P-0188"
         ],
         "updated": "2026-12-21"
+      }
+    },
+    {
+      "id": "P-0216",
+      "fingerprint": "64046eb5ed41",
+      "targets": [
+        "entry:cn-ai-law:desc",
+        "entry:cn-ai-law:cov:thresh",
+        "entry:cn-ai-law:cov:eval",
+        "entry:cn-ai-law:cov:mit",
+        "entry:cn-ai-law:cov:acct"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-28T05:09:35Z",
+          "run": "2026-12-28-weekly",
+          "author": "claude",
+          "title": "China AI Law: the State Council's draft (6 chapters, 81 articles) went to the NPC Standing Committee for first reading on Dec 28, 2026",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "cn-ai-law",
+              "field": "desc",
+              "from": "Comprehensive AI legislation at the planning stage: an unscheduled preparatory item in the NPC Standing Committee's 2025 and 2026 legislative plans; the State Council's 2026 plan calls for accelerating it. No draft has been submitted.",
+              "to": "Comprehensive AI legislation: the State Council's draft AI Law (6 chapters, 81 articles) was submitted to the NPC Standing Committee for first reading on Dec 28, 2026; not yet adopted. It had been an unscheduled preparatory item in the Committee's 2025 and 2026 legislative plans."
+            },
+            {
+              "op": "set_cov",
+              "entity": "cn-ai-law",
+              "cat": "thresh",
+              "from": "No official draft has been published, so thresholds are not yet defined.",
+              "to": "The draft text (first reading Dec 2026) has not been published. Xinhua's summary says it sets up tiered, category-based governance with special provisions for 'critical AI', but no thresholds are known yet."
+            },
+            {
+              "op": "set_cov",
+              "entity": "cn-ai-law",
+              "cat": "eval",
+              "from": "No official draft has been published, so evaluation duties are not yet defined.",
+              "to": "The draft text (first reading Dec 2026) has not been published, so evaluation duties are not yet known."
+            },
+            {
+              "op": "set_cov",
+              "entity": "cn-ai-law",
+              "cat": "mit",
+              "from": "No official draft has been published, so mitigation duties are not yet defined.",
+              "to": "The draft text (first reading Dec 2026) has not been published, so mitigation duties are not yet known."
+            },
+            {
+              "op": "set_cov",
+              "entity": "cn-ai-law",
+              "cat": "acct",
+              "from": "No official draft has been published, so the oversight structure is not yet defined. Drafting is ministry-led (MOST and others) ahead of any NPC Standing Committee reading.",
+              "to": "The draft text (first reading Dec 2026) has not been published. Xinhua's summary says it creates a national AI coordination mechanism and sets legal liability for failing to perform safety obligations; the oversight structure is not yet known."
+            }
+          ],
+          "why": "The entry says no draft has been submitted. China's legislature began its first reading of a comprehensive AI Law today, which moves the map's main 'proposed' Chinese instrument from planning to a formal bill.",
+          "rationale": "Xinhua's dispatch on the 77th Council of Chairpersons meeting (21 Dec) lists, on the proposed agenda of the 26th session (28-31 Dec), the State Council's bill requesting deliberation of the draft AI Law. Xinhua's 28 Dec dispatch says the draft AI Law of the PRC was submitted that day to the 26th session for first reading, with 6 chapters and 81 articles, a national AI coordination mechanism, tiered and category-based governance with special provisions on 'key' (关键) AI, and legal liability for failing to perform safety obligations. The NPCSC 2025 and 2026 plans (preparatory items) and the State Council 2026 plan (accelerate comprehensive legislation) are re-confirmed. Status stays 'proposed' and pow 2 (RUBRIC §4: proposed laws are pow 2). The cov notes stop saying no draft exists but keep saying the text is unpublished.",
+          "evidence": [
+            {
+              "source": "S-0463",
+              "passage": "S-0463#1",
+              "stance": "supports",
+              "supports": "Draft AI Law submitted for first reading on 28 Dec 2026"
+            },
+            {
+              "source": "S-0463",
+              "passage": "S-0463#2",
+              "stance": "supports",
+              "supports": "6 chapters, 81 articles"
+            },
+            {
+              "source": "S-0462",
+              "passage": "S-0462#2",
+              "stance": "supports",
+              "supports": "The bill is the State Council's"
+            },
+            {
+              "source": "S-0462",
+              "passage": "S-0462#1",
+              "stance": "supports",
+              "supports": "26th session runs 28-31 Dec 2026"
+            },
+            {
+              "source": "S-0463",
+              "passage": "S-0463#3",
+              "stance": "supports",
+              "supports": "Tiered, category-based governance; special provisions for critical AI"
+            },
+            {
+              "source": "S-0463",
+              "passage": "S-0463#4",
+              "stance": "supports",
+              "supports": "National AI coordination mechanism"
+            },
+            {
+              "source": "S-0463",
+              "passage": "S-0463#5",
+              "stance": "supports",
+              "supports": "Legal liability for failing to perform safety obligations"
+            },
+            {
+              "source": "S-0463",
+              "passage": "S-0463#6",
+              "stance": "supports",
+              "supports": "Text, thresholds and regulator not yet public"
+            },
+            {
+              "source": "S-0049",
+              "passage": "S-0049#4",
+              "stance": "supports",
+              "supports": "Preparatory item in the 2026 NPCSC plan"
+            },
+            {
+              "source": "S-0050",
+              "passage": "S-0050#3",
+              "stance": "supports",
+              "supports": "Preparatory item in the 2025 NPCSC plan"
+            }
+          ],
+          "uncertainty": "Evidence is two official Xinhua dispatches (the channel through which NPC Standing Committee meetings are announced); the draft text and the drafting explanation were not yet on npc.gov.cn today. 关键人工智能 is rendered 'critical AI'; 'key AI' is also possible. The link (NPCSC 2026 plan PDF) is kept: it still supports the planning history, and a better link would be the NPC's draft-for-comment page once posted. The context sentence on MOST-led drafting in late 2025 is kept as history.",
+          "confidence": "medium",
+          "question": null,
+          "knock_on_notes": {
+            "entry:cn-ai-law:context": "checked, still accurate as history (the State Council's 2026 plan passage re-confirmed)",
+            "edge:cn-genai|cn-ai-law": "checked, still accurate ('could be consolidated' remains speculative until the text is public)",
+            "entry:cn-ai-law": "status proposed and pow 2 still fit an unadopted bill"
+          },
+          "unverified_carryover": [
+            "context: MOST-led drafting of a framework text was under way in late 2025 (not re-read this run)"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "edge:cn-genai|cn-ai-law"
+          ],
+          "hash": "36024593b235"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "updated": "2026-12-28"
+      }
+    },
+    {
+      "id": "P-0217",
+      "fingerprint": "d867aece10da",
+      "targets": [
+        "entry:fmf:desc"
+      ],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-28T05:09:35Z",
+          "run": "2026-12-28-weekly",
+          "author": "claude",
+          "title": "Frontier Model Forum: NVIDIA and SpaceXSI joined as members on Dec 21, 2026",
+          "kind": "change",
+          "changes": [
+            {
+              "op": "set_field",
+              "entity": "fmf",
+              "field": "desc",
+              "from": "Industry body (Anthropic, Google, Microsoft, OpenAI; Amazon, Meta added). Coordinates safety research.",
+              "to": "Industry body (Anthropic, Google, Microsoft, OpenAI; Amazon, Meta added; NVIDIA and SpaceXSI joined Dec 2026). Coordinates safety research."
+            }
+          ],
+          "why": "The member list is outdated: the FMF now has eight members, including NVIDIA and SpaceXSI (the SpaceX-owned successor brand of xAI, whose framework is on the map).",
+          "rationale": "The FMF's own announcement (21 Dec 2026) welcomes NVIDIA and SpaceXSI as its newest members, joining existing members Amazon, Anthropic, Google, Meta, Microsoft and OpenAI.",
+          "evidence": [
+            {
+              "source": "S-0465",
+              "passage": "S-0465#2",
+              "stance": "supports",
+              "supports": "NVIDIA and SpaceXSI are new members"
+            },
+            {
+              "source": "S-0465",
+              "passage": "S-0465#3",
+              "stance": "supports",
+              "supports": "Existing members unchanged"
+            },
+            {
+              "source": "S-0465",
+              "passage": "S-0465#1",
+              "stance": "supports",
+              "supports": "Date 21 Dec 2026"
+            }
+          ],
+          "uncertainty": "The relation between SpaceXSI and xAI is the subject of pending P-0151; this edit uses the FMF's own name for the member. It is separate from P-0195 (fmf context), which concerns the Accord committee, not membership.",
+          "confidence": "high",
+          "question": null,
+          "knock_on_notes": {
+            "entry:fmf:context": "not in this group; 'all members have signed' the Mar 2025 information-sharing agreement may not cover the two new members (no source checked) — worth a look when fmf is next verified"
+          },
+          "unverified_carryover": [
+            "Coordinates safety research"
+          ],
+          "conflict_resolution": null,
+          "options": null,
+          "recommended": null,
+          "knock_on": [
+            "entry:pai:context",
+            "entry:pai:cov:mit",
+            "edge:fmf|rsp",
+            "edge:fmf|prep",
+            "edge:fmf|fsf",
+            "edge:fmf|meta-faif",
+            "gap:acct"
+          ],
+          "hash": "a8fd25e43a02"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "linked": [
+          "P-0151",
+          "P-0195"
+        ],
+        "updated": "2026-12-28"
+      }
+    },
+    {
+      "id": "P-0218",
+      "fingerprint": "4f53cda18c2b",
+      "targets": [],
+      "resolves_checks": [],
+      "versions": [
+        {
+          "v": 1,
+          "created": "2026-12-28T05:10:04Z",
+          "run": "2026-12-28-weekly",
+          "author": "claude",
+          "title": "California AB 1 (ASSURE Act, introduced 7 Dec 2026) would recast SB 53 with embedded evaluators and a suspension protocol: add an entry, note it in SB 53, or wait?",
+          "kind": "flag",
+          "changes": [],
+          "why": "SB 53 is the map's anchor state frontier law. AB 1 would change what it requires: state-assigned embedded evaluators, a pre-training notice and a duty to be able to suspend frontier models. None of the map's state entries has these features. A reader of the SB 53 entry would not learn that the law is being rewritten.",
+          "rationale": "The introduced text shows the bill recasting the TFAIA (SB 53) as the ASSURE Act (ab1#a3), with 30-day pre-training notice (#a4), OES-assigned embedded evaluators (#a5) reporting from Apr 2027 (#a7), a risk containment protocol able to suspend models (#a6), and an urgency clause (#a8); introduced 7 Dec 2026 by Bauer-Kahan (#a1, #a2). Recommended (a): it is an amendment of an existing entry and has only been introduced, so one sentence in SB 53's context keeps the map current without adding an entry for a bill that may change a lot. (b) is drafted for the maintainer who prefers the FRONTIER Act precedent (a proposed bill with its own entry). The penalty clause has a blank percentage, so no penalty figure is drafted.",
+          "evidence": [
+            {
+              "source": "S-0467",
+              "passage": "S-0467#1",
+              "stance": "supports",
+              "supports": "introduced 7 Dec 2026"
+            },
+            {
+              "source": "S-0467",
+              "passage": "S-0467#2",
+              "stance": "supports",
+              "supports": "author"
+            },
+            {
+              "source": "S-0467",
+              "passage": "S-0467#3",
+              "stance": "supports",
+              "supports": "recasts SB 53 (TFAIA) as the ASSURE Act"
+            },
+            {
+              "source": "S-0467",
+              "passage": "S-0467#4",
+              "stance": "supports",
+              "supports": "30-day notice before training a likely frontier model"
+            },
+            {
+              "source": "S-0467",
+              "passage": "S-0467#5",
+              "stance": "supports",
+              "supports": "OES assigns embedded evaluators"
+            },
+            {
+              "source": "S-0467",
+              "passage": "S-0467#6",
+              "stance": "supports",
+              "supports": "risk containment protocol able to suspend research, development, use and release"
+            },
+            {
+              "source": "S-0467",
+              "passage": "S-0467#7",
+              "stance": "supports",
+              "supports": "embedded evaluators' quarterly catastrophic-risk reports from Apr 2027"
+            },
+            {
+              "source": "S-0467",
+              "passage": "S-0467#8",
+              "stance": "supports",
+              "supports": "urgency statute"
+            },
+            {
+              "source": "S-0150",
+              "passage": "S-0150#10",
+              "stance": "supports",
+              "supports": "SB 53 as enacted (15-day reporting) — the law AB 1 would amend"
+            }
+          ],
+          "uncertainty": "Bill as introduced; text, penalties (one figure is left blank) and dates are likely to change. Whether the halt duty would let OES order a suspension is not stated in the digest; the drafted wording says the protocol is the developer's own. SB 27 (Becker, compute-use reporting) introduced the same day could not be read (leginfo bot challenge).",
+          "confidence": "medium",
+          "question": "AB 1 is a formally introduced bill (2027–28 session) amending and recasting SB 53. RUBRIC §1 lets introduced bills enter as proposed, and §5 treats an amendment as a change to the original entry plus a possible new entry if independently significant. How should the map show it?",
+          "knock_on_notes": {
+            "gap:halt": "checked, still accurate (AB 1 only proposed; it would oblige developers to be able to suspend, not let the state compel it)",
+            "text:gap-default": "checked, still accurate (AB 1 not enacted)",
+            "gap:eval": "checked, still accurate (AB 1 not enacted)"
+          },
+          "unverified_carryover": [
+            "SB 53 context sentences other than the 15-day reporting window (not re-verified in this proposal)"
+          ],
+          "conflict_resolution": null,
+          "options": [
+            {
+              "key": "a",
+              "label": "Note it in the SB 53 entry's context",
+              "changes": [
+                {
+                  "op": "set_field",
+                  "entity": "ca-sb53",
+                  "field": "context",
+                  "from": "Requires 'large frontier developers' to publish a frontier safety framework, report critical safety incidents within 15 days, and publish transparency reports when deploying new or substantially modified frontier models. Whistleblower protections for employees flagging safety issues. The first US state law to codify the published-framework norm — explicitly anchors against Layer 6 lab frameworks rather than reinventing obligations.",
+                  "to": "Requires 'large frontier developers' to publish a frontier safety framework, report critical safety incidents within 15 days, and publish transparency reports when deploying new or substantially modified frontier models. Whistleblower protections for employees flagging safety issues. The first US state law to codify the published-framework norm — explicitly anchors against Layer 6 lab frameworks rather than reinventing obligations. AB 1 (the ASSURE Act), introduced Dec 7, 2026, would recast it with state-assigned embedded evaluators, a risk containment protocol able to suspend development and use, and 30 days' notice before large training runs."
+                }
+              ]
+            },
+            {
+              "key": "b",
+              "label": "Add a Layer 3 'proposed' entry, connected to SB 53",
+              "changes": [
+                {
+                  "op": "add_entity",
+                  "after": "ca-sb53",
+                  "entity": {
+                    "id": "ca-ab1",
+                    "name": "California AB 1 (ASSURE Act)",
+                    "layer": 3,
+                    "jur": "uss",
+                    "pow": 2,
+                    "status": "proposed",
+                    "link": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202720280AB1",
+                    "desc": "AB 1 (Bauer-Kahan), introduced Dec 7, 2026; urgency statute. Would recast SB 53 as the AI Safety Standards, Uniform Review, and Enforcement (ASSURE) Act.",
+                    "context": "Would turn SB 53's disclosure regime into active oversight: large frontier developers notify the Office of Emergency Services 30 days before training a likely frontier model, and OES assigns embedded evaluators who report on compliance and catastrophic risk. Every frontier developer would need a risk containment protocol able to suspend research, development, use and release. As an urgency statute it needs a two-thirds vote in each house.",
+                    "cov": {
+                      "eval": "OES-assigned embedded evaluators, given access to information, personnel, compute and models, assess compliance and report on catastrophic risk from Apr 1, 2027 and at least every 90 days.",
+                      "timing": "30 days' notice to OES before a large frontier developer starts training a foundation model likely to qualify as a frontier model.",
+                      "halt": "Frontier developers would have to maintain a risk containment protocol able to promptly suspend research, development, assessment, use and release of their frontier models. The suspension is the developer's own; the bill as introduced gives OES no power to order it.",
+                      "acct": "Embedded evaluators' unredacted reports go to OES and the developer; whistleblower protections extend to contractors, board members and disclosures to OES, the Legislature and embedded evaluators."
+                    }
+                  }
+                },
+                {
+                  "op": "add_edge",
+                  "a": "ca-ab1",
+                  "b": "ca-sb53",
+                  "rel": "Would amend SB 53 and recast it as the ASSURE Act"
+                }
+              ]
+            },
+            {
+              "key": "c",
+              "label": "Keep as is; revisit if it passes a house",
+              "changes": []
+            }
+          ],
+          "recommended": "a",
+          "knock_on": [
+            "entry:eu-aia:context",
+            "entry:eu-aia:cov:thresh",
+            "entry:us-frontier-act:context",
+            "entry:kr-ai:cov:thresh",
+            "entry:ny-raise:desc",
+            "entry:ny-raise:context",
+            "entry:ny-raise:cov:thresh",
+            "entry:ny-raise:cov:mit",
+            "entry:ny-raise:cov:timing",
+            "entry:ny-raise:cov:update",
+            "entry:il-aisma:context",
+            "entry:il-aisma:cov:thresh",
+            "entry:seoul-commit:context",
+            "entry:rsp:context",
+            "entry:rsp:cov:thresh",
+            "entry:rsp:cov:acct",
+            "entry:prep:context",
+            "entry:prep:cov:acct",
+            "entry:metr:cov:thresh",
+            "edge:us-preempt|ca-sb53",
+            "edge:ca-sb53|rsp",
+            "edge:ca-sb53|prep",
+            "edge:ca-sb53|fsf",
+            "edge:ca-sb53|meta-faif",
+            "edge:ny-raise|ca-sb53",
+            "edge:il-aisma|ca-sb53",
+            "edge:us-frontier-act|ca-sb53",
+            "gap:timing",
+            "gap:sec",
+            "gap:acct",
+            "gap:update",
+            "faq:which-ai-laws-are-binding-with-penalties",
+            "faq:how-is-california-sb-53-different-from-the-ny-ra",
+            "text:footer-sources",
+            "text:gap-default"
+          ],
+          "hash": "2103c38c16f7"
+        }
+      ],
+      "decision": {
+        "status": "pending",
+        "v": null,
+        "hash": null,
+        "date": null,
+        "note": null
+      },
+      "decision_log": [],
+      "applied": null,
+      "research": {
+        "status": "verified",
+        "missing": [],
+        "updated": "2026-12-28"
       }
     }
   ]
